@@ -393,6 +393,8 @@ To release:
    `SITECHORUS_RELEASES_URL="file://$PWD/website/cli/" sh website/cli/install.sh`.
 4. Put `install.sh` on the website, and when it is live, `manifest.json`
    last.
+5. Start the Install workflow by hand. It installs the new version on clean
+   Linux, macOS and Windows computers, the way the README says.
 
 A release that turns out bad stays where it is. Put the manifest of the
 version before it back on the website, and publish a new version. People go

@@ -1,0 +1,51 @@
+name: Install
+# Installs the newest release the way the README tells people to, on clean
+# computers. It starts only by hand (Actions, Install, "Run workflow"), after
+# the website names a new version. "Releases" in CONTRIBUTING.md says when.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  script:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - name: Install with the command from the README
+        run: |
+          curl -fsSL https://www.sitechorus.com/cli/install.sh | sh
+          "$HOME/.local/bin/sitechorus" version
+          "$HOME/.local/bin/sitechorus" update --check
+      - name: Find the skill file and the licenses in the archive
+        run: |
+          version=$("$HOME/.local/bin/sitechorus" version | cut -d ' ' -f 2)
+          case "$(uname -s)-$(uname -m)" in
+            Darwin-arm64) name=darwin_arm64 ;;
+            Darwin-x86_64) name=darwin_amd64 ;;
+            Linux-x86_64) name=linux_amd64 ;;
+            *) echo "::error::No archive is known for this computer."; exit 1 ;;
+          esac
+          curl -fsSLO "https://github.com/vincentsch/sitechorus-cli/releases/download/v$version/sitechorus_${version}_$name.tar.gz"
+          tar -tzf "sitechorus_${version}_$name.tar.gz" | tee files.txt
+          grep -q 'SKILL.md$' files.txt
+          grep -q 'LICENSE$' files.txt
+  windows:
+    runs-on: windows-latest
+    steps:
+      - name: Install with the steps from the README
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $newest = Invoke-RestMethod https://www.sitechorus.com/cli/manifest.json
+          $file = "sitechorus_$($newest.version)_windows_amd64.zip"
+          $base = "https://github.com/vincentsch/sitechorus-cli/releases/download/v$($newest.version)"
+          Invoke-WebRequest "$base/$file" -OutFile $file
+          Invoke-WebRequest "$base/SHA256SUMS" -OutFile SHA256SUMS
+          $hash = (Get-FileHash $file).Hash.ToLower()
+          if (-not (Select-String -Path SHA256SUMS -SimpleMatch "$hash  $file")) { throw "The checksum of $file is not in SHA256SUMS." }
+          Expand-Archive $file -DestinationPath unpacked
+          $program = (Get-ChildItem unpacked -Recurse -Filter sitechorus.exe).FullName
+          & $program version
+          & $program update --check
