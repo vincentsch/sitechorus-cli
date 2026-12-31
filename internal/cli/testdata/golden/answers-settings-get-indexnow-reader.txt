@@ -1,0 +1,6 @@
+$ sitechorus settings get indexnow
+--- stdout
+On. SiteChorus tells search engines about new and changed pages in your live languages a few minutes after they change.
+Key file: not shown, because only people who may manage the site see it
+Waiting to be sent: no pages, no launches
+--- stderr

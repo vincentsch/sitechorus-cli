@@ -1,0 +1,4 @@
+$ sitechorus settings set suggestion_bar --file <dir>/newer.json
+--- stdout
+Changed the setting suggestion_bar.
+--- stderr

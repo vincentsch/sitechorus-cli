@@ -1,0 +1,17 @@
+$ sitechorus editions delete de --reassign-to en --dry-run
+--- stdout
+Dry run. The site would:
+Delete the language German.
+Move 7 posts and terms to English.
+Visitors of English will see the 5 pages and posts that are published. 1 is not published.
+Its notes for translators and its texts on 1 image are deleted with it.
+Would move to English:
+  post      Hallo Welt
+  post      Gartennotizen
+  page      Kontakt
+  post      Tomaten gießen
+  post      Rosen schneiden
+  post      Knoblauch pflanzen
+  category  Backen
+--- stderr
+Nothing was changed.

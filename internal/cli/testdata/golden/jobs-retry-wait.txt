@@ -1,0 +1,8 @@
+$ sitechorus jobs retry 01JJ0B00000000000000000008 --yes --wait
+--- stdout
+"Rye bread" into Spanish with WordPress AI: 1 of 1 done. 15 words.
+--- stderr
+"Rye bread" into Spanish with WordPress AI: 1 post, about 15 words. Runs with your key; WordPress AI does not report a price.
+Estimate 01JJ0B00000000000000000010 is valid for one hour.
+Started run 01JJ0B00000000000000000010: "Rye bread" into Spanish with WordPress AI.
+"Rye bread" into Spanish with WordPress AI… 1 of 1 done

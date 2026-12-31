@@ -1,0 +1,4 @@
+$ sitechorus editions market set de-at --units imperial
+--- stdout
+German (Austria) now has market details: Austria, Euro, imperial units, and 2 extra details.
+--- stderr

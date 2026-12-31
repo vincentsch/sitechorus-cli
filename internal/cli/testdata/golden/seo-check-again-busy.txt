@@ -1,0 +1,6 @@
+$ sitechorus seo check-again
+--- stdout
+A check is already under way, so no new one was started.
+Checking your pages…
+See the result with: sitechorus seo check
+--- stderr

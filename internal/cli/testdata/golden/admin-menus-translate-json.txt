@@ -1,0 +1,87 @@
+$ sitechorus menus translate 5 --edition es --json
+--- stdout
+{
+  "action": "translate_menu",
+  "changed": true,
+  "dry_run": false,
+  "items": {
+    "copied": 2,
+    "custom": 2,
+    "left_off": [
+      {
+        "children_moved": 0,
+        "item": 51,
+        "object": {
+          "id": 12,
+          "kind": "post"
+        },
+        "title": "Hello world"
+      },
+      {
+        "children_moved": 0,
+        "item": 52,
+        "object": {
+          "id": 15,
+          "kind": "post"
+        },
+        "title": "Garden notes"
+      },
+      {
+        "children_moved": 0,
+        "item": 53,
+        "object": {
+          "id": 21,
+          "kind": "post"
+        },
+        "title": "Plum cake"
+      },
+      {
+        "children_moved": 0,
+        "item": 56,
+        "object": {
+          "id": 5,
+          "kind": "term"
+        },
+        "title": "Baking"
+      }
+    ],
+    "mapped": 0,
+    "untranslated": [
+      {
+        "field": "title",
+        "item": 806,
+        "text": "Shop"
+      },
+      {
+        "field": "attr_title",
+        "item": 806,
+        "text": "Our garden shop"
+      },
+      {
+        "field": "title",
+        "item": 807,
+        "text": "Book a visit"
+      },
+      {
+        "field": "description",
+        "item": 807,
+        "text": "Visit the garden on Saturdays"
+      }
+    ]
+  },
+  "menu": {
+    "edition": "es",
+    "id": 9,
+    "name": "Main menu (Español)",
+    "of": 5
+  },
+  "next_step": {
+    "api": {
+      "method": "PUT",
+      "path": "/menus/5/texts/es"
+    },
+    "cli": "sitechorus menus texts set 5 --edition es --set 806.title=\u003ctext\u003e",
+    "text": "4 texts of \"Main menu (Español)\" are still the same as in \"Main menu\". Change them under Appearance → Menus if they need a version in Spanish, or with the command (one --set per text), replacing \u003ctext\u003e with the Spanish text."
+  }
+}
+--- stderr

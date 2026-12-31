@@ -1,0 +1,11 @@
+$ sitechorus jobs show 01JJ0B00000000000000000001
+--- stdout
+Run 01JJ0B00000000000000000001: 2 posts into Spanish with DeepL.
+State: failed. 0 of 2 done, 2 failed. Created 2026-11-07 09:00 UTC.
+
+PAGE              LANGUAGE  RESULT  NOTE
+post "Plum cake"  Spanish   failed  Your DeepL plan has no characters left.
+post "Rye bread"  Spanish   failed  Your DeepL plan has no characters left.
+
+Retry the failed items when your plan has characters again, or change your plan in your DeepL account. Then run: sitechorus jobs retry 01JJ0B00000000000000000001
+--- stderr

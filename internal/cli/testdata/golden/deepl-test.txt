@@ -1,0 +1,5 @@
+$ sitechorus sources test deepl
+--- stdout
+DeepL accepted the key. 480,000 characters left on your DeepL plan.
+--- stderr
+Checking deepl: this makes a real call to its provider.

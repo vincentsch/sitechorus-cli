@@ -1,0 +1,12 @@
+$ sitechorus logout --site spare --dry-run --json
+--- stdout
+{
+  "action": "logout",
+  "dry_run": true,
+  "changed": true,
+  "profile": "spare",
+  "connection": "01JC0NNECT10N0000000000008",
+  "revoked": false,
+  "removed_local": false
+}
+--- stderr

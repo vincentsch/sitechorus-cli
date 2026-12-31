@@ -1,0 +1,4 @@
+$ sitechorus diff 40 --edition de
+--- stdout
+German version of post 40: up to date.
+--- stderr

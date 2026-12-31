@@ -1,0 +1,6 @@
+$ sitechorus menus list --json
+--- stdout
+{
+  "menus": []
+}
+--- stderr

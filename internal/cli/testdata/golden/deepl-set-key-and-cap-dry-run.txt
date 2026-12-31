@@ -1,0 +1,6 @@
+$ sitechorus sources set deepl --secret api_key --cap 100000 --dry-run < paid-key.txt
+--- stdout
+Would save the DeepL key ending in 7c2e.
+Would set the monthly cap of DeepL to 100,000 characters.
+--- stderr
+Nothing was changed.

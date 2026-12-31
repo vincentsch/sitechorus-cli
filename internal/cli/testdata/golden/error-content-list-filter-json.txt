@@ -1,0 +1,18 @@
+$ sitechorus content list --status missing --json
+--- stdout
+--- stderr
+{
+  "code": "sitechorus_invalid_filter",
+  "details": {
+    "filter": "status",
+    "needs": "edition"
+  },
+  "error": "A status filter needs an edition: the language whose translations you are asking about.",
+  "exit_code": 1,
+  "next_step": {
+    "text": "Name the language whose translations you mean with edition.",
+    "docs": "https://www.sitechorus.com/docs/api/errors/#sitechorus_invalid_filter"
+  },
+  "request_id": "01JREQ00000000000000000106",
+  "status": 400
+}

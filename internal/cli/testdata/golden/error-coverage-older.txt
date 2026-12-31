@@ -1,0 +1,5 @@
+$ sitechorus coverage
+--- stdout
+--- stderr
+Error: This site's SiteChorus (0.1.0) cannot report translation coverage yet. Update the plugin to use this command.
+Next: Update the SiteChorus plugin on the site, then run the command again.

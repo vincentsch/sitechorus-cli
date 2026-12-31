@@ -1,0 +1,6 @@
+$ sitechorus translations add 21 --edition de
+--- stdout
+Copied post 21 into de as a draft: post 100 "Plum cake" at http://fake-site.test/?p=100.
+Next: The German copy is not published yet and still has the English text. Translate its parts next, and publish it with them.
+Run: sitechorus segments get 21 --edition de --json
+--- stderr

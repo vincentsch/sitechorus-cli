@@ -1,0 +1,20 @@
+$ sitechorus segments apply 15 --edition de,es --file /work/garden.json --json
+--- stdout
+--- stderr
+{
+  "code": "sitechorus_source_changed",
+  "details": {
+    "applied_before_failure": {
+      "de": [
+        "title",
+        "blocks/0/p",
+        "blocks/1/p"
+      ],
+      "es": []
+    }
+  },
+  "error": "The original changed since its parts were fetched. Fetch them again.",
+  "exit_code": 1,
+  "request_id": "01JREQ00000000000000000064",
+  "status": 409
+}

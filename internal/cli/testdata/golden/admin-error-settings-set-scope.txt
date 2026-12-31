@@ -1,0 +1,6 @@
+$ sitechorus settings set delete_data_on_uninstall false
+--- stdout
+--- stderr
+Error: You do not have permission to manage languages on this site.
+Next: Log in again and allow the manage permission.
+Run: sitechorus login http://fake-site.test/read-only --scope read,write,translate,manage

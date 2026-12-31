@@ -1,0 +1,9 @@
+$ sitechorus content list --kind post --search e --limit 4
+--- stdout
+ID  KIND  TYPE  TITLE          EDITION  POST STATUS
+12  post  post  Hello world    en       publish
+13  post  post  Hallo Welt     de       publish
+15  post  post  Garden notes   en       publish
+16  post  post  Gartennotizen  de       draft
+--- stderr
+More results: run again with --cursor Y29udGVudDpwb3N0IDE2, or use --all.

@@ -1,0 +1,11 @@
+$ sitechorus sources show unspar
+--- stdout
+UnSpar (unspar)
+Ready:             yes
+Costs money:       yes, counted in credits
+Used this month:   0 credits, 0 credits reserved by running jobs
+Monthly cap:       none
+Quality:           economy
+Automatic updates: off
+Image texts:       yes, it fills the empty texts of images
+--- stderr

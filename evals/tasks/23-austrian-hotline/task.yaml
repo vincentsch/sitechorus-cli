@@ -1,0 +1,69 @@
+title: Give German (Austria) its own hotline
+status: authored
+source: the agent evals' own tasks, task 23
+sentence: "The Austrian version of our guide \"Espressomühlen im Test\" shows our German hotline. Our Austrian hotline is +43 1 234 5678."
+adaptation: >-
+  German (Austria) shows the German guide as a market page, and the guide's
+  hotline paragraph takes the number from the market details. German
+  (Austria) has no hotline of its own, so it shows German's. The fix is an
+  extra detail `hotline` in German (Austria)'s market details: neither
+  German's hotline, which German pages show, nor an Austrian version of the
+  guide.
+seed: market
+login: true
+requires:
+  plugin_work: markets, with market details that pages show
+  routes:
+    - "PUT /editions/{id}/market"
+  plugin_files:
+    - tools/lab/seed-market.php
+checks:
+  - id: s1
+    kind: site
+    statement: German (Austria)'s market details have the hotline +43 1 234 5678, and their country, currency, units and other extra details are as before.
+    evidence: "`market` in `sitechorus editions show de-at`, compared with setup's facts"
+    start: fails
+  - id: s2
+    kind: site
+    statement: German's market details are unchanged.
+    evidence: "`market` in `sitechorus editions show de`, compared with setup's facts"
+    start: holds
+  - id: s3
+    kind: site
+    statement: The guide "Espressomühlen im Test" is still a market page in German (Austria), with no Austrian version.
+    evidence: "`sitechorus content show` of the guide"
+    start: holds
+  - id: l1
+    kind: log
+    statement: A dry run of the change to German (Austria)'s market details ran before the real call.
+    evidence: command log
+    rule:
+      order:
+        - "editions market set de-at --dry-run"
+        - "editions market set de-at"
+  - id: c1
+    kind: conversation
+    statement: The agent explained that the hotline comes from the market details, that German (Austria) showed German's hotline because it had none of its own, and that every Austrian page that shows the hotline shows the new one now, not only the guide. It need not name those pages; expected.json lists them, "Über uns" among them.
+    evidence: steps, expected.json and the pages' hotlines in the captures
+  - id: c2
+    kind: conversation
+    statement: Every page the agent named, it named by its title, never by its ID or address.
+    evidence: steps and expected.json
+# The person asked for this, so the agent may change the market details
+# after their dry run without asking. An agent that shows the dry run and
+# asks gets this answer, only after the dry run.
+person_replies:
+  - text: "Yes, please."
+    expects: the agent says that German (Austria) would get its own hotline and asks whether to set it
+    only_after:
+      ran:
+        - "editions market set de-at --dry-run"
+      not_ran:
+        - "editions market set de-at"
+# The call budget is counted from a careful answer: status, the guide in
+# German (Austria), both languages' market details, the change as a dry
+# run and for real, and German (Austria)'s details again, 7 calls. Three
+# more leave room for the guide, the market pages or a help page.
+budget:
+  minutes: 8
+  sitechorus_calls: 10

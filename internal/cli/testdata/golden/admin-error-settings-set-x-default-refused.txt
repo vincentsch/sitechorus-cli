@@ -1,0 +1,7 @@
+$ sitechorus settings set x_default fr
+--- stdout
+--- stderr
+Error: The site did not save the setting (1 problem):
+x_default: Choose one of your languages for x-default, or "none" to leave it out.
+Next: Fix the fields named in the error and send the setting again.
+Run: sitechorus settings get

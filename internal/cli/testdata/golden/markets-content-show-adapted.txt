@@ -1,0 +1,17 @@
+$ sitechorus content show 12
+--- stdout
+Post 12: Hello world
+Type: post
+Edition: en
+Role: original
+Group: 01JGR0VP000000000000000001
+Origin: -
+Status: -
+
+EDITION  ID   ROLE             STATUS
+en       12   original         -
+de       13   translation      unknown_baseline
+es       -    -                missing
+empty    -    -                missing
+de-at    100  adapted version  draft
+--- stderr

@@ -1,0 +1,4 @@
+$ sitechorus translations link post 21 22
+--- stdout
+Nothing changed.
+--- stderr

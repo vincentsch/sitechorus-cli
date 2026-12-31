@@ -1,0 +1,5 @@
+$ sitechorus settings set bases_main --file /tmp/bases.json
+--- stdout
+--- stderr
+Error: bases_main cannot be set: it lists the main language's address words, which WordPress's permalink settings decide. Set a language's words with bases.
+Next: sitechorus settings set --help

@@ -1,0 +1,5 @@
+$ sitechorus strings set 105 --edition de --text %s Kommentar --plural %s Kommentare
+--- stdout
+--- stderr
+Error: Give either --text, or --plural once per plural form, not both.
+Next: sitechorus strings set --help

@@ -1,0 +1,5 @@
+$ sitechorus settings set glossary --readers Austria
+--- stdout
+--- stderr
+Error: --readers works only with translation_notes, such as `sitechorus settings set translation_notes --edition de --readers Austria`.
+Next: sitechorus settings set --help

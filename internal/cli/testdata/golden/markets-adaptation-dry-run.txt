@@ -1,0 +1,8 @@
+$ sitechorus translations add 12 --edition de-at --role adaptation --dry-run
+--- stdout
+Dry run. The site would:
+Make a draft adapted version of "Hello world" for German (Austria).
+Changes of the English post will show on What changed, but nothing updates it automatically.
+Next: The German (Austria) adapted version is a draft with the English text. Change what differs, then publish it.
+--- stderr
+Nothing was changed.

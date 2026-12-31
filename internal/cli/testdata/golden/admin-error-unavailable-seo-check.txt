@@ -1,0 +1,5 @@
+$ sitechorus seo check
+--- stdout
+--- stderr
+Error: This site's SiteChorus (0.2.0) cannot check what search engines see yet. Update the plugin to use this command.
+Next: Update the SiteChorus plugin on the site, then run the command again.

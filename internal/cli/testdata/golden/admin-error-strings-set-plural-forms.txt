@@ -1,0 +1,5 @@
+$ sitechorus strings set 105 --edition de --plural %s Kommentar
+--- stdout
+--- stderr
+Error: German has 2 plural forms, so plural needs 2 texts, not 1.
+Next: Correct the request and send it again.

@@ -1,0 +1,10 @@
+$ sitechorus sites show
+--- stdout
+Name: fake-site-test (current)
+URL: http://fake-site.test
+API root: http://fake-site.test/wp-json/sitechorus/v1
+Token header: Authorization
+User: Fixture Admin
+Scopes: read, write, translate
+Access token: expires at 2026-11-07T11:00:10Z
+--- stderr

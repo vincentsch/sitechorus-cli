@@ -1,0 +1,11 @@
+$ sitechorus sync 42 --edition de --update --wait
+--- stdout
+Update of "Pruning roses" in German: 0 of 1 done, 1 failed.
+  post "Pruning roses" into German: WordPress would remove <iframe> from the German page, because Fixture Admin may not publish that HTML, so it was not updated. Someone who may publish any HTML can retry it.
+--- stderr
+Update of "Pruning roses" in German: 1 post. None of the texts changed, so nothing has to be translated and it costs nothing.
+Started run 01JJ0B00000000000000000002: Update of "Pruning roses" in German.
+Update of "Pruning roses" in German… 1 of 1 done
+Error: Run 01JJ0B00000000000000000002 ended with failed items: 0 of 1 done, 1 failed.
+Next: Start a new run for exactly the failed items.
+Run: sitechorus jobs retry 01JJ0B00000000000000000002

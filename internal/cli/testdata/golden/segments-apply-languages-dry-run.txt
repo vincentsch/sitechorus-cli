@@ -1,0 +1,14 @@
+$ sitechorus segments apply 42 --edition de,es --file /work/roses.json --dry-run
+--- stdout
+German (de):
+Dry run. The site would:
+Apply 2 parts.
+
+Spanish (es):
+Dry run. The site would:
+Create a Spanish draft of "Pruning roses" and link it as its translation.
+Apply 4 parts.
+Next: Visitors do not see drafts. To publish the new Spanish translation, send the parts with the status "publish" (on the command line: --status publish).
+--- stderr
+Left out 1 part marked locked: it needs a decision. See the decisions with: sitechorus conflicts list 42 --edition de
+Nothing was changed.

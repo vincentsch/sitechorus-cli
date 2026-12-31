@@ -1,0 +1,19 @@
+$ sitechorus menus list
+--- stdout
+ID  NAME                 LANGUAGE  VERSION OF  VERSIONS    UNTRANSLATED
+5   Main menu            en        -           de 8, es 9  -
+6   Footer               en        -           de 7        -
+7   Footer (Deutsch)     de        6           -           0
+8   Main menu (Deutsch)  de        5           -           2
+9   Main menu (Español)  es        5           -           4
+
+Texts of menu 8 still the same as in its main menu:
+  item 804  title        Book a visit
+  item 804  description  Visit the garden on Saturdays
+
+Texts of menu 9 still the same as in its main menu:
+  item 806  title        Shop
+  item 806  attr_title   Our garden shop
+  item 807  title        Book a visit
+  item 807  description  Visit the garden on Saturdays
+--- stderr

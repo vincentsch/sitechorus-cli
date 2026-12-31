@@ -1,0 +1,5 @@
+$ sitechorus segments get 41 --edition de --only-changed
+--- stdout
+--- stderr
+Error: segments get has no --only-changed flag.
+Next: sitechorus segments get --help

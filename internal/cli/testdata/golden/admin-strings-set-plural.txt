@@ -1,0 +1,5 @@
+$ sitechorus strings set 105 --edition de --plural %s Kommentar --plural %s Kommentare
+--- stdout
+Saved "%s Kommentar" as the German text of "%s comment".
+Visitors of German see it wherever the theme or plugin shows this text.
+--- stderr

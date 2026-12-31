@@ -1,0 +1,6 @@
+$ sitechorus translations unlink post 22 --dry-run
+--- stdout
+Dry run. The site would:
+Take "Pflaumenkuchen" out of its translations.
+--- stderr
+Nothing was changed.

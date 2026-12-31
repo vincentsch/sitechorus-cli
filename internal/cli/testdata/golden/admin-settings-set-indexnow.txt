@@ -1,0 +1,5 @@
+$ sitechorus settings set indexnow true
+--- stdout
+Telling search engines about changes (IndexNow) is now on (was off).
+SiteChorus now tells search engines about new and changed pages (IndexNow).
+--- stderr

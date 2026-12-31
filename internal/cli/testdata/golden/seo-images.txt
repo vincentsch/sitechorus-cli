@@ -1,0 +1,8 @@
+$ sitechorus seo images --edition es --limit 2
+--- stdout
+4 of 4 images on Spanish pages have no Spanish alt text. 1 image has a version in German but not in Spanish.
+ID  TITLE                 ALT TEXT                   VERSION
+70  Raised bed in spring  only in the main language  missing: other languages have one
+71  Garden tools          only in the main language  -
+--- stderr
+More results: run again with --cursor c2VvLWltYWdlczo3MQ, or use --all.

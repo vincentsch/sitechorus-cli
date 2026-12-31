@@ -1,0 +1,18 @@
+$ sitechorus diff 40 --edition de
+--- stdout
+German version of post 40: outdated, 1 part changed, 1 added, 1 removed, 1 needs a decision.
+
+--- accepted
++++ current
+@@ blocks/1/p @@
+-Water <1>early</1>, before the sun is high.
++Water <1>in the morning</1>, before the sun is high.
+@@ blocks/3/p @@
+-Give each plant one litre a day.
++Give each plant two litres a day.
+@@ blocks/4/p (added) @@
++Mulch keeps the soil moist.
+@@ blocks/9/p (removed) @@
+-Remove yellow leaves.
+See the decisions with: sitechorus conflicts list 40 --edition de
+--- stderr

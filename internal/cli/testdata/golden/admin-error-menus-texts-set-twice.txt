@@ -1,0 +1,5 @@
+$ sitechorus menus texts set 6 --edition de --set 72.title=Datenschutz --set 72.title=Privatsphäre
+--- stdout
+--- stderr
+Error: The title of item 72 is given more than once.
+Next: sitechorus menus texts set --help

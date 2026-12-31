@@ -1,0 +1,15 @@
+$ sitechorus sites remove spare --confirm --json
+--- stdout
+{
+  "action": "remove",
+  "dry_run": false,
+  "changed": true,
+  "site": {
+    "name": "spare",
+    "url": "http://fake-site.test",
+    "current": false,
+    "logged_in": false,
+    "user": null
+  }
+}
+--- stderr

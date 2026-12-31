@@ -1,0 +1,5 @@
+$ sitechorus sources set deepl --secret api_key --dry-run < two-words.txt
+--- stdout
+--- stderr
+Error: Paste the DeepL API key as your DeepL account shows it, under API keys.
+Next: Copy the key again from your DeepL account, under API keys, and send it as api_key.

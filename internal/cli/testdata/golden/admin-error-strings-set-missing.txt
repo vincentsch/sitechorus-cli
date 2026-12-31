@@ -1,0 +1,6 @@
+$ sitechorus strings set 999 --edition de --text x
+--- stdout
+--- stderr
+Error: There is no text with the ID "999".
+Next: List the texts and use one of their IDs.
+Run: sitechorus strings list

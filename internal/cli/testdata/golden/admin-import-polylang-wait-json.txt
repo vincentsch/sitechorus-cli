@@ -1,0 +1,113 @@
+$ sitechorus import polylang --confirm --wait --json
+--- stdout
+{
+  "counts": {
+    "editions_created": 0,
+    "groups_linked": 60,
+    "objects_assigned": 120
+  },
+  "error": null,
+  "finished_at": "2026-11-07T09:00:00Z",
+  "id": "01JIMP00000000000000000003",
+  "next_step": {
+    "text": "Open your site and check a few pages in each language."
+  },
+  "progress": {
+    "done": 120,
+    "total": 120
+  },
+  "report": {
+    "blocking": [],
+    "changes": [
+      "Polylang will be switched off first. Its data stays."
+    ],
+    "content": {
+      "totals": {
+        "groups": 48,
+        "posts": 96,
+        "terms": 24
+      },
+      "types": []
+    },
+    "going_back": "To go back, deactivate SiteChorus and activate Polylang again.",
+    "languages": [
+      {
+        "action": "reuse",
+        "address": "/",
+        "code": "en",
+        "edition": {
+          "address": {
+            "mode": "root"
+          },
+          "address_text": "/",
+          "content_policy": "hide",
+          "id": "en",
+          "language": "en",
+          "name": "English",
+          "state": "live"
+        },
+        "locale": "en_US",
+        "main": true,
+        "name": "English",
+        "state": "live"
+      },
+      {
+        "action": "reuse",
+        "address": "/de/",
+        "code": "de",
+        "edition": {
+          "address": {
+            "mode": "prefix",
+            "prefix": "de"
+          },
+          "address_text": "/de/",
+          "content_policy": "hide",
+          "id": "de",
+          "language": "de",
+          "name": "German",
+          "state": "live"
+        },
+        "locale": "de_DE",
+        "main": false,
+        "name": "Deutsch",
+        "state": "live"
+      }
+    ],
+    "media": {
+      "extra_files": 0,
+      "files": 0,
+      "texts": 0
+    },
+    "menus": [],
+    "not_taken_over": [],
+    "nothing_to_import": false,
+    "outside_changes": [],
+    "polylang_active": true,
+    "skipped": [],
+    "source": "polylang",
+    "stays_the_same": [
+      "Every page and post keeps its address and ID."
+    ],
+    "strings": {
+      "catalogue": 0,
+      "catalogue_kept": 0,
+      "site_texts": 2,
+      "site_texts_kept": 0
+    }
+  },
+  "skipped": [],
+  "source": "polylang",
+  "started_at": "2026-11-07T09:00:00Z",
+  "started_by": {
+    "channel": "api",
+    "user_id": 1
+  },
+  "status": "done",
+  "step": "finish",
+  "verification": {
+    "passed": true,
+    "problem_count": 0,
+    "problems": []
+  }
+}
+--- stderr

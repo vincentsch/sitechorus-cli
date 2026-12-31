@@ -1,0 +1,18 @@
+$ sitechorus sites use other --json
+--- stdout
+{
+  "action": "use",
+  "dry_run": false,
+  "changed": true,
+  "site": {
+    "name": "other",
+    "url": "http://fake-site.test",
+    "current": true,
+    "logged_in": true,
+    "user": {
+      "id": 1,
+      "display_name": "Fixture Admin"
+    }
+  }
+}
+--- stderr

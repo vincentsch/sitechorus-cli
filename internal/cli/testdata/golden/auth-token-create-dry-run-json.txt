@@ -1,0 +1,16 @@
+$ sitechorus auth token create --name deploy --dry-run --json
+--- stdout
+{
+  "dry_run": true,
+  "method": "POST",
+  "path": "/tokens",
+  "body": {
+    "expires_in_days": "90",
+    "name": "deploy",
+    "scopes": "read"
+  },
+  "summary": [
+    "Create a personal access token named \"deploy\" with the scope read. It expires in 90 days and is shown only once."
+  ]
+}
+--- stderr

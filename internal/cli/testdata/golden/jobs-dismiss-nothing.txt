@@ -1,0 +1,4 @@
+$ sitechorus jobs dismiss 01JJ0B00000000000000000001
+--- stdout
+Nothing to dismiss.
+--- stderr

@@ -1,0 +1,5 @@
+$ sitechorus whoami
+--- stdout
+--- stderr
+Error: You are not logged in to http://fake-site.test. Run `sitechorus login http://fake-site.test`.
+Next: sitechorus login http://fake-site.test --no-browser

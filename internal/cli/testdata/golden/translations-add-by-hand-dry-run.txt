@@ -1,0 +1,7 @@
+$ sitechorus translations add 21 --edition es --source manual --dry-run
+--- stdout
+"Plum cake" into Spanish by hand: 1 post, about 15 words. Nothing is sent anywhere.
+Create 1 draft translation.
+Nothing was changed. To start this run:
+  sitechorus translations add 21 --edition es --source manual
+--- stderr

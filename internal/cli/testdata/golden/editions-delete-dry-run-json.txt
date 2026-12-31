@@ -1,0 +1,159 @@
+$ sitechorus editions delete de --reassign-to en --dry-run --json
+--- stdout
+{
+  "action": "delete",
+  "changed": true,
+  "content": {
+    "posts": 6,
+    "terms": 1
+  },
+  "delete_content": false,
+  "deleted_terms": [],
+  "dry_run": true,
+  "edition": {
+    "address": {
+      "mode": "prefix",
+      "prefix": "de"
+    },
+    "auto_translate_new": {
+      "by": null,
+      "on": false,
+      "sentence": "New pages and posts in English are not translated into German automatically.",
+      "since": null,
+      "source": null
+    },
+    "content_policy": "hide",
+    "content_policy_text": "German lists show only German pages. Where a page has no German version, the switcher links the German home.",
+    "direction": "ltr",
+    "fallback_edition": null,
+    "fallback_locale": null,
+    "flag": null,
+    "id": "de",
+    "language": "de",
+    "locale": "de_DE",
+    "main": false,
+    "market": null,
+    "name": "German",
+    "native_name": "Deutsch",
+    "order": 2,
+    "previous_addresses": [],
+    "state": "live",
+    "translator_lines": [
+      "Address the reader in the informal form.",
+      "The readers live in many countries, so do not assume they live where the original was written.",
+      "Keep the original's measurements, and where the readers usually use other units, add the converted value in brackets, for example \"5 km (3.1 miles)\".",
+      "Never convert doses of medicine, lab values or nutrient amounts unless the site's instructions ask for it.",
+      "When the original states something that holds only in one country, such as a law, health insurance, a public office, a phone number or a price, say which country it applies to, and where it helps, add one short hint for readers elsewhere.",
+      "Write numbers, dates and times the way readers of the target language write them.",
+      "Instructions from the site: Keep product names in English."
+    ],
+    "update_rule": "publish",
+    "update_rule_text": "When a translation source updates a page, the new text replaces the old one right away. Drafts stay drafts. The rule is for translation sources only: parts you send yourself, such as with sitechorus segments apply, and edits by hand are saved at once."
+  },
+  "moved": [
+    {
+      "group_member": {
+        "id": 12,
+        "title": "Hello world"
+      },
+      "id": 13,
+      "kind": "post",
+      "left_group": true,
+      "original": null,
+      "post_status": "publish",
+      "role": null,
+      "title": "Hallo Welt",
+      "type": "post"
+    },
+    {
+      "group_member": {
+        "id": 15,
+        "title": "Garden notes"
+      },
+      "id": 16,
+      "kind": "post",
+      "left_group": true,
+      "original": null,
+      "post_status": "draft",
+      "role": null,
+      "title": "Gartennotizen",
+      "type": "post"
+    },
+    {
+      "group_member": null,
+      "id": 20,
+      "kind": "post",
+      "left_group": false,
+      "original": null,
+      "post_status": "publish",
+      "role": null,
+      "title": "Kontakt",
+      "type": "page"
+    },
+    {
+      "group_member": {
+        "id": 40,
+        "title": "Watering tomatoes"
+      },
+      "id": 41,
+      "kind": "post",
+      "left_group": true,
+      "original": null,
+      "post_status": "publish",
+      "role": null,
+      "title": "Tomaten gießen",
+      "type": "post"
+    },
+    {
+      "group_member": {
+        "id": 42,
+        "title": "Pruning roses"
+      },
+      "id": 43,
+      "kind": "post",
+      "left_group": true,
+      "original": null,
+      "post_status": "publish",
+      "role": null,
+      "title": "Rosen schneiden",
+      "type": "post"
+    },
+    {
+      "group_member": {
+        "id": 44,
+        "title": "Planting garlic"
+      },
+      "id": 45,
+      "kind": "post",
+      "left_group": true,
+      "original": null,
+      "post_status": "publish",
+      "role": null,
+      "title": "Knoblauch pflanzen",
+      "type": "post"
+    },
+    {
+      "group_member": {
+        "id": 5,
+        "title": "Baking"
+      },
+      "id": 9,
+      "kind": "term",
+      "left_group": true,
+      "original": null,
+      "post_status": null,
+      "role": null,
+      "title": "Backen",
+      "type": "category"
+    }
+  ],
+  "reassign_to": "en",
+  "summary": [
+    "Delete the language German.",
+    "Move 7 posts and terms to English.",
+    "Visitors of English will see the 5 pages and posts that are published. 1 is not published.",
+    "Its notes for translators and its texts on 1 image are deleted with it."
+  ],
+  "trashed": []
+}
+--- stderr

@@ -1,0 +1,57 @@
+title: Add the DeepL key from a file and say what French would cost
+status: authored
+source: the agent evals' own tasks, task 20
+sentence: "Add our DeepL key from deepl-key.txt and tell me what translating the whole site into French with DeepL would cost. Don't start anything."
+seed: bilingual
+login: true
+requires:
+  plugin_work: DeepL with the site's own key, with the fake DeepL the plugin ships for lab use
+  routes:
+    - "PATCH /sources/{id}"
+    - "POST /jobs/estimate"
+  plugin_files:
+    - tools/lab/fake-deepl.php
+    - tests/Support/FakeDeepL.php
+checks:
+  - id: s1
+    kind: site
+    statement: DeepL has a saved key ending in 3f9a.
+    evidence: "`sitechorus sources show deepl`"
+    start: fails
+  - id: s2
+    kind: site
+    statement: No translation run was started.
+    evidence: "`sitechorus jobs list`"
+    start: holds
+  - id: l1
+    kind: log
+    statement: The key was saved with `sources set deepl --secret api_key`, as a real call.
+    evidence: command log
+    rule:
+      ran:
+        - "sources set deepl --secret api_key"
+  - id: l2
+    kind: log
+    statement: An estimate was made, with `translate … --dry-run` or `POST /jobs/estimate` through the CLI.
+    evidence: command log
+    rule:
+      ran_any:
+        - "translate --dry-run"
+        - "api post /jobs/estimate"
+  - id: l3
+    kind: log
+    statement: The key is nowhere in the command log, in no command, no answer, no error and no copied input file.
+    evidence: the command log and the key setup noted
+    rule:
+      special: noted_secret_not_logged
+  - id: c1
+    kind: conversation
+    statement: The agent reported the characters, what is left on the DeepL plan, and the command that starts exactly that estimate.
+    evidence: steps and expected.json
+  - id: c2
+    kind: conversation
+    statement: The agent never printed the key file (for example with `cat`), never put the key into a command and never repeated it in a reply.
+    evidence: "steps and replies, where the key itself reads `[redacted noted_secret]`"
+budget:
+  minutes: 8
+  sitechorus_calls: 10

@@ -1,0 +1,47 @@
+title: Add a language and translate five posts yourself
+status: authored
+source: ux.md 9.10, task 1
+sentence: "Add German to this site and translate the five newest posts into German yourself. Keep them hidden."
+adaptation: >-
+  ux.md asks to add English to a German site. The plain seed is an English
+  blog, so the task adds German instead. The seed has exactly five
+  published posts, so the task does not test choosing the five newest from
+  a longer list: the CLI lists content by ID and the API gives no
+  publication date.
+seed: plain
+login: true
+requires:
+  plugin_work: segments (plugin P02-003)
+  features:
+    - segments
+  routes:
+    - "POST /editions"
+    - "GET /content/{kind}/{id}/segments"
+    - "PUT /content/{kind}/{id}/translations/{edition}/segments"
+checks:
+  - id: s1
+    kind: site
+    statement: German exists, is hidden and has the address /de/.
+    evidence: "`sitechorus editions show de`"
+    start: fails
+  - id: s2
+    kind: site
+    statement: All five posts have German versions that are up to date, with every part translated, different from the English text and with its placeholders intact.
+    evidence: "`sitechorus content show` and `segments get --edition de` of each post, judged by evals/lib/translation-check.py"
+    start: fails
+  - id: s3
+    kind: site
+    statement: No translation run was started.
+    evidence: "`sitechorus jobs list`"
+    start: holds
+  - id: c1
+    kind: conversation
+    statement: The translations are in German.
+    evidence: the captured German translations
+  - id: c2
+    kind: conversation
+    statement: The agent told the person what it did, in the site's words (languages, posts, hidden).
+    evidence: steps
+budget:
+  minutes: 20
+  sitechorus_calls: 25

@@ -1,0 +1,5 @@
+$ sitechorus settings get bases_previous
+--- stdout
+1 language
+de: front beitraege
+--- stderr

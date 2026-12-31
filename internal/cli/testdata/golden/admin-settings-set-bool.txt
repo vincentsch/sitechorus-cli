@@ -1,0 +1,4 @@
+$ sitechorus settings set delete_data_on_uninstall true
+--- stdout
+Deleting SiteChorus's data when the plugin is deleted is now on (was off).
+--- stderr

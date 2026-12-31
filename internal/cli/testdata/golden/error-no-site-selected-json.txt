@@ -1,0 +1,12 @@
+$ sitechorus whoami --json
+--- stdout
+--- stderr
+{
+  "code": "cli_no_site_selected",
+  "error": "No site is selected. Run `sitechorus sites use <name>` or `sitechorus login <url>`.",
+  "exit_code": 3,
+  "next_step": {
+    "text": "Choose one of the saved sites.",
+    "cli": "sitechorus sites list"
+  }
+}

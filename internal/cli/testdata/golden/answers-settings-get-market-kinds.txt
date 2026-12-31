@@ -1,0 +1,4 @@
+$ sitechorus settings get market_page_taxonomies
+--- stdout
+category
+--- stderr

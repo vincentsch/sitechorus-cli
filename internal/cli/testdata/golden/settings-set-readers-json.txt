@@ -1,0 +1,135 @@
+$ sitechorus settings set translation_notes --edition es --local-facts keep --json
+--- stdout
+{
+  "action": "update_settings",
+  "changed": true,
+  "dry_run": false,
+  "fields": [
+    "translation_notes"
+  ],
+  "notes_changed": [
+    "es"
+  ],
+  "settings": {
+    "bases": {},
+    "bases_active": true,
+    "bases_main": {
+      "author": [
+        "author"
+      ],
+      "front": [
+        "blog"
+      ],
+      "page": [
+        "page"
+      ],
+      "search": [
+        "search"
+      ],
+      "taxonomies": {
+        "category": [
+          "category"
+        ],
+        "post_tag": [
+          "tag"
+        ]
+      }
+    },
+    "bases_previous": {},
+    "copied_meta_keys": [],
+    "delete_data_on_uninstall": false,
+    "glossary": [
+      {
+        "note": "Garden term.",
+        "term": "raised bed",
+        "translations": {
+          "de": "Hochbeet"
+        }
+      }
+    ],
+    "ignored_meta_keys": [],
+    "indexnow": {
+      "enabled": false,
+      "key_url": null,
+      "last": null,
+      "other_sender": null,
+      "pending": {
+        "launches": [],
+        "pages": 0
+      },
+      "sentence": "SiteChorus does not tell search engines about changes. They find new and changed pages on their next visit."
+    },
+    "keep_activity": "1_year",
+    "keep_old_change_records": "1_year",
+    "market_page_post_types": [],
+    "market_page_taxonomies": [],
+    "roles": {
+      "administrator": {
+        "manage": true,
+        "translate": true
+      },
+      "editor": {
+        "manage": false,
+        "translate": true
+      }
+    },
+    "rule_sources": {
+      "meta_keys": {},
+      "options": {},
+      "post_types": {},
+      "taxonomies": {}
+    },
+    "run_paid_jobs_without_confirmation": false,
+    "setup": {
+      "switcher_placed": false,
+      "translate_by_hand": false
+    },
+    "sources": {},
+    "suggestion": {
+      "enabled": false,
+      "home_when_missing": false,
+      "position": "bottom",
+      "texts": {}
+    },
+    "translatable_meta_keys": [],
+    "translatable_post_types": null,
+    "translatable_taxonomies": null,
+    "translated_now": {
+      "post_types": [
+        "post",
+        "page"
+      ],
+      "taxonomies": [
+        "category",
+        "post_tag"
+      ]
+    },
+    "translation_notes": {
+      "de": {
+        "form_of_address": "informal",
+        "instructions": "Keep product names in English.",
+        "local_facts": "explain",
+        "measurements": "readers_first",
+        "readers": "Austria"
+      },
+      "es": {
+        "form_of_address": "default",
+        "instructions": "",
+        "local_facts": "keep",
+        "measurements": "original_first"
+      }
+    },
+    "type_notes": {
+      "post_types": {},
+      "taxonomies": {}
+    },
+    "untranslated_post_types": [],
+    "untranslated_taxonomies": [],
+    "x_default": null
+  },
+  "summary": [
+    "Changed how to translate.",
+    "From now on, Spanish pages are translated with the new instructions."
+  ]
+}
+--- stderr

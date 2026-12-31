@@ -1,0 +1,5 @@
+$ sitechorus translate --edition de --status missing --source wordpress-ai --again
+--- stdout
+--- stderr
+Error: --again translates translations that exist, so it does not go with --status missing. Translate again with post IDs (`sitechorus translate 41 42 --edition de --again …`), or with one --edition alone for every page and post that has a version in it, narrowed with --status up_to_date, outdated or draft.
+Next: sitechorus translate --help

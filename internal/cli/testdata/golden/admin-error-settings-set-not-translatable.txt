@@ -1,0 +1,5 @@
+$ sitechorus settings set translatable_post_types post,attachment
+--- stdout
+--- stderr
+Error: These types can never be translated: attachment. Media files are shared by every language.
+Next: Leave these types out of the list.

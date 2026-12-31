@@ -1,0 +1,7 @@
+$ sitechorus translate 42 --edition de --source wordpress-ai --wait
+--- stdout
+Update of "Pruning roses" in German with WordPress AI: 1 of 1 done. 0 words.
+--- stderr
+Update of "Pruning roses" in German with WordPress AI: 1 post. None of the texts changed, so nothing has to be translated and it costs nothing.
+Started run 01JJ0B00000000000000000004: Update of "Pruning roses" in German with WordPress AI.
+Update of "Pruning roses" in German with WordPress AI… 1 of 1 done

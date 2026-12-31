@@ -1,0 +1,7 @@
+$ sitechorus translate 21 23 --edition es --source deepl --dry-run
+--- stdout
+2 posts into Spanish with DeepL: 2 posts, 30 words, about 160 characters. DeepL counts characters against your plan. This run needs about 160 characters, but your DeepL plan has 0 left. DeepL stops translating when they run out.
+Estimate 01JJ0B00000000000000000002 is valid for one hour.
+Nothing was changed. To start exactly this run:
+  sitechorus translate 21 23 --edition es --source deepl --confirm-estimate 01JJ0B00000000000000000002 --yes
+--- stderr

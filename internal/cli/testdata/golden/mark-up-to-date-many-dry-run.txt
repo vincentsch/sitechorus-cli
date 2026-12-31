@@ -1,0 +1,32 @@
+$ sitechorus mark-up-to-date 50 --edition de --dry-run
+--- stdout
+Dry run. The site would:
+231 parts still have the same text as the English original, such as "Complete garden guide". Check them side by side before you mark the translation as up to date.
+Mark post 101 (de) as up to date: accept the original as it is now for every part the translation has.
+This does not stop the tracking: when the original changes later, the translation shows as outdated again, with the parts that changed.
+Parts that still have the original's text (20 of 231):
+  title        Complete garden guide
+  blocks/0/p   Step 1: read <1>the notes</1> first.
+  blocks/1/p   Step 2 of the garden guide.
+  blocks/2/p   Step 3 of the garden guide.
+  blocks/3/p   Step 4 of the garden guide.
+  blocks/4/p   Step 5 of the garden guide.
+  blocks/5/p   Step 6 of the garden guide.
+  blocks/6/p   Step 7 of the garden guide.
+  blocks/7/p   Step 8 of the garden guide.
+  blocks/8/p   Step 9 of the garden guide.
+  blocks/9/p   Step 10 of the garden guide.
+  blocks/10/p  Step 11: read <1>the notes</1> first.
+  blocks/11/p  Step 12 of the garden guide.
+  blocks/12/p  Step 13 of the garden guide.
+  blocks/13/p  Step 14 of the garden guide.
+  blocks/14/p  Step 15 of the garden guide.
+  blocks/15/p  Step 16 of the garden guide.
+  blocks/16/p  Step 17 of the garden guide.
+  blocks/17/p  Step 18 of the garden guide.
+  blocks/18/p  Step 19 of the garden guide.
+  and 211 more
+Next: Compare these parts with the original, translate them and send them back with segments apply.
+Run: sitechorus segments get 50 --edition de
+--- stderr
+Nothing was changed.

@@ -1,0 +1,4 @@
+$ sitechorus settings get keep_activity
+--- stdout
+1 year. Older entries are deleted once a day.
+--- stderr

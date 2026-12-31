@@ -1,0 +1,8 @@
+$ sitechorus jobs wait 01JJ0B00000000000000000001
+--- stdout
+2 posts into German with WordPress AI: 2 of 2 done. 30 words.
+--- stderr
+Paused: WordPress AI cannot translate right now. SiteChorus tries again at 09:05 and goes on by itself when WordPress AI works again. Nothing waiting was charged.
+2 posts into German with WordPress AI… 0 of 2 done
+Paused: WordPress AI cannot translate right now. SiteChorus tries again at 09:30 and goes on by itself when WordPress AI works again. Nothing waiting was charged.
+2 posts into German with WordPress AI… 2 of 2 done

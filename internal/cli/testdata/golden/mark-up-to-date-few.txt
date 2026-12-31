@@ -1,0 +1,11 @@
+$ sitechorus mark-up-to-date 21 --edition de
+--- stdout
+2 parts still had the same text as the English original, such as "Plum cake: the first paragraph.". Marking did not change them: edit them side by side, or translate the page again.
+Marked post 100 (de) as up to date: it now counts as matching the original as it is, for every part. Its text did not change.
+This does not stop the tracking: when the original changes later, the translation shows as outdated again, with the parts that changed.
+Parts that still have the original's text (2):
+  blocks/0/p  Plum cake: the first paragraph.
+  blocks/1/p  Read <1>the whole story</1> on the blog, with every step of the dough…
+Next: Compare these parts with the original, translate them and send them back with segments apply.
+Run: sitechorus segments get 21 --edition de
+--- stderr

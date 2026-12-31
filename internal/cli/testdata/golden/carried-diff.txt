@@ -1,0 +1,11 @@
+$ sitechorus diff 42 --edition de
+--- stdout
+German version of post 42: outdated, 4 changes outside the texts.
+
+Outside the texts:
+  Link changed: our pruning guide
+  Link changed: Order roses
+  Image new: roses.jpg
+  Layout moved: Prune in early spring.
+Nothing has to be translated for this update, so it costs nothing. What someone changed in the translation stays.
+Carry it out with: sitechorus sync 42 --edition de --update

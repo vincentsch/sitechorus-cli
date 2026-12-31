@@ -1,0 +1,12 @@
+$ sitechorus translate 23 --edition es --source wordpress-ai --yes --wait
+--- stdout
+"Rye bread" into Spanish with WordPress AI: 0 of 1 done, 1 failed.
+  post "Rye bread" into Spanish: The translation did not keep the link markers in 1 part.
+--- stderr
+"Rye bread" into Spanish with WordPress AI: 1 post, about 15 words. Runs with your key; WordPress AI does not report a price.
+Estimate 01JJ0B00000000000000000001 is valid for one hour.
+Started run 01JJ0B00000000000000000001: "Rye bread" into Spanish with WordPress AI.
+"Rye bread" into Spanish with WordPress AI… 1 of 1 done
+Error: Run 01JJ0B00000000000000000001 ended with failed items: 0 of 1 done, 1 failed.
+Next: Start a new run for exactly the failed items.
+Run: sitechorus jobs retry 01JJ0B00000000000000000001

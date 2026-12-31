@@ -1,0 +1,6 @@
+$ sitechorus site-texts set de --set blogname=Mein Garten --set blogdescription=Notizen aus einem kleinen Garten --dry-run
+--- stdout
+Dry run. The site would:
+Change the site title and the tagline in German.
+--- stderr
+Nothing was changed.

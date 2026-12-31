@@ -1,0 +1,10 @@
+$ sitechorus jobs show 01JJ0B00000000000000000001
+--- stdout
+Run 01JJ0B00000000000000000001: "Pruning roses" into German again with WordPress AI.
+State: failed. 0 of 1 done, 1 failed. Created 2026-11-07 09:00 UTC.
+
+PAGE                  LANGUAGE  RESULT  NOTE
+post "Pruning roses"  German    failed  The translation did not keep the link markers in 1 part.
+
+Retry the failed items with: sitechorus jobs retry 01JJ0B00000000000000000001
+--- stderr

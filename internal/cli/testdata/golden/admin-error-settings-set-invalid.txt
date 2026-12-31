@@ -1,0 +1,9 @@
+$ sitechorus settings set glossary --file <dir>/invalid.json
+--- stdout
+--- stderr
+Error: The site did not save the setting (3 problems):
+glossary[1].term: The glossary lists "Compost" twice.
+glossary[2].translations.fr: There is no language with the ID "fr".
+glossary[3].term: This value cannot be empty.
+Next: Fix the fields named in the error and send the setting again.
+Run: sitechorus settings get

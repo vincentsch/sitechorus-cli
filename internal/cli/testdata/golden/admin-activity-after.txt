@@ -1,0 +1,10 @@
+$ sitechorus activity --limit 5
+--- stdout
+TIME                  WHO                         WHAT                              OBJECT
+2026-11-07 09:00 UTC  user 1 with sitechorus-cli  Started an import from Polylang.  -
+2026-11-07 09:00 UTC  user 1 with sitechorus-cli  Started an import from Polylang.  -
+2026-11-07 09:00 UTC  user 1 with sitechorus-cli  Started an import from Polylang.  -
+2026-11-07 09:00 UTC  user 1 with sitechorus-cli  Started an import from Polylang.  -
+2026-11-07 09:00 UTC  user 1 with sitechorus-cli  Started an import from Polylang.  -
+--- stderr
+More results: run again with --cursor YWN0aXZpdHk6MDFKQUNUMDAwMDAwMDAwMDAwMDAwMDAwMjY, or use --all.

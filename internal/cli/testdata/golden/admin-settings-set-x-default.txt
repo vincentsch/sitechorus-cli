@@ -1,0 +1,5 @@
+$ sitechorus settings set x_default es
+--- stdout
+Default version for search engines (x-default) is now es (was the main language).
+Spanish is hidden. Pages get no x-default link until Spanish goes live.
+--- stderr

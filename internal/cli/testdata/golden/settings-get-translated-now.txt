@@ -1,0 +1,4 @@
+$ sitechorus settings get translated_now
+--- stdout
+post and page (content types); category and post_tag (taxonomies)
+--- stderr

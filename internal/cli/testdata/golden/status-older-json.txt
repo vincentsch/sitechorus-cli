@@ -1,0 +1,126 @@
+$ sitechorus status --json
+--- stdout
+{
+  "attention": null,
+  "cli": {
+    "version": "dev"
+  },
+  "coverage_available": false,
+  "coverage_counted": null,
+  "editions": [
+    {
+      "auto_translate_new": {
+        "by": null,
+        "on": false,
+        "sentence": null,
+        "since": null,
+        "source": null
+      },
+      "content_policy": "hide",
+      "content_policy_text": null,
+      "coverage": null,
+      "direction": "ltr",
+      "id": "en",
+      "images_missing": null,
+      "language": "en",
+      "locale": "en_US",
+      "main": true,
+      "name": "English",
+      "native_name": "English",
+      "state": "live",
+      "update_rule": "publish",
+      "update_rule_text": null,
+      "url": "http://fake-site.test/older/"
+    },
+    {
+      "auto_translate_new": {
+        "by": null,
+        "on": false,
+        "sentence": "New pages and posts in English are not translated into German automatically.",
+        "since": null,
+        "source": null
+      },
+      "content_policy": "hide",
+      "content_policy_text": null,
+      "coverage": null,
+      "direction": "ltr",
+      "id": "de",
+      "images_missing": null,
+      "language": "de",
+      "locale": "de_DE",
+      "main": false,
+      "name": "German",
+      "native_name": "Deutsch",
+      "state": "live",
+      "update_rule": "publish",
+      "update_rule_text": null,
+      "url": "http://fake-site.test/older/de/"
+    },
+    {
+      "auto_translate_new": {
+        "by": null,
+        "on": false,
+        "sentence": "New pages and posts in English are not translated into Spanish automatically.",
+        "since": null,
+        "source": null
+      },
+      "content_policy": "hide",
+      "content_policy_text": null,
+      "coverage": null,
+      "direction": "ltr",
+      "id": "es",
+      "images_missing": null,
+      "language": "es",
+      "locale": "es_ES",
+      "main": false,
+      "name": "Spanish",
+      "native_name": "Español",
+      "state": "hidden",
+      "update_rule": "publish",
+      "update_rule_text": null,
+      "url": "http://fake-site.test/older/es/"
+    },
+    {
+      "auto_translate_new": {
+        "by": null,
+        "on": false,
+        "sentence": "New pages and posts in English are not translated into Empty automatically.",
+        "since": null,
+        "source": null
+      },
+      "content_policy": "hide",
+      "content_policy_text": null,
+      "coverage": null,
+      "direction": "ltr",
+      "id": "empty",
+      "images_missing": null,
+      "language": "eo",
+      "locale": "eo",
+      "main": false,
+      "name": "Empty",
+      "native_name": "Empty",
+      "state": "hidden",
+      "update_rule": "publish",
+      "update_rule_text": null,
+      "url": "http://fake-site.test/older/empty/"
+    }
+  ],
+  "login": {
+    "credential_source": "environment",
+    "profile": null,
+    "scopes": [
+      "read",
+      "write",
+      "translate",
+      "manage"
+    ],
+    "user": "Fixture Admin"
+  },
+  "site": {
+    "guide": null,
+    "name": "Fixture Site",
+    "plugin_version": "0.1.0",
+    "url": "http://fake-site.test/older"
+  }
+}
+--- stderr

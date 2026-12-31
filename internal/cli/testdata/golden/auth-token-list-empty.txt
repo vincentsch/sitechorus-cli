@@ -1,0 +1,4 @@
+$ sitechorus auth token list
+--- stdout
+You have no personal access tokens on this site. Create one with: sitechorus auth token create --name <name>
+--- stderr

@@ -1,0 +1,5 @@
+$ sitechorus settings set glossary --file <dir>/glossary.json
+--- stdout
+Replaced the glossary: 2 terms (was 1).
+From now on, German and Spanish pages are translated with the new instructions. SiteChorus offers to translate the 3 German pages again under Needs attention.
+--- stderr

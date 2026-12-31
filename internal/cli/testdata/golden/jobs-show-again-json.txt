@@ -1,0 +1,133 @@
+$ sitechorus jobs show 01JJ0B00000000000000000001 --json
+--- stdout
+{
+  "by": {
+    "automatic": null,
+    "channel": "api",
+    "client": "sitechorus-cli",
+    "connection": null,
+    "user": 1
+  },
+  "cancel_requested": false,
+  "confirm": null,
+  "cost": null,
+  "cost_sentence": null,
+  "counts": {
+    "failed": 1
+  },
+  "created_at": "2026-11-07T09:00:00Z",
+  "creation_status": "publish",
+  "editions": [
+    "de"
+  ],
+  "error_code": null,
+  "estimate": {
+    "adapted_left_out": 0,
+    "allowance": null,
+    "characters": null,
+    "cost": null,
+    "edited_by_hand": 1,
+    "existing": 1,
+    "expires_at": "2026-11-07T10:00:00Z",
+    "id": "01JJ0B00000000000000000001",
+    "include_edited": false,
+    "indirect_left_out": null,
+    "items": {
+      "create": 0,
+      "failed": 0,
+      "kept_for_decision": 0,
+      "left_outdated": 0,
+      "skipped": 0,
+      "total": 1,
+      "update": 1
+    },
+    "kept": 0,
+    "left_out": [],
+    "left_out_more": 0,
+    "media": 0,
+    "media_items": 0,
+    "note": null,
+    "operation": "again",
+    "outside_coverage": null,
+    "paid": true,
+    "post_types": {
+      "post": 1
+    },
+    "posts": 1,
+    "reused": null,
+    "segments": 2,
+    "sentence": "1 post, about 6 words. Runs with your key; WordPress AI does not report a price. 1 part you edited by hand stays as it is.",
+    "skipped_unsupported": 0,
+    "strings": 0,
+    "taxonomies": {},
+    "terms": 0,
+    "title": "\"Pruning roses\" into German again with WordPress AI",
+    "unit": "words",
+    "unpublished_left_out": 0,
+    "words": 6,
+    "work_editions": 1,
+    "work_objects": 1
+  },
+  "expires_at": null,
+  "finished_at": "2026-11-07T09:00:00Z",
+  "id": "01JJ0B00000000000000000001",
+  "include_edited": false,
+  "items": [
+    {
+      "action": "update",
+      "edition": "de",
+      "error": {
+        "code": "sitechorus_placeholder_mismatch",
+        "details": {},
+        "message": "The translation did not keep the link markers in 1 part.",
+        "next_step": {
+          "cli": "sitechorus jobs retry 01JJ0B00000000000000000001",
+          "docs": "https://www.sitechorus.com/docs/api/errors/#sitechorus_placeholder_mismatch",
+          "text": "Retry the failed items."
+        }
+      },
+      "id": "01JJ1T00000000000000000001",
+      "kept": 1,
+      "note": null,
+      "object": {
+        "id": 42,
+        "kind": "post"
+      },
+      "parts_kept": 0,
+      "parts_updated": 0,
+      "post": 42,
+      "reserved": 6,
+      "segments": 2,
+      "spent": 0,
+      "status": "failed",
+      "title": "Pruning roses",
+      "translation": 43,
+      "words": 6
+    }
+  ],
+  "key": null,
+  "kind": "translate",
+  "operation": "again",
+  "paid": true,
+  "paused": null,
+  "progress": {
+    "done": 1,
+    "failed": 1,
+    "total": 1
+  },
+  "released": 0,
+  "reserved": 0,
+  "selection": {
+    "ids": [
+      42
+    ]
+  },
+  "source": "wordpress-ai",
+  "spent": 0,
+  "started_at": "2026-11-07T09:00:00Z",
+  "status": "failed",
+  "summary": "0 of 1 done, 1 failed.",
+  "title": "\"Pruning roses\" into German again with WordPress AI",
+  "unit": "words"
+}
+--- stderr

@@ -1,0 +1,5 @@
+$ sitechorus sources set deepl --secret api_key < deepl-key.txt
+--- stdout
+--- stderr
+Error: DeepL did not answer. Try again in a minute.
+Next: Wait a minute, then try again.

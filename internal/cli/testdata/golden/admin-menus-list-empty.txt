@@ -1,0 +1,4 @@
+$ sitechorus menus list
+--- stdout
+The site has no menus.
+--- stderr

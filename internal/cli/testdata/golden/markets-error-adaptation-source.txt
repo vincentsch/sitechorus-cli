@@ -1,0 +1,5 @@
+$ sitechorus translations add 15 --edition de-at --role adaptation --source unspar
+--- stdout
+--- stderr
+Error: An adapted version is never translated by a source, so --role adaptation does not go with --source. Leave out --source to make the adapted version as a copy.
+Next: sitechorus translations add --help

@@ -1,0 +1,6 @@
+$ sitechorus sources test deepl
+--- stdout
+--- stderr
+Checking deepl: this makes a real call to its provider.
+Error: DeepL is not ready: no key saved.
+Next: Add your key in Translation sources.

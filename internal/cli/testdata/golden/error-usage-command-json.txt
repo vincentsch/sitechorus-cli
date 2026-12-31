@@ -1,0 +1,12 @@
+$ sitechorus bogus --json
+--- stdout
+--- stderr
+{
+  "code": "cli_usage",
+  "error": "sitechorus has no command \"bogus\".",
+  "exit_code": 1,
+  "next_step": {
+    "text": "See the commands it has.",
+    "cli": "sitechorus --help"
+  }
+}

@@ -1,0 +1,6 @@
+$ sitechorus switcher place header --dry-run
+--- stdout
+Dry run. The site would:
+Place the language switcher in the header.
+--- stderr
+Nothing was changed.

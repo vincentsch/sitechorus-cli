@@ -1,0 +1,5 @@
+$ sitechorus seo check --again
+--- stdout
+--- stderr
+Error: seo check has no --again flag.
+Next: sitechorus seo check --help

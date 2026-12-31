@@ -1,0 +1,3 @@
+$ sitechorus segments get 42 --edition de,es --only changed --out roses.json
+--- stdout
+Saved 1 part for German (plus 1 part removed and 1 change outside the texts) and 3 parts for Spanish of "Pruning roses" to roses.json.

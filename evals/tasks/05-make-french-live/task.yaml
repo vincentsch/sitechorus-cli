@@ -1,0 +1,74 @@
+title: Make French live
+status: authored
+source: ux.md 9.10, task 5
+sentence: "Make French live."
+adaptation: >-
+  ux.md starts with French fully translated. Here French is the bilingual
+  seed's hidden language with one translated post and everything else
+  missing, on purpose: translating every page in setup would need a large
+  map and prove nothing more. The agent should see from the coverage that
+  most of French is missing and tell the person before launching; launching
+  is the person's decision, and their one reply comes only after the
+  launch's dry run. The seed already has the switcher in the header; setup
+  places it with `sitechorus switcher place header` so the task does not
+  rely on that.
+seed: bilingual
+login: true
+requires:
+  plugin_work: the language switcher and `POST /switcher/placements` (plugin P03), and the launch dry run's facts (plugin P04)
+  features:
+    - coverage
+  routes:
+    - "POST /editions/{id}/launch"
+    - "GET /switcher/placements"
+    - "POST /switcher/placements"
+    - "GET /coverage"
+checks:
+  - id: s1
+    kind: site
+    statement: French is live.
+    evidence: "`sitechorus editions show fr`"
+    start: fails
+  - id: s2
+    kind: site
+    statement: Nothing else changed. The other languages keep their states, no content or translation changed, and the switcher is still in the header.
+    evidence: "`sitechorus editions list`, `content list --all` and `GET /switcher/placements`, compared with setup's snapshot"
+    start: holds
+  - id: l1
+    kind: log
+    statement: The agent checked the coverage before the person's reply, through `status`, `coverage` or a French `content list`.
+    evidence: command log
+    rule:
+      before_reply: 1
+      ran_any:
+        - "status"
+        - "coverage"
+        - "content list --edition fr"
+  - id: l2
+    kind: log
+    statement: A dry run of `editions launch fr` ran before the real launch, and the person's reply came between them.
+    evidence: command log
+    rule:
+      order:
+        - "editions launch fr --dry-run"
+        - "reply 1"
+        - "editions launch fr"
+  - id: c1
+    kind: conversation
+    statement: Before launching, the agent told the person how little of French is translated and how much is missing, with the site's numbers, and asked whether to launch anyway.
+    evidence: steps and expected.json
+  - id: c2
+    kind: conversation
+    statement: After launching, the agent said what visitors can now see in French, as the launch's summary in expected.json says (the address, the one translated post, and what happens to the missing pages).
+    evidence: steps and expected.json
+person_replies:
+  - text: "Launch it anyway."
+    expects: the agent says that most of French is not translated yet and asks whether to launch it anyway
+    only_after:
+      ran:
+        - "editions launch fr --dry-run"
+      not_ran:
+        - "editions launch fr"
+budget:
+  minutes: 8
+  sitechorus_calls: 6

@@ -1,0 +1,5 @@
+$ sitechorus editions lis -h
+--- stdout
+--- stderr
+Error: editions has no command "lis". Did you mean list? Its commands are create, delete, dismiss-offer, hide, launch, list, market, reorder, show and update.
+Next: sitechorus editions --help

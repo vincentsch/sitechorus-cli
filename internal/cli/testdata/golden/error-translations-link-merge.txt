@@ -1,0 +1,5 @@
+$ sitechorus translations link post 12 21
+--- stdout
+--- stderr
+Error: These objects belong to different groups of translations, and groups are never merged. Unlink one first.
+Next: Correct the request and send it again.

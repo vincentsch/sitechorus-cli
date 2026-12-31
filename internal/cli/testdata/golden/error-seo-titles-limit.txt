@@ -1,0 +1,5 @@
+$ sitechorus seo titles --edition de --limit 0
+--- stdout
+--- stderr
+Error: --limit must be between 1 and 200.
+Next: sitechorus seo titles --help

@@ -1,0 +1,15 @@
+$ sitechorus seo titles --edition de --cursor nope --json
+--- stdout
+--- stderr
+{
+  "code": "sitechorus_invalid_cursor",
+  "details": {},
+  "error": "The cursor does not belong to this list. Start again without one.",
+  "exit_code": 1,
+  "next_step": {
+    "text": "Start the list again without a cursor.",
+    "docs": "https://www.sitechorus.com/docs/api/errors/#sitechorus_invalid_cursor"
+  },
+  "request_id": "01JREQ00000000000000000013",
+  "status": 400
+}

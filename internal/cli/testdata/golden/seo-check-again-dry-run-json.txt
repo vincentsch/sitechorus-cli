@@ -1,0 +1,23 @@
+$ sitechorus seo check-again --dry-run --json
+--- stdout
+{
+  "action": "check_seo",
+  "changed": true,
+  "checked_at": null,
+  "counts": {
+    "error": 0,
+    "notice": 0,
+    "warning": 0
+  },
+  "dry_run": true,
+  "findings": null,
+  "next_step": null,
+  "progress": null,
+  "sentence": "SiteChorus has not checked this site yet.",
+  "started_at": null,
+  "status": "never",
+  "summary": [
+    "SiteChorus would check what search engines see."
+  ]
+}
+--- stderr

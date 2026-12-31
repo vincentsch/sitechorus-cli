@@ -1,0 +1,6 @@
+$ sitechorus site-texts get
+--- stdout
+KEY              TEXT        EN (MAIN)                  DE             EMPTY  ES
+blogname         Site title  Fixture Site               Fixture Seite  -      -
+blogdescription  Tagline     Notes from a small garden  -              -      -
+--- stderr

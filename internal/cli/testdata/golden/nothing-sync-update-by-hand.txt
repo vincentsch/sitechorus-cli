@@ -1,0 +1,5 @@
+$ sitechorus sync 40 --edition de --update --source manual
+--- stdout
+"Watering tomatoes" into German by hand: Update it by hand.
+No run was started.
+--- stderr

@@ -1,0 +1,16 @@
+$ sitechorus doctor
+--- stdout
+Site: http://fake-site.test
+pass  Site: http://fake-site.test answered.
+pass  SiteChorus: SiteChorus 0.2.0 is active, with API version 1.
+pass  Permalinks: The site uses pretty permalinks.
+pass  Authorization header: The Authorization header reaches WordPress.
+pass  HTTPS: The site uses plain HTTP, which SiteChorus allows on a development host.
+fail  Login: You are not logged in to http://fake-site.test.
+      Fix: Run `sitechorus login http://fake-site.test`.
+skip  Access token: Not checked, because there is no login.
+skip  Renewal: Not checked, because there is no login.
+skip  Scopes: Not checked, because there is no login.
+--- stderr
+Error: There is no usable login for http://fake-site.test.
+Next: sitechorus login http://fake-site.test --no-browser

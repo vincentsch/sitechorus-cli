@@ -1,0 +1,5 @@
+$ sitechorus whoami
+--- stdout
+--- stderr
+Error: You are not logged in to a site. Run `sitechorus login <url>`.
+Next: sitechorus login <address> --no-browser

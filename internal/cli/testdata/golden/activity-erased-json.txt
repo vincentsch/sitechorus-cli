@@ -1,0 +1,148 @@
+$ sitechorus activity --limit 9 --json
+--- stdout
+{
+  "items": [
+    {
+      "action": "personal_data_erased",
+      "channel": "admin",
+      "client": "",
+      "connection": "",
+      "created_at": "2026-11-07T09:00:00Z",
+      "details": {
+        "activity_entries": 6,
+        "connected_tools": 1,
+        "personal_access_tokens": 0,
+        "runs": 0
+      },
+      "edition": "",
+      "group": "",
+      "id": "01JACT00000000000000000012",
+      "kind": "settings",
+      "message": "Erased the personal data SiteChorus kept about a user: 6 activity entries anonymised, 1 connected tool ended.",
+      "object": null,
+      "user_id": 1
+    },
+    {
+      "action": "settings_changed",
+      "channel": "cli",
+      "client": "",
+      "connection": "",
+      "created_at": "2026-11-07T09:00:00Z",
+      "details": {},
+      "edition": "",
+      "group": "",
+      "id": "01JACT00000000000000000011",
+      "kind": "settings",
+      "message": "Changed how long old change records are kept.",
+      "object": null,
+      "user_id": 8
+    },
+    {
+      "action": "job_finished",
+      "channel": "automatic",
+      "client": "",
+      "connection": "",
+      "created_at": "2026-11-07T09:00:00Z",
+      "details": {},
+      "edition": "es",
+      "group": "",
+      "id": "01JACT00000000000000000010",
+      "kind": "runs",
+      "message": "UnSpar updated 1 translation by itself.",
+      "object": null,
+      "user_id": 8
+    },
+    {
+      "action": "auto_updates_stopped",
+      "channel": "system",
+      "client": "",
+      "connection": "",
+      "created_at": "2026-11-07T09:00:00Z",
+      "details": {},
+      "edition": "",
+      "group": "",
+      "id": "01JACT00000000000000000009",
+      "kind": "other",
+      "message": "Automatic updates stopped: the monthly cap is reached.",
+      "object": null,
+      "user_id": 0
+    },
+    {
+      "action": "job_finished",
+      "channel": "automatic",
+      "client": "",
+      "connection": "",
+      "created_at": "2026-11-07T09:00:00Z",
+      "details": {},
+      "edition": "de",
+      "group": "",
+      "id": "01JACT00000000000000000008",
+      "kind": "runs",
+      "message": "UnSpar updated 2 translations by itself.",
+      "object": null,
+      "user_id": 0
+    },
+    {
+      "action": "edition_launched",
+      "channel": "api",
+      "client": "",
+      "connection": "",
+      "created_at": "2026-11-07T09:00:00Z",
+      "details": {},
+      "edition": "fr",
+      "group": "",
+      "id": "01JACT00000000000000000007",
+      "kind": "languages",
+      "message": "Made French live.",
+      "object": null,
+      "user_id": 0
+    },
+    {
+      "action": "settings_changed",
+      "channel": "api",
+      "client": "",
+      "connection": "",
+      "created_at": "2026-11-07T09:00:00Z",
+      "details": {},
+      "edition": "",
+      "group": "",
+      "id": "01JACT00000000000000000006",
+      "kind": "settings",
+      "message": "Changed the glossary.",
+      "object": null,
+      "user_id": 0
+    },
+    {
+      "action": "settings_changed",
+      "channel": "cli",
+      "client": "",
+      "connection": "",
+      "created_at": "2026-11-07T09:00:00Z",
+      "details": {},
+      "edition": "",
+      "group": "",
+      "id": "01JACT00000000000000000005",
+      "kind": "settings",
+      "message": "Changed how long activity is kept.",
+      "object": null,
+      "user_id": 0
+    },
+    {
+      "action": "edition_created",
+      "channel": "admin",
+      "client": "",
+      "connection": "",
+      "created_at": "2026-11-07T09:00:00Z",
+      "details": {},
+      "edition": "fr",
+      "group": "",
+      "id": "01JACT00000000000000000004",
+      "kind": "languages",
+      "message": "Added French, hidden at /fr/.",
+      "object": null,
+      "user_id": 0
+    }
+  ],
+  "next_cursor": "YWN0aXZpdHk6MDFKQUNUMDAwMDAwMDAwMDAwMDAwMDAwMDQ"
+}
+--- stderr

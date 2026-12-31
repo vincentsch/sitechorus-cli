@@ -1,0 +1,20 @@
+$ sitechorus set-role 14 none --json
+--- stdout
+{
+  "action": "change_role",
+  "changed": true,
+  "dry_run": false,
+  "edition": "en",
+  "object": {
+    "id": 14,
+    "kind": "post"
+  },
+  "previous_role": "market_only",
+  "role": null,
+  "status": null,
+  "summary": [
+    "\"Contact\" is no longer only in English.",
+    "Other languages treat it like any other page again."
+  ]
+}
+--- stderr

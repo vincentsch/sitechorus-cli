@@ -1,0 +1,4 @@
+$ sitechorus editions reorder en fr de es it empty
+--- stdout
+New order: en, fr, de, es, it, empty.
+--- stderr

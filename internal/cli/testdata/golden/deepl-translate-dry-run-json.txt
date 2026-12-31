@@ -1,0 +1,60 @@
+$ sitechorus translate --edition de --status missing --type post --source deepl --dry-run --json
+--- stdout
+{
+  "dry_run": true,
+  "estimate": {
+    "adapted_left_out": 0,
+    "allowance": {
+      "checked_at": "2026-11-07T09:00:00Z",
+      "left": 480000,
+      "limit": 500000,
+      "unit": "characters",
+      "used": 20000
+    },
+    "characters": 6911,
+    "cost": null,
+    "edited_by_hand": 0,
+    "existing": 0,
+    "expires_at": "2026-11-07T10:00:00Z",
+    "id": "01JJ0B00000000000000000002",
+    "include_edited": false,
+    "indirect_left_out": null,
+    "items": {
+      "create": 4,
+      "failed": 0,
+      "kept_for_decision": 0,
+      "left_outdated": 0,
+      "skipped": 0,
+      "total": 4,
+      "update": 0
+    },
+    "kept": 0,
+    "left_out": [],
+    "left_out_more": 0,
+    "media": 0,
+    "media_items": 0,
+    "note": null,
+    "operation": "run",
+    "outside_coverage": null,
+    "paid": true,
+    "post_types": {
+      "post": 4
+    },
+    "posts": 4,
+    "reused": null,
+    "segments": 244,
+    "sentence": "4 posts, 1,427 words, about 6,900 characters. DeepL counts characters against your plan. Your DeepL plan has 480,000 characters left.",
+    "skipped_unsupported": 0,
+    "strings": 0,
+    "taxonomies": {},
+    "terms": 0,
+    "title": "4 posts into German with DeepL",
+    "unit": "characters",
+    "unpublished_left_out": 0,
+    "words": 1427,
+    "work_editions": 1,
+    "work_objects": 4
+  },
+  "job": null
+}
+--- stderr

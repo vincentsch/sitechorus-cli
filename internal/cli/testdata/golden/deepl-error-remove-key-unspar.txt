@@ -1,0 +1,5 @@
+$ sitechorus sources set unspar --remove-key
+--- stdout
+--- stderr
+Error: UnSpar's key is not removed this way. Disconnect UnSpar instead.
+Next: Fix every field listed in details.errors and send the change again.

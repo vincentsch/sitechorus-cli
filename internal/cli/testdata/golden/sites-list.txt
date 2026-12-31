@@ -1,0 +1,6 @@
+$ sitechorus sites list
+--- stdout
+   NAME             URL                     USER           LOGIN
+*  fake-site-test  http://fake-site.test  Fixture Admin  logged in
+   other            http://fake-site.test  Fixture Admin  logged in
+--- stderr

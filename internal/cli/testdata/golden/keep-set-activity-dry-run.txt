@@ -1,0 +1,5 @@
+$ sitechorus settings set keep_activity 2_years --dry-run
+--- stdout
+Set how long activity is kept to 2 years (was 1 year).
+--- stderr
+Nothing was changed.

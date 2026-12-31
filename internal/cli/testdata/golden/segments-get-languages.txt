@@ -1,0 +1,18 @@
+$ sitechorus segments get 42 --edition de,es
+--- stdout
+German (de)
+3 parts of "Pruning roses" for German.
+KEY         KIND       STATUS                       TEXT
+title       title      up_to_date                   Pruning roses
+blocks/0/p  paragraph  up_to_date                   Prune in early spring.
+blocks/1/p  paragraph  up_to_date (edited by hand)  Cut above an outward bud.
+
+Spanish (es)
+4 parts of "Pruning roses" for Spanish.
+KEY         KIND       STATUS   TEXT
+title       title      missing  Pruning roses
+slug        slug       missing  pruning-roses
+blocks/0/p  paragraph  missing  Prune in early spring.
+blocks/1/p  paragraph  missing  Cut above an outward bud.
+--- stderr
+Get the parts as JSON with: sitechorus segments get 42 --edition de,es --json > parts.json

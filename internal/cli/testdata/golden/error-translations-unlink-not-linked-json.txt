@@ -1,0 +1,12 @@
+$ sitechorus translations unlink term 8 --confirm --json
+--- stdout
+--- stderr
+{
+  "code": "cli_not_linked",
+  "details": {
+    "id": 8,
+    "kind": "term"
+  },
+  "error": "This term is not linked to any translations.",
+  "exit_code": 1
+}

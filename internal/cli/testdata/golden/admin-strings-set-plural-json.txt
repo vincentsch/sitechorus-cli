@@ -1,0 +1,49 @@
+$ sitechorus strings set 105 --edition es --plural %s comentario --plural %s comentarios --json
+--- stdout
+{
+  "action": "translate_string",
+  "changed": true,
+  "dry_run": false,
+  "files": {
+    "directory": "wp-content/languages/sitechorus",
+    "next_step": null,
+    "pending": false,
+    "writable": true
+  },
+  "string": {
+    "context": null,
+    "domain": "fixture-theme",
+    "edition": "es",
+    "forms": 2,
+    "id": 105,
+    "language_pack": null,
+    "placeholders": [
+      "%s"
+    ],
+    "plural": "%s comments",
+    "seen": true,
+    "shown_to_visitors": true,
+    "source": {
+      "kind": "theme",
+      "name": "Fixture theme",
+      "slug": "fixture-theme"
+    },
+    "status": "translated",
+    "text": "%s comment",
+    "translated_by": "person",
+    "translation": {
+      "origin": "person",
+      "plural": [
+        "%s comentario",
+        "%s comentarios"
+      ],
+      "updated_at": "2026-11-02T08:00:00Z",
+      "updated_by": 1
+    }
+  },
+  "summary": [
+    "Saved \"%s comentario\" as the Spanish text of \"%s comment\".",
+    "Spanish is hidden, so visitors see it once Spanish goes live."
+  ]
+}
+--- stderr

@@ -1,0 +1,118 @@
+$ sitechorus content list --limit 2 --json
+--- stdout
+{
+  "items": [
+    {
+      "edition": "en",
+      "group": "01JGR0VP000000000000000001",
+      "id": 12,
+      "kind": "post",
+      "links": {
+        "admin": "http://fake-site.test/wp-admin/post.php?post=12\u0026action=edit",
+        "api": "http://fake-site.test/wp-json/sitechorus/v1/content/post/12",
+        "view": "http://fake-site.test/?p=12"
+      },
+      "modified_at": "2026-10-01T09:00:00Z",
+      "post_status": "publish",
+      "role": "original",
+      "title": "Hello world",
+      "translations": {
+        "de": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": 13,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": "translation",
+          "status": "unknown_baseline",
+          "taken_by": null,
+          "url": null
+        },
+        "es": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        },
+        "fr": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        }
+      },
+      "type": "post",
+      "words": 112
+    },
+    {
+      "edition": "de",
+      "group": "01JGR0VP000000000000000001",
+      "id": 13,
+      "kind": "post",
+      "links": {
+        "admin": "http://fake-site.test/wp-admin/post.php?post=13\u0026action=edit",
+        "api": "http://fake-site.test/wp-json/sitechorus/v1/content/post/13",
+        "view": "http://fake-site.test/?p=13"
+      },
+      "modified_at": "2026-10-02T09:00:00Z",
+      "post_status": "publish",
+      "role": "translation",
+      "title": "Hallo Welt",
+      "translations": {
+        "en": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": 12,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": "original",
+          "status": null,
+          "taken_by": null,
+          "url": null
+        },
+        "es": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        },
+        "fr": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        }
+      },
+      "type": "post",
+      "words": 113
+    }
+  ],
+  "next_cursor": "Y29udGVudDpwb3N0IDEz"
+}
+--- stderr

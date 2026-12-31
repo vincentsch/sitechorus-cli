@@ -1,0 +1,6 @@
+$ sitechorus settings get bases
+--- stdout
+1 language
+main language: front none; author author; search search; page page; category category; post_tag tag
+de: front thema (main none; no effect while the permalink structure starts with no fixed words)
+--- stderr

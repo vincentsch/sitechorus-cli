@@ -1,0 +1,28 @@
+$ sitechorus site-texts get --json
+--- stdout
+{
+  "main_edition": "en",
+  "texts": [
+    {
+      "editions": {
+        "de": "Fixture Seite",
+        "empty": null,
+        "es": null
+      },
+      "key": "blogname",
+      "label": "Site title",
+      "main": "Fixture Site"
+    },
+    {
+      "editions": {
+        "de": null,
+        "empty": null,
+        "es": null
+      },
+      "key": "blogdescription",
+      "label": "Tagline",
+      "main": "Notes from a small garden"
+    }
+  ]
+}
+--- stderr

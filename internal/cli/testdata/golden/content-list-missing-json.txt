@@ -1,0 +1,118 @@
+$ sitechorus content list --edition de --status missing --kind term --json
+--- stdout
+{
+  "items": [
+    {
+      "edition": "en",
+      "group": null,
+      "id": 7,
+      "kind": "term",
+      "links": {
+        "admin": "http://fake-site.test/wp-admin/term.php?taxonomy=category\u0026tag_ID=7",
+        "api": "http://fake-site.test/wp-json/sitechorus/v1/content/term/7",
+        "view": "http://fake-site.test/?cat=7"
+      },
+      "modified_at": null,
+      "post_status": null,
+      "role": null,
+      "title": "Garden",
+      "translations": {
+        "de": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        },
+        "es": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        },
+        "fr": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        }
+      },
+      "type": "category",
+      "words": 0
+    },
+    {
+      "edition": "en",
+      "group": null,
+      "id": 8,
+      "kind": "term",
+      "links": {
+        "admin": "http://fake-site.test/wp-admin/term.php?taxonomy=category\u0026tag_ID=8",
+        "api": "http://fake-site.test/wp-json/sitechorus/v1/content/term/8",
+        "view": "http://fake-site.test/?cat=8"
+      },
+      "modified_at": null,
+      "post_status": null,
+      "role": null,
+      "title": "Garten",
+      "translations": {
+        "de": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        },
+        "es": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        },
+        "fr": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        }
+      },
+      "type": "category",
+      "words": 0
+    }
+  ],
+  "next_cursor": null
+}
+--- stderr

@@ -1,0 +1,9 @@
+$ sitechorus content list --edition de-at --status market_page
+--- stdout
+ID  KIND  TYPE  TITLE              EDITION  POST STATUS  STATUS
+12  post  post  Hello world        en       publish      market_page at http://fake-site.test/at/hallo-welt/
+20  post  page  Kontakt            de       publish      market_page at http://fake-site.test/at/kontakt/
+40  post  post  Watering tomatoes  en       publish      market_page at http://fake-site.test/at/tomaten-gie-en/
+42  post  post  Pruning roses      en       publish      market_page at http://fake-site.test/at/rosen-schneiden/
+44  post  post  Planting garlic    en       publish      market_page at http://fake-site.test/at/knoblauch-pflanzen/
+--- stderr

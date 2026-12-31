@@ -1,0 +1,6 @@
+$ sitechorus jobs dismiss 01JJ0B00000000000000000001 --dry-run
+--- stdout
+Dry run. The site would:
+Remove the row about this run into Spanish from Needs attention, for everyone. The run and its failed items stay, and they can still be retried.
+--- stderr
+Nothing was changed.

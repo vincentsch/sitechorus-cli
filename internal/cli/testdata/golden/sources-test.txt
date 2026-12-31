@@ -1,0 +1,5 @@
+$ sitechorus sources test wordpress-ai
+--- stdout
+WordPress AI is ready: a short test prompt was answered.
+--- stderr
+Checking wordpress-ai: this makes a real call to its provider with a tiny prompt.

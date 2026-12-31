@@ -1,0 +1,3 @@
+Copied from the SiteChorus plugin repository, docs/openapi.json.
+Plugin commit: dfc4c7c6648c3c8a768e8cb2b0c80cd0066f0448
+Refresh with: make sync-openapi

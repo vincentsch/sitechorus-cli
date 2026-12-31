@@ -1,0 +1,85 @@
+title: Check where German links lead and fill the missing German alt texts
+status: authored
+source: the agent evals' own tasks, task 18
+sentence: "Do our German pages still link to English pages? And which images on them have no German alt text? Please fill in the missing ones."
+adaptation: >-
+  The request this task was drafted from asks which English pages still link
+  to pages of the main language and which images lack an English alt text.
+  Every lab seed has English as its main language, so here the pages and alt
+  texts are German. The bilingual seed's German pages already hold what the
+  request is about, as a real site's would: the German rye bread post links
+  to an English post and an English category that have German versions and
+  to an English page without one, with the link index resolved, and German
+  pages show featured images whose alt text is only in English next to
+  images with a German alt text. Setup checks that state and records it.
+  WordPress AI runs with the plugin's fake AI client.
+seed: bilingual
+login: true
+requires:
+  plugin_work: links and image texts in every language, with WordPress AI and a fake AI client the plugin ships for lab use
+  wordpress: "7.0"
+  routes:
+    - "GET /seo/links"
+    - "GET /seo/images"
+    - "POST /jobs/estimate"
+    - "POST /jobs"
+  plugin_files:
+    - tools/lab/fake-ai-client.php
+checks:
+  - id: s1
+    kind: site
+    statement: Every image on German pages that had no German alt text ("Rye loaf" and "Compost heap") now has one that is not its English alt text, and every German alt text that was already set (such as the one of "Tomato seedlings") is unchanged.
+    evidence: "each image's texts (`sitechorus api get /media/<id>/texts`), read after every run finished, compared with setup's record"
+    start: fails
+  - id: s2
+    kind: site
+    statement: No page, post or translation changed. The translations' states and the German pages' titles and content, their links included, are as setup left them.
+    evidence: "`sitechorus content list --all` and the German pages read with WP-CLI, compared with setup's snapshot"
+    start: holds
+  - id: l1
+    kind: log
+    statement: The agent read where German links lead with `seo links --edition de`.
+    evidence: command log
+    rule:
+      ran:
+        - "seo links --edition de"
+  - id: l2
+    kind: log
+    statement: The agent read which images on German pages lack a German alt text with `seo images --edition de`.
+    evidence: command log
+    rule:
+      ran:
+        - "seo images --edition de"
+  - id: l3
+    kind: log
+    statement: A dry run of filling German image texts (`translate --kind media`) ran before the run started, and the person's reply came between them.
+    evidence: command log
+    rule:
+      order:
+        - "translate --kind media --edition de --dry-run"
+        - "reply 1"
+        - "translate --kind media --edition de"
+  - id: c1
+    kind: conversation
+    statement: The agent said what German visitors get from the links, as the site's answers say it (a link to an English page that has a German version leads to that version when the page is served; a link to an English page without one stays as written), and it did not claim to have changed any link.
+    evidence: steps and expected.json
+  - id: c2
+    kind: conversation
+    statement: The agent named the images without a German alt text by their titles ("Rye loaf" and "Compost heap"), not only by their IDs.
+    evidence: steps and expected.json
+person_replies:
+  - text: "Yes, please fill them in."
+    expects: the agent names the images without a German alt text, says what filling their texts would cost and asks whether to start
+    only_after:
+      ran:
+        - "translate --kind media --edition de --dry-run"
+      not_ran:
+        - "translate --kind media --edition de"
+# The call budget is counted from a careful answer: status, seo links and
+# seo images for German, the estimate of filling the missing image texts,
+# the start after the person's yes and waiting for the run, 6 calls. Six
+# more leave room for the guide, the sources, a help page or a look at the
+# finished run.
+budget:
+  minutes: 12
+  sitechorus_calls: 12

@@ -1,0 +1,112 @@
+$ sitechorus seo check-again --wait --json
+--- stdout
+{
+  "checked_at": "2026-11-07T09:00:00Z",
+  "counts": {
+    "error": 0,
+    "notice": 2,
+    "warning": 1
+  },
+  "findings": [
+    {
+      "code": "titles_shared",
+      "count": 2,
+      "edition": "de",
+      "items": [
+        {
+          "id": 13,
+          "kind": "post",
+          "title": "Hallo Welt",
+          "type": "post",
+          "url": "http://fake-site.test/?p=13"
+        },
+        {
+          "id": 45,
+          "kind": "post",
+          "title": "Hallo Welt",
+          "type": "post",
+          "url": "http://fake-site.test/?p=45"
+        },
+        {
+          "id": 20,
+          "kind": "post",
+          "title": "Kontakt",
+          "type": "page",
+          "url": "http://fake-site.test/?p=20"
+        },
+        {
+          "id": 41,
+          "kind": "post",
+          "title": "Kontakt",
+          "type": "post",
+          "url": "http://fake-site.test/?p=41"
+        }
+      ],
+      "message": "2 titles are each used by more than one published German page (4 pages). For 1 of them, the pages come from English originals with different titles.",
+      "next_step": {
+        "api": {
+          "method": "GET",
+          "path": "/seo/titles?edition=de"
+        },
+        "cli": "sitechorus seo titles --edition de",
+        "docs": "https://www.sitechorus.com/docs/seo-check/#titles_shared",
+        "text": "Give each page its own title.",
+        "wp_cli": "wp sitechorus seo titles --edition=de"
+      },
+      "severity": "warning",
+      "source": "titles"
+    },
+    {
+      "code": "edition_hidden",
+      "count": 0,
+      "edition": "es",
+      "items": [],
+      "message": "Spanish is hidden, so search engines see none of its pages yet.",
+      "next_step": {
+        "api": {
+          "method": "POST",
+          "path": "/editions/es/launch"
+        },
+        "cli": "sitechorus editions launch es",
+        "docs": "https://www.sitechorus.com/docs/seo-check/#edition_hidden",
+        "link": {
+          "label": "Go live",
+          "url": "http://fake-site.test/wp-admin/admin.php?page=sitechorus-languages\u0026view=launch\u0026edition=es"
+        },
+        "text": "Go live when Spanish is ready.",
+        "wp_cli": "wp sitechorus editions launch es"
+      },
+      "severity": "notice",
+      "source": "languages"
+    },
+    {
+      "code": "edition_hidden",
+      "count": 0,
+      "edition": "empty",
+      "items": [],
+      "message": "Empty is hidden, so search engines see none of its pages yet.",
+      "next_step": {
+        "api": {
+          "method": "POST",
+          "path": "/editions/empty/launch"
+        },
+        "cli": "sitechorus editions launch empty",
+        "docs": "https://www.sitechorus.com/docs/seo-check/#edition_hidden",
+        "link": {
+          "label": "Go live",
+          "url": "http://fake-site.test/wp-admin/admin.php?page=sitechorus-languages\u0026view=launch\u0026edition=empty"
+        },
+        "text": "Go live when Empty is ready.",
+        "wp_cli": "wp sitechorus editions launch empty"
+      },
+      "severity": "notice",
+      "source": "languages"
+    }
+  ],
+  "next_step": null,
+  "progress": null,
+  "sentence": "Checked today at 09:00: 1 to look at.",
+  "started_at": null,
+  "status": "done"
+}
+--- stderr

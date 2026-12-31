@@ -1,0 +1,5 @@
+$ sitechorus editions market set de --country DE
+--- stdout
+--- stderr
+Error: This site's SiteChorus (0.2.0) cannot keep market details for its languages yet. Update the plugin to use this command.
+Next: Update the SiteChorus plugin on the site, then run the command again.

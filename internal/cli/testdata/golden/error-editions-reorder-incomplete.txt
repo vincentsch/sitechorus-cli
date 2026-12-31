@@ -1,0 +1,5 @@
+$ sitechorus editions reorder en de
+--- stdout
+--- stderr
+Error: List every language exactly once to change the order.
+Next: Correct the request and send it again.

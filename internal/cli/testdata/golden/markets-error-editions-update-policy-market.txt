@@ -1,0 +1,6 @@
+$ sitechorus editions update de --content-policy market_pages --dry-run
+--- stdout
+--- stderr
+Error: German has no market details, so it cannot show market pages. Add its market details first.
+Next: Give the language market details first, then run sitechorus editions update de --content-policy market_pages again.
+Run: sitechorus editions market set de --country <code>

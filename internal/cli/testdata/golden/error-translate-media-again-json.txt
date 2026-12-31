@@ -1,0 +1,12 @@
+$ sitechorus translate 70 --kind media --again --edition de --source wordpress-ai --json
+--- stdout
+--- stderr
+{
+  "code": "cli_usage",
+  "error": "--again does not go with --kind media: it translates pages and posts again, and an image's texts are filled only where they are empty. Select the images in one of two ways: image IDs (`sitechorus translate 70 71 --kind media --edition de …`), or the images with empty texts (`--status missing`, with one --edition).",
+  "exit_code": 1,
+  "next_step": {
+    "text": "See the command's flags and examples.",
+    "cli": "sitechorus translate --help"
+  }
+}

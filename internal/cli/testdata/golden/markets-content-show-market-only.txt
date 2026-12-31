@@ -1,0 +1,17 @@
+$ sitechorus content show 14
+--- stdout
+Post 14: Contact
+Type: page
+Edition: en
+Role: kept only in its own language
+Group: none
+Origin: -
+Status: -
+
+EDITION  ID  ROLE                           STATUS
+en       14  kept only in its own language  -
+de       -   -                              left_untranslated (kept only in its own language)
+es       -   -                              left_untranslated (kept only in its own language)
+empty    -   -                              left_untranslated (kept only in its own language)
+de-at    -   -                              left_untranslated (kept only in its own language)
+--- stderr

@@ -1,0 +1,6 @@
+$ sitechorus export
+--- stdout
+--- stderr
+Error: Exporting needs the manage permission, which this login does not have. You do not have permission to manage languages on this site.
+Next: Log in again and allow the manage permission.
+Run: sitechorus login http://fake-site.test/read-only --scope read,write,translate,manage

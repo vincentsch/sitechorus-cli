@@ -1,0 +1,5 @@
+$ sitechorus settings set colour blue
+--- stdout
+--- stderr
+Error: sitechorus does not know the setting "colour". If the site has it, send its value as JSON with --file. `sitechorus settings get` lists the settings.
+Next: sitechorus settings set --help

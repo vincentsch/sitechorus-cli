@@ -1,0 +1,5 @@
+$ sitechorus api post /jobs --field source=manual
+--- stdout
+--- stderr
+Error: This request may start a translation run, which can cost money, so sitechorus api does not send it. Use `sitechorus translate` or `sitechorus jobs retry` instead: it shows the estimate and asks first. A dry run (--dry-run) is allowed here.
+Next: Use sitechorus translate or sitechorus jobs retry instead.

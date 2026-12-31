@@ -1,0 +1,37 @@
+$ sitechorus media remove-version 70 --edition de --json
+--- stdout
+{
+  "action": "remove_media_version",
+  "changed": false,
+  "dry_run": false,
+  "summary": [
+    "The image \"Raised bed in spring\" has no German version, so German pages show it already. Nothing to remove."
+  ],
+  "versions": {
+    "id": 70,
+    "sentence": "Spanish pages show \"Compost heap\" instead of this image. Empty pages show \"Watering can\" instead of this image. Pages in the other languages show this image.",
+    "title": "Raised bed in spring",
+    "version_of": [],
+    "versions": [
+      {
+        "edition": "es",
+        "image": {
+          "edit_url": "https://example.test/wp-admin/post.php?post=72\u0026action=edit",
+          "id": 72,
+          "title": "Compost heap",
+          "url": "https://example.test/wp-content/uploads/compost.jpg"
+        }
+      },
+      {
+        "edition": "empty",
+        "image": {
+          "edit_url": "https://example.test/wp-admin/post.php?post=74\u0026action=edit",
+          "id": 74,
+          "title": "Watering can",
+          "url": "https://example.test/wp-content/uploads/watering-can.png"
+        }
+      }
+    ]
+  }
+}
+--- stderr

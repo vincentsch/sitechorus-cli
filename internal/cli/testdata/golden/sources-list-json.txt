@@ -1,0 +1,156 @@
+$ sitechorus sources list --json
+--- stdout
+{
+  "items": [
+    {
+      "auto_update": {
+        "by": null,
+        "on": false,
+        "since": null
+      },
+      "capabilities": {
+        "estimates": true,
+        "media": false,
+        "runs": true,
+        "strings": false
+      },
+      "checked_at": null,
+      "id": "manual",
+      "label": "By hand",
+      "next_step": null,
+      "paid": false,
+      "ready": true,
+      "reason": null,
+      "runnable": true,
+      "unit": "words",
+      "usage": null
+    },
+    {
+      "auto_update": {
+        "by": null,
+        "on": false,
+        "since": null
+      },
+      "capabilities": {
+        "estimates": false,
+        "media": false,
+        "runs": false,
+        "strings": false
+      },
+      "checked_at": null,
+      "id": "agent",
+      "label": "Coding agent",
+      "next_step": null,
+      "paid": false,
+      "ready": true,
+      "reason": null,
+      "runnable": false,
+      "unit": "words",
+      "usage": null
+    },
+    {
+      "auto_update": {
+        "by": {
+          "id": 1,
+          "name": "Lena Hartmann"
+        },
+        "on": true,
+        "since": "2026-11-07T09:00:00Z"
+      },
+      "capabilities": {
+        "estimates": true,
+        "media": true,
+        "runs": true,
+        "strings": true
+      },
+      "checked_at": null,
+      "id": "wordpress-ai",
+      "label": "WordPress AI",
+      "next_step": null,
+      "paid": true,
+      "ready": true,
+      "reason": null,
+      "runnable": true,
+      "unit": "words",
+      "usage": {
+        "cap": null,
+        "month": "2026-11",
+        "remaining": null,
+        "reserved": 0,
+        "spent": 0
+      }
+    },
+    {
+      "auto_update": {
+        "by": null,
+        "on": false,
+        "since": null
+      },
+      "capabilities": {
+        "estimates": true,
+        "languages": null,
+        "media": true,
+        "runs": true,
+        "strings": true
+      },
+      "checked_at": null,
+      "id": "deepl",
+      "key": {
+        "ends_with": null,
+        "plan": null,
+        "saved": false,
+        "saved_at": null,
+        "state": "none"
+      },
+      "label": "DeepL",
+      "next_step": "Add your key in Translation sources.",
+      "notes": {},
+      "paid": true,
+      "plan_usage": null,
+      "ready": false,
+      "reason": "no_key",
+      "runnable": true,
+      "unit": "characters",
+      "usage": {
+        "cap": null,
+        "month": "2026-11",
+        "remaining": null,
+        "reserved": 0,
+        "spent": 0
+      }
+    },
+    {
+      "auto_update": {
+        "by": null,
+        "on": false,
+        "since": null
+      },
+      "capabilities": {
+        "estimates": true,
+        "media": true,
+        "runs": true,
+        "strings": false
+      },
+      "checked_at": null,
+      "credits": 30,
+      "id": "unspar",
+      "label": "UnSpar",
+      "next_step": null,
+      "paid": true,
+      "quality": "economy",
+      "ready": true,
+      "reason": null,
+      "runnable": true,
+      "unit": "credits",
+      "usage": {
+        "cap": null,
+        "month": "2026-11",
+        "remaining": null,
+        "reserved": 0,
+        "spent": 0
+      }
+    }
+  ],
+  "next_cursor": null
+}
+--- stderr

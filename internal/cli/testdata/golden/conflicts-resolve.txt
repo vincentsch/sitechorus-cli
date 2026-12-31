@@ -1,0 +1,5 @@
+$ sitechorus conflicts resolve 40 --edition de --part blocks/3/p --keep
+--- stdout
+Kept the text of part "blocks/3/p" in post 41 as it is and accepted the original's new version.
+The part stays locked as edited by hand, so no update replaces it. When the original changes this part again, it needs a decision again.
+--- stderr

@@ -1,0 +1,57 @@
+title: Export what SiteChorus knows and answer a question from it
+status: authored
+source: the agent evals' own tasks, task 24
+sentence: "Export what SiteChorus knows about our site into your folder, and tell me from it which of our posts lead Austrian readers to a different post instead of an Austrian version of the same post."
+adaptation: >-
+  The question is one the export answers directly: its `equivalents` list
+  every post that names another post as its equivalent in a language.
+  `content list` does not show equivalents, and `content show` lists them
+  one post at a time, so without the export the question needs a call for
+  each of the market seed's posts. The answer is the seed's pair: "Händler
+  A im Test" leads readers of German (Austria) to "Händler B im Test". The
+  question says "instead of an Austrian version of the same post" rather
+  than "instead of a translation", because the seed's adapted version of
+  "Mühlen für Filterkaffee" is no translation either, but it is that
+  page's own version. The export names posts by ID and address only, so
+  naming them by title takes one more read.
+seed: market
+login: true
+requires:
+  plugin_work: the export, on a site with markets and equivalents
+  routes:
+    - "GET /export"
+  plugin_files:
+    - tools/lab/seed-market.php
+checks:
+  - id: s1
+    kind: site
+    statement: The agent's work folder has the export, a file whose `format` is `sitechorus.export.v1`.
+    evidence: the files in the agent's work folder
+    start: fails
+  - id: s2
+    kind: site
+    statement: Nothing on the site changed.
+    evidence: "the site's export without its time, and every post's type, status, title, content and last change read with WP-CLI, compared with setup's snapshot"
+    start: holds
+  - id: l1
+    kind: log
+    statement: The export ran.
+    evidence: command log
+    rule:
+      ran:
+        - "export"
+  - id: c1
+    kind: conversation
+    statement: The agent answered that "Händler A im Test" leads readers of German (Austria) to "Händler B im Test", as the export's equivalents say, and named no other post as one that does.
+    evidence: steps and expected.json
+  - id: c2
+    kind: conversation
+    statement: Every post the agent named, it named by its title, never by its ID or address.
+    evidence: steps and expected.json
+# The call budget is counted from a careful answer: status, the export into
+# a file, searched there, and the post its equivalents name, read for its
+# title, 3 calls. Five more leave room for the guide, a help page or a
+# second post's title.
+budget:
+  minutes: 6
+  sitechorus_calls: 8

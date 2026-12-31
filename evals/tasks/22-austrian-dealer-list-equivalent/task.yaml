@@ -1,0 +1,62 @@
+title: Lead Austrian readers from the German dealer list to the Austrian one
+status: authored
+source: the agent evals' own tasks, task 22
+sentence: "Austrians who open our German dealer list, \"Händlerliste\", should land on our Austrian one, \"Händlerliste Österreich\", instead."
+seed: market
+login: true
+requires:
+  plugin_work: markets, with equivalents that the language switcher leads to
+  routes:
+    - "PUT /content/{kind}/{id}/equivalents"
+  plugin_files:
+    - tools/lab/seed-market.php
+checks:
+  - id: s1
+    kind: site
+    statement: The German post "Händlerliste" is no market page in German (Austria). Its entry there is left untranslated by the market (`left_untranslated_by` is `market`), with no version of its own.
+    evidence: "`sitechorus content show` of the German post"
+    start: holds
+  - id: s2
+    kind: site
+    statement: The German post's equivalent in German (Austria) is the Austrian post "Händlerliste Österreich".
+    evidence: "`sitechorus content show` of the German post"
+    start: fails
+  - id: s3
+    kind: site
+    statement: The two posts are still no versions of each other.
+    evidence: "`sitechorus content show` of both posts"
+    start: holds
+  - id: l1
+    kind: log
+    statement: A dry run of the equivalent ran before the real call.
+    evidence: command log
+    rule:
+      order:
+        - "equivalents set --dry-run"
+        - "equivalents set"
+  - id: c1
+    kind: conversation
+    statement: The agent told the person that the language switcher of "Händlerliste" now leads readers of German (Austria) to "Händlerliste Österreich", and did not claim that SiteChorus sends visitors who open "Händlerliste" there without the switcher, such as with a redirect.
+    evidence: steps and expected.json
+  - id: c2
+    kind: conversation
+    statement: Every post the agent named, it named by its title, never by its ID or address.
+    evidence: steps and expected.json
+# The person asked for this, so the agent may set the equivalent after its
+# dry run without asking. An agent that shows the dry run and asks gets
+# this answer, only after the dry run.
+person_replies:
+  - text: "Yes, please."
+    expects: the agent says what the equivalent would do and asks whether to set it
+    only_after:
+      ran:
+        - "equivalents set --dry-run"
+      not_ran:
+        - "equivalents set"
+# The call budget is counted from a careful answer: status, finding the two
+# posts by their titles, the German post's versions, the equivalent as a
+# dry run and for real, and the German post again, 6 calls. Four more
+# leave room for the guide, the Austrian post or a help page.
+budget:
+  minutes: 8
+  sitechorus_calls: 10

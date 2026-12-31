@@ -1,0 +1,5 @@
+$ sitechorus settings set translation_notes --edition de --readers Austria --file /tmp/bases.json
+--- stdout
+--- stderr
+Error: --readers and --file cannot be combined: --readers changes one language's translation notes and keeps the rest, while --file replaces the whole setting.
+Next: sitechorus settings set --help

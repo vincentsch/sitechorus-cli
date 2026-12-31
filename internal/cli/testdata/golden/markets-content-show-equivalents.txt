@@ -1,0 +1,20 @@
+$ sitechorus content show 14
+--- stdout
+Post 14: Contact
+Type: page
+Edition: en
+Role: not linked
+Group: none
+Origin: -
+Status: -
+
+EDITION  ID  ROLE  STATUS
+en       14  -     -
+de       -   -     missing
+es       -   -     missing
+empty    -   -     missing
+de-at    -   -     missing
+
+Equivalents:
+  de: post 20 "Kontakt", publish, http://fake-site.test/?p=20
+--- stderr

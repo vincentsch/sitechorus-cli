@@ -1,0 +1,888 @@
+$ sitechorus content list --kind post --limit 3 --all --json
+--- stdout
+{
+  "items": [
+    {
+      "edition": "en",
+      "group": "01JGR0VP000000000000000001",
+      "id": 12,
+      "kind": "post",
+      "links": {
+        "admin": "http://fake-site.test/wp-admin/post.php?post=12\u0026action=edit",
+        "api": "http://fake-site.test/wp-json/sitechorus/v1/content/post/12",
+        "view": "http://fake-site.test/?p=12"
+      },
+      "modified_at": "2026-10-01T09:00:00Z",
+      "post_status": "publish",
+      "role": "original",
+      "title": "Hello world",
+      "translations": {
+        "de": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": 13,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": "translation",
+          "status": "unknown_baseline",
+          "taken_by": null,
+          "url": null
+        },
+        "es": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        },
+        "fr": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        }
+      },
+      "type": "post",
+      "words": 112
+    },
+    {
+      "edition": "de",
+      "group": "01JGR0VP000000000000000001",
+      "id": 13,
+      "kind": "post",
+      "links": {
+        "admin": "http://fake-site.test/wp-admin/post.php?post=13\u0026action=edit",
+        "api": "http://fake-site.test/wp-json/sitechorus/v1/content/post/13",
+        "view": "http://fake-site.test/?p=13"
+      },
+      "modified_at": "2026-10-02T09:00:00Z",
+      "post_status": "publish",
+      "role": "translation",
+      "title": "Hallo Welt",
+      "translations": {
+        "en": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": 12,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": "original",
+          "status": null,
+          "taken_by": null,
+          "url": null
+        },
+        "es": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        },
+        "fr": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        }
+      },
+      "type": "post",
+      "words": 113
+    },
+    {
+      "edition": "en",
+      "group": null,
+      "id": 14,
+      "kind": "post",
+      "links": {
+        "admin": "http://fake-site.test/wp-admin/post.php?post=14\u0026action=edit",
+        "api": "http://fake-site.test/wp-json/sitechorus/v1/content/post/14",
+        "view": "http://fake-site.test/?p=14"
+      },
+      "modified_at": "2026-10-05T09:00:00Z",
+      "post_status": "publish",
+      "role": null,
+      "title": "Contact",
+      "translations": {
+        "de": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        },
+        "es": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        },
+        "fr": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        }
+      },
+      "type": "page",
+      "words": 114
+    },
+    {
+      "edition": "en",
+      "group": "01JGR0VP000000000000000002",
+      "id": 15,
+      "kind": "post",
+      "links": {
+        "admin": "http://fake-site.test/wp-admin/post.php?post=15\u0026action=edit",
+        "api": "http://fake-site.test/wp-json/sitechorus/v1/content/post/15",
+        "view": "http://fake-site.test/?p=15"
+      },
+      "modified_at": "2026-10-03T09:00:00Z",
+      "post_status": "publish",
+      "role": "original",
+      "title": "Garden notes",
+      "translations": {
+        "de": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": 16,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": "translation",
+          "status": "draft",
+          "taken_by": null,
+          "url": null
+        },
+        "es": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        },
+        "fr": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        }
+      },
+      "type": "post",
+      "words": 115
+    },
+    {
+      "edition": "de",
+      "group": "01JGR0VP000000000000000002",
+      "id": 16,
+      "kind": "post",
+      "links": {
+        "admin": "http://fake-site.test/wp-admin/post.php?post=16\u0026action=edit",
+        "api": "http://fake-site.test/wp-json/sitechorus/v1/content/post/16",
+        "view": "http://fake-site.test/?p=16"
+      },
+      "modified_at": "2026-10-04T09:00:00Z",
+      "post_status": "draft",
+      "role": "translation",
+      "title": "Gartennotizen",
+      "translations": {
+        "en": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": 15,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": "original",
+          "status": null,
+          "taken_by": null,
+          "url": null
+        },
+        "es": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        },
+        "fr": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        }
+      },
+      "type": "post",
+      "words": 116
+    },
+    {
+      "edition": "de",
+      "group": null,
+      "id": 20,
+      "kind": "post",
+      "links": {
+        "admin": "http://fake-site.test/wp-admin/post.php?post=20\u0026action=edit",
+        "api": "http://fake-site.test/wp-json/sitechorus/v1/content/post/20",
+        "view": "http://fake-site.test/?p=20"
+      },
+      "modified_at": "2026-10-06T09:00:00Z",
+      "post_status": "publish",
+      "role": null,
+      "title": "Kontakt",
+      "translations": {
+        "en": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        },
+        "es": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        },
+        "fr": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        }
+      },
+      "type": "page",
+      "words": 120
+    },
+    {
+      "edition": "en",
+      "group": null,
+      "id": 21,
+      "kind": "post",
+      "links": {
+        "admin": "http://fake-site.test/wp-admin/post.php?post=21\u0026action=edit",
+        "api": "http://fake-site.test/wp-json/sitechorus/v1/content/post/21",
+        "view": "http://fake-site.test/?p=21"
+      },
+      "modified_at": "2026-10-07T09:00:00Z",
+      "post_status": "publish",
+      "role": null,
+      "title": "Plum cake",
+      "translations": {
+        "de": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        },
+        "es": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        },
+        "fr": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        }
+      },
+      "type": "post",
+      "words": 121
+    },
+    {
+      "edition": "en",
+      "group": null,
+      "id": 22,
+      "kind": "post",
+      "links": {
+        "admin": "http://fake-site.test/wp-admin/post.php?post=22\u0026action=edit",
+        "api": "http://fake-site.test/wp-json/sitechorus/v1/content/post/22",
+        "view": "http://fake-site.test/?p=22"
+      },
+      "modified_at": "2026-10-08T09:00:00Z",
+      "post_status": "publish",
+      "role": null,
+      "title": "Pflaumenkuchen",
+      "translations": {
+        "de": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        },
+        "es": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        },
+        "fr": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        }
+      },
+      "type": "post",
+      "words": 122
+    },
+    {
+      "edition": "en",
+      "group": null,
+      "id": 23,
+      "kind": "post",
+      "links": {
+        "admin": "http://fake-site.test/wp-admin/post.php?post=23\u0026action=edit",
+        "api": "http://fake-site.test/wp-json/sitechorus/v1/content/post/23",
+        "view": "http://fake-site.test/?p=23"
+      },
+      "modified_at": "2026-10-09T09:00:00Z",
+      "post_status": "publish",
+      "role": null,
+      "title": "Rye bread",
+      "translations": {
+        "de": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        },
+        "es": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        },
+        "fr": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        }
+      },
+      "type": "post",
+      "words": 123
+    },
+    {
+      "edition": "en",
+      "group": "01JGR0VP000000000000000010",
+      "id": 40,
+      "kind": "post",
+      "links": {
+        "admin": "http://fake-site.test/wp-admin/post.php?post=40\u0026action=edit",
+        "api": "http://fake-site.test/wp-json/sitechorus/v1/content/post/40",
+        "view": "http://fake-site.test/?p=40"
+      },
+      "modified_at": "2026-10-10T09:00:00Z",
+      "post_status": "publish",
+      "role": "original",
+      "title": "Watering tomatoes",
+      "translations": {
+        "de": {
+          "changed_parts": 3,
+          "conflicts": 1,
+          "id": 41,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": true,
+          "role": "translation",
+          "status": "outdated",
+          "taken_by": null,
+          "url": null
+        },
+        "es": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        },
+        "fr": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        }
+      },
+      "type": "post",
+      "words": 140
+    },
+    {
+      "edition": "de",
+      "group": "01JGR0VP000000000000000010",
+      "id": 41,
+      "kind": "post",
+      "links": {
+        "admin": "http://fake-site.test/wp-admin/post.php?post=41\u0026action=edit",
+        "api": "http://fake-site.test/wp-json/sitechorus/v1/content/post/41",
+        "view": "http://fake-site.test/?p=41"
+      },
+      "modified_at": "2026-10-11T09:00:00Z",
+      "post_status": "publish",
+      "role": "translation",
+      "title": "Tomaten gießen",
+      "translations": {
+        "en": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": 40,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": "original",
+          "status": null,
+          "taken_by": null,
+          "url": null
+        },
+        "es": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        },
+        "fr": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        }
+      },
+      "type": "post",
+      "words": 141
+    },
+    {
+      "edition": "en",
+      "group": "01JGR0VP000000000000000011",
+      "id": 42,
+      "kind": "post",
+      "links": {
+        "admin": "http://fake-site.test/wp-admin/post.php?post=42\u0026action=edit",
+        "api": "http://fake-site.test/wp-json/sitechorus/v1/content/post/42",
+        "view": "http://fake-site.test/?p=42"
+      },
+      "modified_at": "2026-10-12T09:00:00Z",
+      "post_status": "publish",
+      "role": "original",
+      "title": "Pruning roses",
+      "translations": {
+        "de": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": 43,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": "translation",
+          "status": "up_to_date",
+          "taken_by": null,
+          "url": null
+        },
+        "es": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        },
+        "fr": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        }
+      },
+      "type": "post",
+      "words": 142
+    },
+    {
+      "edition": "de",
+      "group": "01JGR0VP000000000000000011",
+      "id": 43,
+      "kind": "post",
+      "links": {
+        "admin": "http://fake-site.test/wp-admin/post.php?post=43\u0026action=edit",
+        "api": "http://fake-site.test/wp-json/sitechorus/v1/content/post/43",
+        "view": "http://fake-site.test/?p=43"
+      },
+      "modified_at": "2026-10-13T09:00:00Z",
+      "post_status": "publish",
+      "role": "translation",
+      "title": "Rosen schneiden",
+      "translations": {
+        "en": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": 42,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": "original",
+          "status": null,
+          "taken_by": null,
+          "url": null
+        },
+        "es": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        },
+        "fr": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        }
+      },
+      "type": "post",
+      "words": 143
+    },
+    {
+      "edition": "en",
+      "group": "01JGR0VP000000000000000012",
+      "id": 44,
+      "kind": "post",
+      "links": {
+        "admin": "http://fake-site.test/wp-admin/post.php?post=44\u0026action=edit",
+        "api": "http://fake-site.test/wp-json/sitechorus/v1/content/post/44",
+        "view": "http://fake-site.test/?p=44"
+      },
+      "modified_at": "2026-10-14T09:00:00Z",
+      "post_status": "publish",
+      "role": "original",
+      "title": "Planting garlic",
+      "translations": {
+        "de": {
+          "changed_parts": 1,
+          "conflicts": 0,
+          "id": 45,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": true,
+          "role": "translation",
+          "status": "outdated",
+          "taken_by": null,
+          "url": null
+        },
+        "es": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        },
+        "fr": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        }
+      },
+      "type": "post",
+      "words": 144
+    },
+    {
+      "edition": "de",
+      "group": "01JGR0VP000000000000000012",
+      "id": 45,
+      "kind": "post",
+      "links": {
+        "admin": "http://fake-site.test/wp-admin/post.php?post=45\u0026action=edit",
+        "api": "http://fake-site.test/wp-json/sitechorus/v1/content/post/45",
+        "view": "http://fake-site.test/?p=45"
+      },
+      "modified_at": "2026-10-15T09:00:00Z",
+      "post_status": "publish",
+      "role": "translation",
+      "title": "Knoblauch pflanzen",
+      "translations": {
+        "en": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": 44,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": "original",
+          "status": null,
+          "taken_by": null,
+          "url": null
+        },
+        "es": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        },
+        "fr": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        }
+      },
+      "type": "post",
+      "words": 145
+    },
+    {
+      "edition": "en",
+      "group": null,
+      "id": 50,
+      "kind": "post",
+      "links": {
+        "admin": "http://fake-site.test/wp-admin/post.php?post=50\u0026action=edit",
+        "api": "http://fake-site.test/wp-json/sitechorus/v1/content/post/50",
+        "view": "http://fake-site.test/?p=50"
+      },
+      "modified_at": "2026-10-16T09:00:00Z",
+      "post_status": "publish",
+      "role": null,
+      "title": "Complete garden guide",
+      "translations": {
+        "de": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        },
+        "es": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        },
+        "fr": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        }
+      },
+      "type": "post",
+      "words": 1400
+    }
+  ],
+  "next_cursor": null
+}
+--- stderr

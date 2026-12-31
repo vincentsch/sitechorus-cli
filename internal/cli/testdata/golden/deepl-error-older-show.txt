@@ -1,0 +1,6 @@
+$ sitechorus sources show deepl
+--- stdout
+--- stderr
+Error: The site has no translation source with the ID "deepl".
+Next: List the sources and use one of their IDs.
+Run: sitechorus sources list

@@ -1,0 +1,13 @@
+$ sitechorus activity --limit 8
+--- stdout
+TIME                  WHO                      WHAT                                                    OBJECT
+2026-11-07 09:00 UTC  user 8 with WP-CLI       Changed how long old change records are kept.           -
+2026-11-07 09:00 UTC  SiteChorus, for user 8   UnSpar updated 1 translation by itself.                 es
+2026-11-07 09:00 UTC  user 7                   Automatic updates stopped: the monthly cap is reached.  -
+2026-11-07 09:00 UTC  SiteChorus, for user 7   UnSpar updated 2 translations by itself.                de
+2026-11-07 09:00 UTC  user 7 with claude-code  Made French live.                                       fr
+2026-11-07 09:00 UTC  user 7 with the API      Changed the glossary.                                   -
+2026-11-07 09:00 UTC  user 7 with WP-CLI       Changed how long activity is kept.                      -
+2026-11-07 09:00 UTC  user 7 in wp-admin       Added French, hidden at /fr/.                           fr
+--- stderr
+More results: run again with --cursor YWN0aXZpdHk6MDFKQUNUMDAwMDAwMDAwMDAwMDAwMDAwMDQ, or use --all.

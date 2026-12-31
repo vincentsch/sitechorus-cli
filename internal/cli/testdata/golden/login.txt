@@ -1,0 +1,9 @@
+$ sitechorus login http://fake-site.test --no-browser
+--- stdout
+Logged in to Fixture Site (http://fake-site.test) as Fixture Admin. Scopes: read, write, translate.
+Saved as the site "fake-site-test". Use --site fake-site-test when you have several.
+--- stderr
+Approve this login in your browser:
+  http://fake-site.test/wp-admin/admin.php?page=sitechorus-connect&user_code=WDJB-MJHT
+  Code: WDJB-MJHT
+The code works until 11:10, about 10 minutes.

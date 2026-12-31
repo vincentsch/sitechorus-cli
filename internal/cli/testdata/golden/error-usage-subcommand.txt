@@ -1,0 +1,5 @@
+$ sitechorus auth token remove 12
+--- stdout
+--- stderr
+Error: auth token has no command "remove". Its commands are create, list and revoke.
+Next: sitechorus auth token --help

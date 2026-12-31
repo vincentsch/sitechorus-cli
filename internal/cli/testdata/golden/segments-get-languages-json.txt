@@ -1,0 +1,216 @@
+$ sitechorus segments get 42 --edition de,es --json
+--- stdout
+{
+  "documents": [
+    {
+      "batch_id": "01JB73F0C5608966BDD00C47CB",
+      "content_format": "blocks",
+      "format": "sitechorus.segments.v1",
+      "glossary": [],
+      "next_cursor": null,
+      "notes": {
+        "form_of_address": "default",
+        "form_of_address_text": "No form of address is set for German. Use the one the German pages already use, and keep it the same throughout.",
+        "instructions": "",
+        "lines": [
+          "The readers live in many countries, so do not assume they live where the original was written.",
+          "Keep the original's measurements, and where the readers usually use other units, add the converted value in brackets, for example \"5 km (3.1 miles)\".",
+          "Never convert doses of medicine, lab values or nutrient amounts unless the site's instructions ask for it.",
+          "When the original states something that holds only in one country, such as a law, health insurance, a public office, a phone number or a price, say which country it applies to, and where it helps, add one short hint for readers elsewhere.",
+          "Write numbers, dates and times the way readers of the target language write them."
+        ]
+      },
+      "object": {
+        "id": 42,
+        "kind": "post",
+        "title": "Pruning roses",
+        "type": "post",
+        "url": "http://fake-site.test/?p=42"
+      },
+      "segments": [
+        {
+          "change": null,
+          "context": {
+            "after": "Prune in early spring.",
+            "before": null,
+            "field": "title",
+            "max_length": null
+          },
+          "existing_translation": "Rosen schneiden",
+          "hash": "sha256:904cc9602a5488d2e23b43f95034b1fe0a313489601dc7f8440125a0d18f5fa0",
+          "key": "title",
+          "kind": "title",
+          "locked": false,
+          "reason": null,
+          "status": "up_to_date",
+          "target_hash": "sha256:53dddb2e929605814713a86c3d4a7f7e28d80b28b6d78d4bf0770a84ae7f8d59",
+          "text": "Pruning roses"
+        },
+        {
+          "change": null,
+          "context": {
+            "after": "Cut above an outward bud.",
+            "before": "Pruning roses",
+            "field": "content",
+            "max_length": null
+          },
+          "existing_translation": "Schneide im zeitigen Frühjahr.",
+          "hash": "sha256:284347b88c405ce4bc7142729dfc22998290e5fbd23b76bca5668617f6ba1834",
+          "key": "blocks/0/p",
+          "kind": "paragraph",
+          "locked": false,
+          "reason": null,
+          "status": "up_to_date",
+          "target_hash": "sha256:833d0399e6d51c61e7d8c42883b1fc9df4134d268a27f29e4ab6b0f617609cde",
+          "text": "Prune in early spring."
+        },
+        {
+          "change": null,
+          "context": {
+            "after": null,
+            "before": "Prune in early spring.",
+            "field": "content",
+            "max_length": null
+          },
+          "existing_translation": "Schneide knapp über einem Auge, das nach außen zeigt.",
+          "hash": "sha256:17d3109f739accfbeddc43002750b1bbf87bd46addcf57b4d464540815e21bc2",
+          "key": "blocks/1/p",
+          "kind": "paragraph",
+          "locked": true,
+          "reason": null,
+          "status": "up_to_date",
+          "target_hash": "sha256:25de10e91ea6e0d2b8e9ed3bf2c37fcbd125722910eafd03c3dde0a558759839",
+          "text": "Cut above an outward bud."
+        }
+      ],
+      "source_edition": "en",
+      "source_fingerprint": "sha256:cb88fdd8fa3c8b3198a8b853786ce5cf4d1b8f904684848ceccfe16ac55bcf0b",
+      "source_language": "en",
+      "structure": {
+        "markup": [],
+        "moved": [],
+        "removed": []
+      },
+      "target_edition": "de",
+      "target_language": "de",
+      "translation": {
+        "conflicts": 0,
+        "id": 43,
+        "needs_update": false,
+        "status": "up_to_date"
+      }
+    },
+    {
+      "batch_id": "01JB02ECA359F68832A870A575",
+      "content_format": "blocks",
+      "format": "sitechorus.segments.v1",
+      "glossary": [],
+      "next_cursor": null,
+      "notes": {
+        "form_of_address": "default",
+        "form_of_address_text": "No form of address is set for Spanish. Use the one the Spanish pages already use, and keep it the same throughout.",
+        "instructions": "",
+        "lines": [
+          "The readers live in many countries, so do not assume they live where the original was written.",
+          "Keep the original's measurements, and where the readers usually use other units, add the converted value in brackets, for example \"5 km (3.1 miles)\".",
+          "Never convert doses of medicine, lab values or nutrient amounts unless the site's instructions ask for it.",
+          "When the original states something that holds only in one country, such as a law, health insurance, a public office, a phone number or a price, say which country it applies to, and where it helps, add one short hint for readers elsewhere.",
+          "Write numbers, dates and times the way readers of the target language write them."
+        ]
+      },
+      "object": {
+        "id": 42,
+        "kind": "post",
+        "title": "Pruning roses",
+        "type": "post",
+        "url": "http://fake-site.test/?p=42"
+      },
+      "segments": [
+        {
+          "change": null,
+          "context": {
+            "after": "pruning-roses",
+            "before": null,
+            "field": "title",
+            "max_length": null
+          },
+          "existing_translation": null,
+          "hash": "sha256:904cc9602a5488d2e23b43f95034b1fe0a313489601dc7f8440125a0d18f5fa0",
+          "key": "title",
+          "kind": "title",
+          "locked": false,
+          "reason": null,
+          "status": "missing",
+          "target_hash": null,
+          "text": "Pruning roses"
+        },
+        {
+          "change": null,
+          "context": {
+            "after": "Prune in early spring.",
+            "before": "Pruning roses",
+            "field": "slug",
+            "max_length": 200
+          },
+          "existing_translation": null,
+          "hash": "sha256:166d513d05433a919f6d4c5f8f5b4aedd24ccf7541b57c5b499c8c0175535714",
+          "key": "slug",
+          "kind": "slug",
+          "locked": false,
+          "reason": null,
+          "status": "missing",
+          "target_hash": null,
+          "text": "pruning-roses"
+        },
+        {
+          "change": null,
+          "context": {
+            "after": "Cut above an outward bud.",
+            "before": "pruning-roses",
+            "field": "content",
+            "max_length": null
+          },
+          "existing_translation": null,
+          "hash": "sha256:284347b88c405ce4bc7142729dfc22998290e5fbd23b76bca5668617f6ba1834",
+          "key": "blocks/0/p",
+          "kind": "paragraph",
+          "locked": false,
+          "reason": null,
+          "status": "missing",
+          "target_hash": null,
+          "text": "Prune in early spring."
+        },
+        {
+          "change": null,
+          "context": {
+            "after": null,
+            "before": "Prune in early spring.",
+            "field": "content",
+            "max_length": null
+          },
+          "existing_translation": null,
+          "hash": "sha256:17d3109f739accfbeddc43002750b1bbf87bd46addcf57b4d464540815e21bc2",
+          "key": "blocks/1/p",
+          "kind": "paragraph",
+          "locked": false,
+          "reason": null,
+          "status": "missing",
+          "target_hash": null,
+          "text": "Cut above an outward bud."
+        }
+      ],
+      "source_edition": "en",
+      "source_fingerprint": "sha256:cb88fdd8fa3c8b3198a8b853786ce5cf4d1b8f904684848ceccfe16ac55bcf0b",
+      "source_language": "en",
+      "structure": {
+        "markup": [],
+        "moved": [],
+        "removed": []
+      },
+      "target_edition": "es",
+      "target_language": "es",
+      "translation": null
+    }
+  ]
+}
+--- stderr

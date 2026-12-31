@@ -1,0 +1,15 @@
+$ sitechorus menus texts set 6 --edition de --set 72.title=Datenschutz --json
+--- stdout
+--- stderr
+{
+  "code": "cli_feature_unavailable",
+  "details": {
+    "plugin_version": "0.2.0"
+  },
+  "error": "This site's SiteChorus (0.2.0) cannot set the texts of menu versions yet. Update the plugin to use this command.",
+  "exit_code": 5,
+  "next_step": {
+    "text": "Update the SiteChorus plugin on the site, then run the command again."
+  },
+  "request_id": "01JREQ00000000000000000035"
+}

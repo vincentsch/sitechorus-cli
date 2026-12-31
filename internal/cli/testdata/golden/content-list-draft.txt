@@ -1,0 +1,5 @@
+$ sitechorus content list --edition de --status draft
+--- stdout
+ID  KIND  TYPE  TITLE         EDITION  POST STATUS  STATUS
+15  post  post  Garden notes  en       publish      draft
+--- stderr

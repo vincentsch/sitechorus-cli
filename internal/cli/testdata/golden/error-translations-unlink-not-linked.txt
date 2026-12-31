@@ -1,0 +1,4 @@
+$ sitechorus translations unlink post 22 --confirm
+--- stdout
+--- stderr
+Error: This post is not linked to any translations.

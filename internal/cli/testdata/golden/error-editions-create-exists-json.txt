@@ -1,0 +1,17 @@
+$ sitechorus editions create fr --language fr --locale fr_FR --name French --json
+--- stdout
+--- stderr
+{
+  "code": "sitechorus_edition_exists",
+  "details": {
+    "edition": "fr"
+  },
+  "error": "There is already a language with the ID \"fr\".",
+  "exit_code": 1,
+  "next_step": {
+    "text": "Correct the request and send it again.",
+    "docs": "https://www.sitechorus.com/docs/api/errors/#sitechorus_edition_exists"
+  },
+  "request_id": "01JREQ00000000000000000025",
+  "status": 409
+}

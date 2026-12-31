@@ -1,0 +1,6 @@
+$ sitechorus auth token create --name deploy --scopes read,write --dry-run
+--- stdout
+Dry run. The site would:
+Create a personal access token named "deploy" with the scopes read and write. It expires in 90 days and is shown only once.
+--- stderr
+Nothing was changed. The site was not asked, because it has no dry run for tokens.

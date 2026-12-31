@@ -1,0 +1,5 @@
+$ sitechorus sites use other --dry-run
+--- stdout
+Would make other (http://fake-site.test) the current site.
+--- stderr
+Nothing was changed.

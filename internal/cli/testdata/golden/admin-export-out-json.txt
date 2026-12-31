@@ -1,0 +1,7 @@
+$ sitechorus export --out <dir>/export.json --json
+--- stdout
+{
+  "bytes": 6876,
+  "file": "<dir>/export.json"
+}
+--- stderr

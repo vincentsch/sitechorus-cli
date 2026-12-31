@@ -1,0 +1,59 @@
+# What a stranger's Claude Code shows at startup: its built-in skills and
+# plugins with an empty profile folder, plus what every logged-in account
+# adds. A Claude Code launch that shows any other skill or plugin is
+# "unscorable: contaminated launch".
+#
+# To refresh it after a Claude Code update, start Claude Code with an empty
+# profile folder (no login needed; it reports its startup event and then
+# says it is not logged in):
+#
+#   d=$(mktemp -d); mkdir -p $d/cfg $d/home $d/work/.claude/skills/sitechorus
+#   cp .agents/skills/sitechorus/SKILL.md $d/work/.claude/skills/sitechorus/
+#   cd $d/work && CLAUDE_CONFIG_DIR=$d/cfg HOME=$d/home claude -p hi \
+#     --model claude-haiku-5-5 --effort low --setting-sources project \
+#     --strict-mcp-config --mcp-config '{"mcpServers":{}}' \
+#     --output-format stream-json --verbose </dev/null | head -1 | jq '{skills, plugins}'
+#
+# then add the new names here and record the version in checked_with.
+claude:
+  checked_with: 2.1.358 (Claude Code)
+  skills:
+    - deep-research
+    - design
+    - design-sync
+    - dataviz
+    - update-config
+    - verify
+    - debug
+    - code-review
+    - simplify
+    - batch
+    - fewer-permission-prompts
+    - doctor
+    - loop
+    - claude-api
+    - workflow-authoring
+    - run
+    - run-skill-generator
+    - plugin-authoring
+    # Added for every logged-in account.
+    - schedule
+    # Built in for logged-in accounts since 2.1.358 (seen 2026-12-30), the
+    # second only on some of them.
+    - eval-builder
+    - claude-approvals
+  plugins:
+    - cc-plugin-agents-md@builtin
+    - cc-plugin-plugin-authoring@builtin
+    # Built in since 2.1.322, also with an empty profile folder (seen
+    # 2026-11-11).
+    - cc-plugin-privacy@builtin
+    # Built in for every logged-in account (seen 2026-11-09, 2.1.293).
+    - cc-plugin-telemetry@builtin
+    # Built in after 2.1.330, also with an empty profile folder (seen
+    # 2026-12-16, 2.1.348).
+    - cc-plugin-verbs@builtin
+    # Built in after 2.1.348, also with an empty profile folder (seen
+    # 2026-12-30, 2.1.358).
+    - cc-plugin-flag@builtin
+    - cc-plugin-flag-gate@builtin

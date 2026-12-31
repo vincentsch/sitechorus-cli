@@ -1,0 +1,5 @@
+$ sitechorus login http://fake-site.test --dry-run
+--- stdout
+Would log in to http://fake-site.test as the saved site fake-site-test, asking for read, write, translate.
+--- stderr
+Nothing was changed.

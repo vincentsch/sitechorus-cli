@@ -1,0 +1,8 @@
+$ sitechorus jobs list
+--- stdout
+ID                          STATE    RUN                                       PROGRESS                  CREATED
+01JJ0B00000000000000000008  done     11 posts into Spanish with WordPress AI   10 of 11 done, 1 failed.  2026-11-07 09:00 UTC
+01JJ0B00000000000000000007  done     "Plum cake" into Spanish by hand          1 of 1 done.              2026-11-07 09:00 UTC
+01JJ0B00000000000000000006  waiting  "Contact" into Spanish with WordPress AI  0 of 1 done.              2026-11-07 09:00 UTC
+01JJ0B00000000000000000001  done     4 posts into German with WordPress AI     4 of 4 done.              2026-11-07 09:00 UTC
+--- stderr

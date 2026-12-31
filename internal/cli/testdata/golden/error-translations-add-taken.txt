@@ -1,0 +1,6 @@
+$ sitechorus translations add 21 --edition de
+--- stdout
+--- stderr
+Error: Post 21 already has a version in de.
+Next: This page already has a version in that language. Look at it instead.
+Run: sitechorus content show 21

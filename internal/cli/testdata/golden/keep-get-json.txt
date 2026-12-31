@@ -1,0 +1,4 @@
+$ sitechorus settings get keep_activity --json
+--- stdout
+"1_year"
+--- stderr

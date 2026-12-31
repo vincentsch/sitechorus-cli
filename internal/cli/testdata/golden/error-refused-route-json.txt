@@ -1,0 +1,8 @@
+$ sitechorus api post /tokens --field name=x --json
+--- stdout
+--- stderr
+{
+  "code": "cli_refused_route",
+  "error": "This route handles logins and tokens, so sitechorus api does not send to it. Run `sitechorus auth token create` instead.",
+  "exit_code": 1
+}

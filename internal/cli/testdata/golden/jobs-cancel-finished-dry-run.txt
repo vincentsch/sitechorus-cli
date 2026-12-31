@@ -1,0 +1,6 @@
+$ sitechorus jobs cancel 01JJ0B00000000000000000001 --dry-run
+--- stdout
+--- stderr
+Error: This run already ended (done), so there is nothing to stop.
+Next: Retry its failed items as a new run if needed.
+Run: sitechorus jobs retry 01JJ0B00000000000000000001 --dry-run

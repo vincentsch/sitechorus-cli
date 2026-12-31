@@ -1,0 +1,34 @@
+$ sitechorus strings list --edition de --context button
+--- stdout
+context:            button
+domain:             fixture-theme
+edition:            de
+forms:              1
+id:                 101
+language_pack:      -
+placeholders:       -
+plural:             -
+seen:               true
+shown_to_visitors:  true
+source:             {"kind":"theme","name":"Fixture theme","slug":"fixture-theme"}
+status:             translated
+text:               Read more
+translated_by:      person
+translation:        {"origin":"person","text":"Weiterlesen","updated_at":"2026-11-02T08:00:00Z","updated_by":1}
+
+context:            Button text
+domain:             contact-form
+edition:            de
+forms:              1
+id:                 103
+language_pack:      -
+placeholders:       -
+plural:             -
+seen:               true
+shown_to_visitors:  true
+source:             {"kind":"plugin","name":"Contact Form","slug":"contact-form"}
+status:             untranslated
+text:               Send message
+translated_by:      -
+translation:        -
+--- stderr

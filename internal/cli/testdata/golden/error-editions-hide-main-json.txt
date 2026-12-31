@@ -1,0 +1,17 @@
+$ sitechorus editions hide en --json
+--- stdout
+--- stderr
+{
+  "code": "sitechorus_main_edition_must_be_live",
+  "details": {
+    "edition": "en"
+  },
+  "error": "The main language is always live, so it cannot be hidden.",
+  "exit_code": 1,
+  "next_step": {
+    "text": "Correct the request and send it again.",
+    "docs": "https://www.sitechorus.com/docs/api/errors/#sitechorus_main_edition_must_be_live"
+  },
+  "request_id": "01JREQ00000000000000000049",
+  "status": 400
+}

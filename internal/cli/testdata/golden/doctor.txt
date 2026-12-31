@@ -1,0 +1,13 @@
+$ sitechorus doctor
+--- stdout
+Site: http://fake-site.test
+pass  Site: http://fake-site.test answered.
+pass  SiteChorus: SiteChorus 0.2.0 is active, with API version 1.
+pass  Permalinks: The site uses pretty permalinks.
+pass  Authorization header: The Authorization header reaches WordPress.
+pass  HTTPS: The site uses plain HTTP, which SiteChorus allows on a development host.
+pass  Login: There is a saved login (fake-site-test).
+pass  Access token: The access token expires at 2026-11-07T11:00:30Z.
+pass  Renewal: The login can be renewed until about 2026-12-07T10:00:30Z, and longer when it is used.
+pass  Scopes: The site accepts the login. Scopes: read, write, translate, manage.
+--- stderr

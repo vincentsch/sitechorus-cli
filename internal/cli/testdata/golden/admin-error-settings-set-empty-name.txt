@@ -1,0 +1,5 @@
+$ sitechorus settings set translatable_post_types post, ,page
+--- stdout
+--- stderr
+Error: The list "post, ,page" has an empty name. Separate names with commas, such as post,page.
+Next: sitechorus settings set --help

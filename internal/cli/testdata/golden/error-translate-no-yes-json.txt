@@ -1,0 +1,29 @@
+$ sitechorus translate --edition de --status missing --type post --source wordpress-ai --json
+--- stdout
+--- stderr
+{
+  "code": "cli_confirmation_required",
+  "details": {
+    "estimate": {
+      "cost": null,
+      "expires_at": "2026-11-07T10:00:00Z",
+      "id": "01JJ0B00000000000000000004",
+      "items": 4,
+      "locked_segments": 0,
+      "pages": 4,
+      "paid": true,
+      "segments": 244,
+      "skipped": 0,
+      "source": "wordpress-ai",
+      "unit": "words",
+      "words": 1427
+    },
+    "estimate_id": "01JJ0B00000000000000000004"
+  },
+  "error": "Add --yes to confirm the estimate of 1,427 words. Nothing was started.",
+  "exit_code": 1,
+  "next_step": {
+    "text": "Show the estimate to the person. If they agree, start exactly this run.",
+    "cli": "sitechorus translate --edition de --status missing --type post --source wordpress-ai --confirm-estimate 01JJ0B00000000000000000004 --yes"
+  }
+}

@@ -1,0 +1,11 @@
+$ sitechorus content list --edition de
+--- stdout
+ID  KIND  TYPE      TITLE               EDITION  POST STATUS
+13  post  post      Hallo Welt          de       publish
+16  post  post      Gartennotizen       de       draft
+20  post  page      Kontakt             de       publish
+41  post  post      Tomaten gießen      de       publish
+43  post  post      Rosen schneiden     de       publish
+45  post  post      Knoblauch pflanzen  de       publish
+9   term  category  Backen              de       -
+--- stderr

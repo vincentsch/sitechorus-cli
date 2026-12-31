@@ -1,0 +1,5 @@
+$ sitechorus statu
+--- stdout
+--- stderr
+Error: sitechorus has no command "statu". Did you mean status?
+Next: sitechorus --help

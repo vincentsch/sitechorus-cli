@@ -1,0 +1,4 @@
+$ sitechorus sources set deepl --remove-key
+--- stdout
+Removed the DeepL key.
+--- stderr

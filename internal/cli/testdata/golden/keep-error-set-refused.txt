@@ -1,0 +1,7 @@
+$ sitechorus settings set keep_activity 1_month
+--- stdout
+--- stderr
+Error: The site did not save the setting (1 problem):
+keep_activity: Choose how long activity is kept: one of 90_days, 1_year, 2_years, forever.
+Next: Fix the fields named in the error and send the setting again.
+Run: sitechorus settings get

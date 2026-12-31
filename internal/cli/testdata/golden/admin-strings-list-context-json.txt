@@ -1,0 +1,42 @@
+$ sitechorus strings list --edition de --context Button text --json
+--- stdout
+{
+  "counts": {
+    "all": 1,
+    "translated": 0,
+    "untranslated": 1
+  },
+  "edition": "de",
+  "files": {
+    "directory": "wp-content/languages/sitechorus",
+    "next_step": null,
+    "pending": false,
+    "writable": true
+  },
+  "items": [
+    {
+      "context": "Button text",
+      "domain": "contact-form",
+      "edition": "de",
+      "forms": 1,
+      "id": 103,
+      "language_pack": null,
+      "placeholders": [],
+      "plural": null,
+      "seen": true,
+      "shown_to_visitors": true,
+      "source": {
+        "kind": "plugin",
+        "name": "Contact Form",
+        "slug": "contact-form"
+      },
+      "status": "untranslated",
+      "text": "Send message",
+      "translated_by": null,
+      "translation": null
+    }
+  ],
+  "next_cursor": null,
+  "next_step": null
+}
+--- stderr

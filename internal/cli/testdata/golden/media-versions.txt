@@ -1,0 +1,6 @@
+$ sitechorus media versions 70
+--- stdout
+Image 70: Raised bed in spring
+  de: shows image 73, Raised bed (German)
+German pages show "Raised bed (German)" instead of this image. Pages in the other languages show this image.
+--- stderr

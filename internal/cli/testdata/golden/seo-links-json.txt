@@ -1,0 +1,17 @@
+$ sitechorus seo links --edition es --json
+--- stdout
+{
+  "edition": "es",
+  "index": {
+    "left": 0,
+    "state": "done"
+  },
+  "links": 0,
+  "mapped": 0,
+  "not_checked": 0,
+  "other_addresses": 0,
+  "other_language": 0,
+  "own_language": 0,
+  "sentence": "Spanish pages and posts hold no links to pages of this site."
+}
+--- stderr

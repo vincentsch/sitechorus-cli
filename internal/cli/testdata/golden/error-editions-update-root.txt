@@ -1,0 +1,5 @@
+$ sitechorus editions update fr --root
+--- stdout
+--- stderr
+Error: Only the main language can use the site's root address.
+Next: Correct the request and send it again.

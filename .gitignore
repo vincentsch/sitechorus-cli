@@ -1,0 +1,7 @@
+/bin/
+/dist/
+/evals/reports/
+*.test
+coverage.out
+.env
+.DS_Store

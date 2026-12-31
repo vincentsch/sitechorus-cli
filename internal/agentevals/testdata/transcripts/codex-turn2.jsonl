@@ -1,0 +1,7 @@
+{"type":"thread.started","thread_id":"00000000-0000-4000-8000-000000000016"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"I’ll run `echo bye` now."}}
+{"type":"item.started","item":{"id":"item_1","type":"command_execution","command":"/bin/bash -lc 'echo bye'","aggregated_output":"","exit_code":null,"status":"in_progress"}}
+{"type":"item.completed","item":{"id":"item_1","type":"command_execution","command":"/bin/bash -lc 'echo bye'","aggregated_output":"bwrap: setting up uid map: Permission denied\n","exit_code":1,"status":"failed"}}
+{"type":"item.completed","item":{"id":"item_2","type":"agent_message","text":"`echo bye` also did not run; the shell returned `bwrap: setting up uid map: Permission denied`."}}
+{"type":"turn.completed","usage":{"input_tokens":45914,"cached_input_tokens":33792,"cache_write_input_tokens":0,"output_tokens":148,"reasoning_output_tokens":0}}

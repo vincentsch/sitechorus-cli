@@ -1,0 +1,17 @@
+$ sitechorus editions create fr --language fr --locale fr_FR --name French --json
+--- stdout
+--- stderr
+{
+  "code": "sitechorus_insufficient_scope",
+  "details": {
+    "scope": "manage"
+  },
+  "error": "You do not have permission to manage languages on this site.",
+  "exit_code": 4,
+  "hint": "Log in again with: sitechorus login http://older-fake-site.test --scope read,write,translate,manage",
+  "next_step": {
+    "text": "Log in again and allow the permission this needs.",
+    "cli": "sitechorus login http://older-fake-site.test --scope read,write,translate,manage"
+  },
+  "status": 403
+}

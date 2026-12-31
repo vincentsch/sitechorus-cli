@@ -1,0 +1,189 @@
+$ sitechorus jobs show 01JJ0B00000000000000000003 --json
+--- stdout
+{
+  "by": {
+    "automatic": null,
+    "channel": "api",
+    "client": "sitechorus-cli",
+    "connection": null,
+    "user": 1
+  },
+  "cancel_requested": false,
+  "confirm": null,
+  "cost": null,
+  "cost_sentence": "13 words.",
+  "counts": {
+    "done": 2,
+    "skipped": 1
+  },
+  "created_at": "2026-11-07T09:00:00Z",
+  "creation_status": "publish",
+  "editions": [
+    "es"
+  ],
+  "error_code": null,
+  "estimate": {
+    "adapted_left_out": 0,
+    "allowance": null,
+    "characters": null,
+    "cost": null,
+    "edited_by_hand": 0,
+    "existing": 0,
+    "expires_at": "2026-11-07T10:00:00Z",
+    "id": "01JJ0B00000000000000000003",
+    "include_edited": false,
+    "indirect_left_out": null,
+    "items": {
+      "create": 2,
+      "failed": 0,
+      "kept_for_decision": 0,
+      "left_outdated": 0,
+      "skipped": 1,
+      "total": 3,
+      "update": 0
+    },
+    "kept": 0,
+    "left_out": [
+      {
+        "edition": "es",
+        "error": null,
+        "note": "This image has no texts in the main language to translate.",
+        "object": {
+          "id": 72,
+          "kind": "media"
+        },
+        "status": "skipped",
+        "title": "Compost heap"
+      }
+    ],
+    "left_out_more": 0,
+    "media": 3,
+    "media_items": 3,
+    "note": null,
+    "operation": "run",
+    "outside_coverage": {
+      "images": 3,
+      "sentence": "Of these, about 13 words are in the texts of 3 images, which coverage does not count.",
+      "site_parts": 0,
+      "unpublished": 0,
+      "words": 13
+    },
+    "paid": true,
+    "post_types": {},
+    "posts": 0,
+    "reused": null,
+    "segments": 3,
+    "sentence": "3 images, about 13 words. Runs with your key; WordPress AI does not report a price.",
+    "skipped_unsupported": 0,
+    "strings": 0,
+    "taxonomies": {},
+    "terms": 0,
+    "title": "The texts of 3 images into Spanish with WordPress AI",
+    "unit": "words",
+    "unpublished_left_out": 0,
+    "words": 13,
+    "work_editions": 1,
+    "work_objects": 3
+  },
+  "expires_at": null,
+  "finished_at": "2026-11-07T09:00:00Z",
+  "id": "01JJ0B00000000000000000003",
+  "include_edited": false,
+  "items": [
+    {
+      "action": "create",
+      "edition": "es",
+      "error": null,
+      "id": "01JJ1T00000000000000000005",
+      "kept": 0,
+      "note": "Translated the alt text and caption.",
+      "object": {
+        "id": 71,
+        "kind": "media"
+      },
+      "parts_kept": 0,
+      "parts_updated": 2,
+      "post": null,
+      "reserved": 9,
+      "segments": 2,
+      "spent": 9,
+      "status": "done",
+      "title": "Garden tools",
+      "translation": null,
+      "words": 9
+    },
+    {
+      "action": "none",
+      "edition": "es",
+      "error": null,
+      "id": "01JJ1T00000000000000000006",
+      "kept": 0,
+      "note": "This image has no texts in the main language to translate.",
+      "object": {
+        "id": 72,
+        "kind": "media"
+      },
+      "parts_kept": 0,
+      "parts_updated": 0,
+      "post": null,
+      "reserved": 0,
+      "segments": 0,
+      "spent": 0,
+      "status": "skipped",
+      "title": "Compost heap",
+      "translation": null,
+      "words": 0
+    },
+    {
+      "action": "create",
+      "edition": "es",
+      "error": null,
+      "id": "01JJ1T00000000000000000007",
+      "kept": 0,
+      "note": "Translated the alt text.",
+      "object": {
+        "id": 74,
+        "kind": "media"
+      },
+      "parts_kept": 0,
+      "parts_updated": 1,
+      "post": null,
+      "reserved": 4,
+      "segments": 1,
+      "spent": 4,
+      "status": "done",
+      "title": "Watering can",
+      "translation": null,
+      "words": 4
+    }
+  ],
+  "key": null,
+  "kind": "translate",
+  "operation": "run",
+  "paid": true,
+  "paused": null,
+  "progress": {
+    "done": 3,
+    "failed": 0,
+    "total": 3
+  },
+  "released": 0,
+  "reserved": 0,
+  "selection": {
+    "media": {
+      "ids": [
+        71,
+        72,
+        74
+      ]
+    }
+  },
+  "source": "wordpress-ai",
+  "spent": 13,
+  "started_at": "2026-11-07T09:00:00Z",
+  "status": "done",
+  "summary": "3 of 3 done.",
+  "title": "The texts of 3 images into Spanish with WordPress AI",
+  "unit": "words"
+}
+--- stderr

@@ -1,0 +1,5 @@
+$ sitechorus editions delete empty
+--- stdout
+--- stderr
+Error: Deleting an edition needs --confirm when sitechorus cannot ask. Check first with `sitechorus editions delete empty --dry-run`, then run `sitechorus editions delete empty --confirm`.
+Next: sitechorus editions delete empty --dry-run

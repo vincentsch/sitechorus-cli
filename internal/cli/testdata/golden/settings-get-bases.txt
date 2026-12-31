@@ -1,0 +1,6 @@
+$ sitechorus settings get bases
+--- stdout
+1 language
+main language: front blog; author author; search search; page page; category category; post_tag tag
+de: front artikel (main blog; earlier beitraege); search suche (main search); category kategorie (main category)
+--- stderr

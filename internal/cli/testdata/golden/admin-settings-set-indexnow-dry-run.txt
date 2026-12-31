@@ -1,0 +1,6 @@
+$ sitechorus settings set indexnow true --dry-run
+--- stdout
+Set telling search engines about changes (IndexNow) to on (was off).
+SiteChorus would tell search engines about new and changed pages (IndexNow).
+--- stderr
+Nothing was changed.

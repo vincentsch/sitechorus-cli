@@ -1,0 +1,4 @@
+$ sitechorus settings set keep_old_change_records 3_months
+--- stdout
+How long old change records are kept is now 3 months (was 1 year).
+--- stderr

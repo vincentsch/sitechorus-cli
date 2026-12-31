@@ -1,0 +1,171 @@
+$ sitechorus translate --edition de --status missing --type post --source wordpress-ai --confirm-estimate 01JJ0B00000000000000000001 --yes --idempotency-key translate-de-missing --json --include-meta
+--- stdout
+{
+  "data": {
+    "action": "start_run",
+    "changed": true,
+    "cost": null,
+    "dry_run": false,
+    "estimate": {
+      "adapted_left_out": 0,
+      "allowance": null,
+      "characters": null,
+      "cost": null,
+      "edited_by_hand": 0,
+      "existing": 0,
+      "expires_at": "2026-11-07T10:00:00Z",
+      "id": "01JJ0B00000000000000000001",
+      "include_edited": false,
+      "indirect_left_out": null,
+      "items": {
+        "create": 4,
+        "failed": 0,
+        "kept_for_decision": 0,
+        "left_outdated": 0,
+        "skipped": 0,
+        "total": 4,
+        "update": 0
+      },
+      "kept": 0,
+      "left_out": [],
+      "left_out_more": 0,
+      "media": 0,
+      "media_items": 0,
+      "note": null,
+      "operation": "run",
+      "outside_coverage": null,
+      "paid": true,
+      "post_types": {
+        "post": 4
+      },
+      "posts": 4,
+      "reused": null,
+      "segments": 244,
+      "sentence": "4 posts, about 1,427 words. Runs with your key; WordPress AI does not report a price.",
+      "skipped_unsupported": 0,
+      "strings": 0,
+      "taxonomies": {},
+      "terms": 0,
+      "title": "4 posts into German with WordPress AI",
+      "unit": "words",
+      "unpublished_left_out": 0,
+      "words": 1427,
+      "work_editions": 1,
+      "work_objects": 4
+    },
+    "job": {
+      "by": {
+        "automatic": null,
+        "channel": "api",
+        "client": "sitechorus-cli",
+        "connection": null,
+        "user": 1
+      },
+      "cancel_requested": false,
+      "confirm": null,
+      "cost": null,
+      "counts": {
+        "waiting": 4
+      },
+      "created_at": "2026-11-07T09:00:00Z",
+      "creation_status": "publish",
+      "editions": [
+        "de"
+      ],
+      "error_code": null,
+      "estimate": {
+        "adapted_left_out": 0,
+        "allowance": null,
+        "characters": null,
+        "cost": null,
+        "edited_by_hand": 0,
+        "existing": 0,
+        "expires_at": "2026-11-07T10:00:00Z",
+        "id": "01JJ0B00000000000000000001",
+        "include_edited": false,
+        "indirect_left_out": null,
+        "items": {
+          "create": 4,
+          "failed": 0,
+          "kept_for_decision": 0,
+          "left_outdated": 0,
+          "skipped": 0,
+          "total": 4,
+          "update": 0
+        },
+        "kept": 0,
+        "left_out": [],
+        "left_out_more": 0,
+        "media": 0,
+        "media_items": 0,
+        "note": null,
+        "operation": "run",
+        "outside_coverage": null,
+        "paid": true,
+        "post_types": {
+          "post": 4
+        },
+        "posts": 4,
+        "reused": null,
+        "segments": 244,
+        "sentence": "4 posts, about 1,427 words. Runs with your key; WordPress AI does not report a price.",
+        "skipped_unsupported": 0,
+        "strings": 0,
+        "taxonomies": {},
+        "terms": 0,
+        "title": "4 posts into German with WordPress AI",
+        "unit": "words",
+        "unpublished_left_out": 0,
+        "words": 1427,
+        "work_editions": 1,
+        "work_objects": 4
+      },
+      "expires_at": null,
+      "finished_at": null,
+      "id": "01JJ0B00000000000000000001",
+      "include_edited": false,
+      "key": null,
+      "kind": "translate",
+      "operation": "run",
+      "paid": true,
+      "paused": null,
+      "progress": {
+        "done": 0,
+        "failed": 0,
+        "total": 4
+      },
+      "released": 0,
+      "reserved": 1427,
+      "selection": {
+        "filter": {
+          "edition": "de",
+          "post_type": "post",
+          "status": "missing"
+        }
+      },
+      "source": "wordpress-ai",
+      "spent": 0,
+      "started_at": "2026-11-07T09:00:00Z",
+      "status": "queued",
+      "summary": "0 of 4 done.",
+      "title": "4 posts into German with WordPress AI",
+      "unit": "words"
+    },
+    "reserved": 1427
+  },
+  "meta": {
+    "request_ids": [
+      "01JREQ00000000000000000054",
+      "01JREQ00000000000000000055",
+      "01JREQ00000000000000000056"
+    ],
+    "retry": {
+      "attempts": 1
+    },
+    "idempotency": {
+      "key": "translate-de-missing",
+      "replayed": true
+    }
+  }
+}
+--- stderr

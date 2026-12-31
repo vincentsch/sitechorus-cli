@@ -1,0 +1,7 @@
+$ sitechorus content list --limit 2
+--- stdout
+ID  KIND  TYPE  TITLE        EDITION  POST STATUS
+12  post  post  Hello world  en       publish
+13  post  post  Hallo Welt   de       publish
+--- stderr
+More results: run again with --cursor Y29udGVudDpwb3N0IDEz, or use --all.

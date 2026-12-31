@@ -1,0 +1,18 @@
+$ sitechorus media set-version 999 --edition de --image 74 --json
+--- stdout
+--- stderr
+{
+  "code": "sitechorus_object_not_found",
+  "details": {
+    "id": 999,
+    "kind": "post"
+  },
+  "error": "There is no media file with the ID 999.",
+  "exit_code": 5,
+  "next_step": {
+    "text": "Use the ID of a file in the WordPress media library.",
+    "docs": "https://www.sitechorus.com/docs/api/errors/#sitechorus_object_not_found"
+  },
+  "request_id": "01JREQ00000000000000000092",
+  "status": 404
+}

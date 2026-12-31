@@ -1,0 +1,86 @@
+$ sitechorus api get /editions --limit 2
+--- stdout
+{
+  "items": [
+    {
+      "id": "en",
+      "language": "en",
+      "locale": "en_US",
+      "fallback_locale": null,
+      "name": "English",
+      "native_name": "English",
+      "direction": "ltr",
+      "address": {
+        "mode": "root"
+      },
+      "fallback_edition": null,
+      "state": "live",
+      "flag": null,
+      "market": null,
+      "content_policy": "hide",
+      "update_rule": "publish",
+      "order": 0,
+      "main": true,
+      "content_policy_text": "English lists show only English pages. Where a page has no English version, the switcher links the English home.",
+      "update_rule_text": "When a translation source updates a page, the new text replaces the old one right away. Drafts stay drafts. The rule is for translation sources only: parts you send yourself, such as with sitechorus segments apply, and edits by hand are saved at once.",
+      "previous_addresses": [],
+      "auto_translate_new": {
+        "by": null,
+        "on": false,
+        "sentence": null,
+        "since": null,
+        "source": null
+      },
+      "translator_lines": [
+        "The readers live in many countries, so do not assume they live where the original was written.",
+        "Keep the original's measurements, and where the readers usually use other units, add the converted value in brackets, for example \"5 km (3.1 miles)\".",
+        "Never convert doses of medicine, lab values or nutrient amounts unless the site's instructions ask for it.",
+        "When the original states something that holds only in one country, such as a law, health insurance, a public office, a phone number or a price, say which country it applies to, and where it helps, add one short hint for readers elsewhere.",
+        "Write numbers, dates and times the way readers of the target language write them."
+      ]
+    },
+    {
+      "id": "de",
+      "language": "de",
+      "locale": "de_DE",
+      "fallback_locale": null,
+      "name": "German",
+      "native_name": "Deutsch",
+      "direction": "ltr",
+      "address": {
+        "mode": "prefix",
+        "prefix": "de"
+      },
+      "fallback_edition": null,
+      "state": "live",
+      "flag": null,
+      "market": null,
+      "content_policy": "hide",
+      "update_rule": "publish",
+      "order": 1,
+      "main": false,
+      "content_policy_text": "German lists show only German pages. Where a page has no German version, the switcher links the German home.",
+      "update_rule_text": "When a translation source updates a page, the new text replaces the old one right away. Drafts stay drafts. The rule is for translation sources only: parts you send yourself, such as with sitechorus segments apply, and edits by hand are saved at once.",
+      "previous_addresses": [],
+      "auto_translate_new": {
+        "by": null,
+        "on": false,
+        "sentence": "New pages and posts in English are not translated into German automatically.",
+        "since": null,
+        "source": null
+      },
+      "translator_lines": [
+        "Address the reader in the informal form.",
+        "The readers live in many countries, so do not assume they live where the original was written.",
+        "Keep the original's measurements, and where the readers usually use other units, add the converted value in brackets, for example \"5 km (3.1 miles)\".",
+        "Never convert doses of medicine, lab values or nutrient amounts unless the site's instructions ask for it.",
+        "When the original states something that holds only in one country, such as a law, health insurance, a public office, a phone number or a price, say which country it applies to, and where it helps, add one short hint for readers elsewhere.",
+        "Write numbers, dates and times the way readers of the target language write them.",
+        "Instructions from the site: Keep product names in English."
+      ]
+    }
+  ],
+  "next_cursor": "ZWRpdGlvbnM6ZGU"
+}
+--- stderr
+More results: run again with --cursor ZWRpdGlvbnM6ZGU, or use --all.

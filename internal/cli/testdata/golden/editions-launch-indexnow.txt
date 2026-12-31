@@ -1,0 +1,10 @@
+$ sitechorus editions launch es
+--- stdout
+Spanish is live at fake-site.test/es/.
+Visitors can see 0 of 11 pages and posts in Spanish. 11 are missing. They are left out of Spanish pages.
+Visitors find nothing in Spanish yet: no page or post is published there. Publish a translation to change that.
+Search engines are told about the Spanish pages through language links and the sitemap.
+SiteChorus also tells them through IndexNow within a few minutes.
+Spanish is the default version for search engines (x-default): pages with a version in Spanish now name it as the default.
+The language switcher is not on your site yet. Visitors can only reach Spanish through links.
+--- stderr

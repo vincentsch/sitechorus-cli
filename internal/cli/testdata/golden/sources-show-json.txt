@@ -1,0 +1,35 @@
+$ sitechorus sources show wordpress-ai --json
+--- stdout
+{
+  "auto_update": {
+    "by": {
+      "id": 1,
+      "name": "Lena Hartmann"
+    },
+    "on": true,
+    "since": "2026-11-07T09:00:00Z"
+  },
+  "capabilities": {
+    "estimates": true,
+    "media": true,
+    "runs": true,
+    "strings": true
+  },
+  "checked_at": null,
+  "id": "wordpress-ai",
+  "label": "WordPress AI",
+  "next_step": null,
+  "paid": true,
+  "ready": true,
+  "reason": null,
+  "runnable": true,
+  "unit": "words",
+  "usage": {
+    "cap": null,
+    "month": "2026-11",
+    "remaining": null,
+    "reserved": 0,
+    "spent": 0
+  }
+}
+--- stderr

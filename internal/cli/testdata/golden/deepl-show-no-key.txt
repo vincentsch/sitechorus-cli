@@ -1,0 +1,12 @@
+$ sitechorus sources show deepl
+--- stdout
+DeepL (deepl)
+Ready:             no: no key saved
+Next:              Add your key in Translation sources.
+Key:               none
+Costs money:       yes, counted in characters
+Used this month:   0 characters, 0 characters reserved by running jobs
+Monthly cap:       none
+Automatic updates: off
+Image texts:       yes, it fills the empty texts of images
+--- stderr

@@ -1,0 +1,134 @@
+# sitechorus command reference
+
+Control SiteChorus multilingual WordPress sites from the terminal
+
+## Commands
+
+- [sitechorus activity](sitechorus_activity.md) - Show what SiteChorus changed or was told to change, newest first
+- [sitechorus api](sitechorus_api.md) - Call the SiteChorus API directly
+- [sitechorus api delete](sitechorus_api_delete.md) - Send a DELETE request to the SiteChorus API
+- [sitechorus api get](sitechorus_api_get.md) - Read from the SiteChorus API
+- [sitechorus api patch](sitechorus_api_patch.md) - Send a PATCH request to the SiteChorus API
+- [sitechorus api post](sitechorus_api_post.md) - Send a POST request to the SiteChorus API
+- [sitechorus api put](sitechorus_api_put.md) - Send a PUT request to the SiteChorus API
+- [sitechorus api schema](sitechorus_api_schema.md) - Print the site's OpenAPI description
+- [sitechorus auth](sitechorus_auth.md) - Check the login and manage tokens for scripts
+- [sitechorus auth status](sitechorus_auth_status.md) - Show the login sitechorus would use, without asking the site
+- [sitechorus auth token](sitechorus_auth_token.md) - Create, list and revoke personal access tokens
+- [sitechorus auth token create](sitechorus_auth_token_create.md) - Create a personal access token for CI and scripts
+- [sitechorus auth token list](sitechorus_auth_token_list.md) - List your personal access tokens
+- [sitechorus auth token revoke](sitechorus_auth_token_revoke.md) - Revoke a personal access token
+- [sitechorus conflicts](sitechorus_conflicts.md) - Settle decisions about parts edited by hand
+- [sitechorus conflicts list](sitechorus_conflicts_list.md) - List the decisions of a translation
+- [sitechorus conflicts resolve](sitechorus_conflicts_resolve.md) - Settle one decision
+- [sitechorus content](sitechorus_content.md) - See which content exists in which edition
+- [sitechorus content list](sitechorus_content_list.md) - List posts and terms with their translation state
+- [sitechorus content show](sitechorus_content_show.md) - Show a post or term with its translations
+- [sitechorus coverage](sitechorus_coverage.md) - Show how much of the site is translated
+- [sitechorus diff](sitechorus_diff.md) - Show what changed in an original since its translation
+- [sitechorus doctor](sitechorus_doctor.md) - Check the site and the login, and explain how to fix problems
+- [sitechorus editions](sitechorus_editions.md) - Add, change and remove the site's languages
+- [sitechorus editions create](sitechorus_editions_create.md) - Add an edition
+- [sitechorus editions delete](sitechorus_editions_delete.md) - Delete an edition
+- [sitechorus editions dismiss-offer](sitechorus_editions_dismiss-offer.md) - Say "Not now" to the offer to translate a language again
+- [sitechorus editions hide](sitechorus_editions_hide.md) - Hide an edition
+- [sitechorus editions launch](sitechorus_editions_launch.md) - Make an edition live
+- [sitechorus editions list](sitechorus_editions_list.md) - List the site's editions
+- [sitechorus editions market](sitechorus_editions_market.md) - Set or remove a language's market details
+- [sitechorus editions market clear](sitechorus_editions_market_clear.md) - Remove a language's market details
+- [sitechorus editions market set](sitechorus_editions_market_set.md) - Set a language's market details
+- [sitechorus editions reorder](sitechorus_editions_reorder.md) - Put the editions in a new order
+- [sitechorus editions show](sitechorus_editions_show.md) - Show one edition
+- [sitechorus editions update](sitechorus_editions_update.md) - Change an edition
+- [sitechorus equivalents](sitechorus_equivalents.md) - Set which post stands for a page in another language
+- [sitechorus equivalents set](sitechorus_equivalents_set.md) - Set the equivalents of a post
+- [sitechorus export](sitechorus_export.md) - Write what SiteChorus knows about the site's content as JSON
+- [sitechorus guide](sitechorus_guide.md) - Print the site's own guide for agents
+- [sitechorus import](sitechorus_import.md) - Bring in languages and translations from another plugin
+- [sitechorus import polylang](sitechorus_import_polylang.md) - Import languages and translation links from Polylang
+- [sitechorus jobs](sitechorus_jobs.md) - Follow, stop and retry translation runs
+- [sitechorus jobs cancel](sitechorus_jobs_cancel.md) - Stop a run
+- [sitechorus jobs dismiss](sitechorus_jobs_dismiss.md) - Remove a run's row from Needs attention
+- [sitechorus jobs list](sitechorus_jobs_list.md) - List translation runs, newest first
+- [sitechorus jobs retry](sitechorus_jobs_retry.md) - Start a new run for the failed items of a run
+- [sitechorus jobs show](sitechorus_jobs_show.md) - Show a run with its items
+- [sitechorus jobs wait](sitechorus_jobs_wait.md) - Follow a run until it ends
+- [sitechorus login](sitechorus_login.md) - Log in to a site through your browser
+- [sitechorus logout](sitechorus_logout.md) - Log out of a site
+- [sitechorus mark-up-to-date](sitechorus_mark-up-to-date.md) - Mark a translation as up to date
+- [sitechorus market-pages](sitechorus_market-pages.md) - Leave pages out of a market language, or show them there again
+- [sitechorus market-pages leave-out](sitechorus_market-pages_leave-out.md) - Leave an original out of a market language
+- [sitechorus mcp](sitechorus_mcp.md) - Give coding agents sitechorus as MCP tools
+- [sitechorus mcp serve](sitechorus_mcp_serve.md) - Serve sitechorus as MCP tools over standard input and output
+- [sitechorus media](sitechorus_media.md) - Give images versions in other languages
+- [sitechorus media remove-version](sitechorus_media_remove-version.md) - Show the image itself again in a language
+- [sitechorus media set-version](sitechorus_media_set-version.md) - Show another image in a language wherever this image appears
+- [sitechorus media versions](sitechorus_media_versions.md) - Show an image's versions in other languages
+- [sitechorus menus](sitechorus_menus.md) - List, translate and set the texts of navigation menus
+- [sitechorus menus list](sitechorus_menus_list.md) - List the menus, their versions and the texts still in the main language
+- [sitechorus menus texts](sitechorus_menus_texts.md) - Set the texts of a menu's version
+- [sitechorus menus texts set](sitechorus_menus_texts_set.md) - Set texts of a menu's version in one language
+- [sitechorus menus translate](sitechorus_menus_translate.md) - Make a menu's version in another language
+- [sitechorus segments](sitechorus_segments.md) - Fetch a page's parts and apply your translations
+- [sitechorus segments apply](sitechorus_segments_apply.md) - Send your translated parts to the site
+- [sitechorus segments get](sitechorus_segments_get.md) - Fetch the parts of a page that need translating
+- [sitechorus seo](sitechorus_seo.md) - Check what search engines see of each language
+- [sitechorus seo check](sitechorus_seo_check.md) - Show what search engines may get wrong
+- [sitechorus seo check-again](sitechorus_seo_check-again.md) - Start a new SEO check, such as after a repair
+- [sitechorus seo images](sitechorus_seo_images.md) - List the images of a language's pages that lack an alt text or a version
+- [sitechorus seo links](sitechorus_seo_links.md) - Show where the links in a language's pages lead
+- [sitechorus seo titles](sitechorus_seo_titles.md) - List the titles several of a language's pages share
+- [sitechorus set-role](sitechorus_set-role.md) - Make a version an adapted version, or keep a post only in its own language
+- [sitechorus settings](sitechorus_settings.md) - Show and change the site's SiteChorus settings
+- [sitechorus settings get](sitechorus_settings_get.md) - Show the settings, or one of them
+- [sitechorus settings set](sitechorus_settings_set.md) - Change one setting
+- [sitechorus site-texts](sitechorus_site-texts.md) - Show and set the site title, tagline and other site texts per language
+- [sitechorus site-texts get](sitechorus_site-texts_get.md) - Show the site texts
+- [sitechorus site-texts set](sitechorus_site-texts_set.md) - Set site texts in one language
+- [sitechorus sites](sitechorus_sites.md) - List and manage your saved sites
+- [sitechorus sites list](sitechorus_sites_list.md) - List your saved sites
+- [sitechorus sites remove](sitechorus_sites_remove.md) - Log out of a saved site and forget it
+- [sitechorus sites rename](sitechorus_sites_rename.md) - Rename a saved site
+- [sitechorus sites show](sitechorus_sites_show.md) - Show a saved site
+- [sitechorus sites use](sitechorus_sites_use.md) - Make a saved site the current site
+- [sitechorus sources](sitechorus_sources.md) - See and set up the site's translation sources
+- [sitechorus sources list](sitechorus_sources_list.md) - List the translation sources
+- [sitechorus sources set](sitechorus_sources_set.md) - Change a source's monthly cap, settings or key
+- [sitechorus sources show](sitechorus_sources_show.md) - Show one translation source
+- [sitechorus sources test](sitechorus_sources_test.md) - Check that a source works
+- [sitechorus status](sitechorus_status.md) - Show where the site stands
+- [sitechorus strings](sitechorus_strings.md) - List and set the texts of the theme and plugins
+- [sitechorus strings list](sitechorus_strings_list.md) - List the theme and plugin texts
+- [sitechorus strings scan](sitechorus_strings_scan.md) - Collect the texts of the theme and plugins
+- [sitechorus strings set](sitechorus_strings_set.md) - Store the translation of one text
+- [sitechorus switcher](sitechorus_switcher.md) - Place the language switcher
+- [sitechorus switcher place](sitechorus_switcher_place.md) - Place the language switcher in the header or a menu
+- [sitechorus sync](sitechorus_sync.md) - Update a translation now, or apply or drop a pending update
+- [sitechorus translate](sitechorus_translate.md) - Translate many pages in the background with a source
+- [sitechorus translations](sitechorus_translations.md) - Link existing posts and terms as translations
+- [sitechorus translations add](sitechorus_translations_add.md) - Copy or translate a post into another language
+- [sitechorus translations link](sitechorus_translations_link.md) - Link posts or terms as translations of each other
+- [sitechorus translations unlink](sitechorus_translations_unlink.md) - Take a post or term out of its translations
+- [sitechorus update](sitechorus_update.md) - Check whether a newer sitechorus exists
+- [sitechorus version](sitechorus_version.md) - Show the version of sitechorus
+- [sitechorus whoami](sitechorus_whoami.md) - Show who you are logged in as
+
+## Global flags
+
+```text
+      --auth-file string   Path to the credentials file
+      --config string      Path to the config file
+      --dry-run            Show what a change would do without changing anything
+      --include-meta       Wrap machine output as {data, meta} (commands that expose request metadata)
+      --jq string          Transform stable JSON output with a jq expression (commands with machine output)
+      --json               Output stable JSON instead of the human view
+      --no-ansi            Disable all ANSI/control sequences in human output
+      --no-color           Disable color in human output
+      --no-pager           Never use a pager for long human output
+      --no-prompt          Never block on an interactive prompt
+      --plain              Print unstyled, copy-safe text (commands with human output)
+      --quiet              Suppress non-essential output
+      --site string        Saved site to use (default: the current site)
+      --site-url string    Address of the WordPress site, such as https://example.com
+      --template string    Render stable JSON output through a Go text/template (commands with machine output)
+```

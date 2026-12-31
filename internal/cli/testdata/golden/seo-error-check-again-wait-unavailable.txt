@@ -1,0 +1,6 @@
+$ sitechorus seo check-again --wait
+--- stdout
+--- stderr
+Error: SiteChorus cannot check this site in the background right now, because WordPress's background tasks are not ready here. Nothing was started.
+Next: Check from the server's command line, which needs no background tasks.
+On the server: wp sitechorus seo check --again

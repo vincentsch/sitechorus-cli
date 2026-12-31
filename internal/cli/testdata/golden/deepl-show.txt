@@ -1,0 +1,15 @@
+$ sitechorus sources show deepl
+--- stdout
+DeepL (deepl)
+Ready:             yes
+Key:               ending in 3f9a (DeepL API Free), saved 2026-11-07 09:00 UTC
+Plan:              480,000 of 500,000 characters left, checked 2026-11-07 09:00 UTC
+Costs money:       yes, counted in characters
+Used this month:   0 characters, 0 characters reserved by running jobs
+Monthly cap:       none
+Automatic updates: off
+Image texts:       yes, it fills the empty texts of images
+Notes:             For German, DeepL follows your glossary, the form of address and your other notes.
+                   DeepL does not translate into Empty.
+                   For Spanish, DeepL follows your notes.
+--- stderr

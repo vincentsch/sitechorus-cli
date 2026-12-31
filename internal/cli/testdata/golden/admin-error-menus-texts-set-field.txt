@@ -1,0 +1,5 @@
+$ sitechorus menus texts set 6 --edition de --set 72.label=Datenschutz
+--- stdout
+--- stderr
+Error: --set "72.label=Datenschutz" needs the form <item>.<field>=<text>, where <field> is title, description or attr_title, such as 812.title='Notfallkarte erstellen'.
+Next: sitechorus menus texts set --help

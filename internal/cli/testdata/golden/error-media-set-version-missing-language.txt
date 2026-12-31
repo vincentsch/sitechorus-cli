@@ -1,0 +1,6 @@
+$ sitechorus media set-version 70 --edition xx --image 74
+--- stdout
+--- stderr
+Error: There is no language with the ID "xx".
+Next: List the languages and use one of their IDs.
+Run: sitechorus editions list

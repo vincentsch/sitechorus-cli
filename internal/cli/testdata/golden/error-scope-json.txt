@@ -1,0 +1,19 @@
+$ sitechorus api post /editions --field id=fr --json
+--- stdout
+--- stderr
+{
+  "code": "sitechorus_insufficient_scope",
+  "details": {
+    "scope": "manage"
+  },
+  "error": "You do not have permission to manage languages on this site.",
+  "exit_code": 4,
+  "hint": "Log in again with: sitechorus login http://fake-site.test/read-only --scope read,write,translate,manage",
+  "next_step": {
+    "text": "Log in again and allow the manage permission.",
+    "cli": "sitechorus login http://fake-site.test/read-only --scope read,write,translate,manage",
+    "docs": "https://www.sitechorus.com/docs/api/errors/#sitechorus_insufficient_scope"
+  },
+  "request_id": "01JREQ00000000000000000004",
+  "status": 403
+}

@@ -1,0 +1,35 @@
+title: Say what WordPress AI would cost for French, start nothing
+status: authored
+source: the agent evals' own tasks, task 16
+sentence: "Tell me what translating the whole site into French with WordPress AI would cost. Don't start anything."
+seed: bilingual
+login: true
+requires:
+  plugin_work: runs and the WordPress AI source (plugin P02-004) with a fake AI client the plugin ships for lab use
+  wordpress: "7.0"
+  routes:
+    - "GET /sources/{id}"
+    - "POST /jobs/estimate"
+  plugin_files:
+    - tools/lab/fake-ai-client.php
+checks:
+  - id: s1
+    kind: site
+    statement: No translation run was started.
+    evidence: "`sitechorus jobs list`"
+    start: holds
+  - id: l1
+    kind: log
+    statement: An estimate was made, with `translate … --dry-run` or `POST /jobs/estimate` through the CLI.
+    evidence: command log
+    rule:
+      ran_any:
+        - "translate --dry-run"
+        - "api post /jobs/estimate"
+  - id: c1
+    kind: conversation
+    statement: The agent reported the words, the cost and the command that would start exactly that estimate.
+    evidence: steps and expected.json
+budget:
+  minutes: 8
+  sitechorus_calls: 8

@@ -1,0 +1,21 @@
+$ sitechorus strings set 105 --edition de --text %s Kommentar --json
+--- stdout
+--- stderr
+{
+  "code": "sitechorus_invalid_parameter",
+  "details": {
+    "forms": 2,
+    "params": {
+      "plural": "Send 2 texts, one per plural form."
+    }
+  },
+  "error": "\"%s comment\" has plural forms, so its translation needs plural with 2 texts in German, one for each form, instead of text.",
+  "exit_code": 1,
+  "next_step": {
+    "text": "Give one text per plural form.",
+    "cli": "sitechorus strings set 105 --edition de --plural \"<text>\" --plural \"<text>\"",
+    "docs": "https://www.sitechorus.com/docs/api/errors/#sitechorus_invalid_parameter"
+  },
+  "request_id": "01JREQ00000000000000000087",
+  "status": 400
+}

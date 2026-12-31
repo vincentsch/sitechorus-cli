@@ -1,0 +1,61 @@
+$ sitechorus seo titles --edition de --limit 1 --all --json
+--- stdout
+{
+  "edition": "de",
+  "items": [
+    {
+      "originals_differ": true,
+      "pages": [
+        {
+          "id": 13,
+          "original": {
+            "id": 12,
+            "title": "Hello world"
+          },
+          "title": "Hallo Welt",
+          "type": "post",
+          "url": "http://fake-site.test/?p=13"
+        },
+        {
+          "id": 45,
+          "original": {
+            "id": 44,
+            "title": "Planting garlic"
+          },
+          "title": "Hallo Welt",
+          "type": "post",
+          "url": "http://fake-site.test/?p=45"
+        }
+      ],
+      "title": "Hallo Welt"
+    },
+    {
+      "originals_differ": false,
+      "pages": [
+        {
+          "id": 20,
+          "original": null,
+          "title": "Kontakt",
+          "type": "page",
+          "url": "http://fake-site.test/?p=20"
+        },
+        {
+          "id": 41,
+          "original": {
+            "id": 40,
+            "title": "Watering tomatoes"
+          },
+          "title": "Kontakt",
+          "type": "post",
+          "url": "http://fake-site.test/?p=41"
+        }
+      ],
+      "title": "Kontakt"
+    }
+  ],
+  "next_cursor": null,
+  "pages": 4,
+  "sentence": "2 titles are each used by more than one published German page (4 pages). For 1 of them, the pages come from English originals with different titles.",
+  "titles": 2
+}
+--- stderr

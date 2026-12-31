@@ -1,0 +1,24 @@
+$ sitechorus settings set bases --edition en --front topic --json
+--- stdout
+--- stderr
+{
+  "code": "sitechorus_invalid_setting",
+  "details": {
+    "errors": [
+      {
+        "code": "sitechorus_invalid_setting",
+        "field": "bases.en",
+        "message": "The main language uses WordPress's own permalink settings."
+      }
+    ]
+  },
+  "error": "The site did not save the setting (1 problem):\nbases.en: The main language uses WordPress's own permalink settings.",
+  "exit_code": 1,
+  "next_step": {
+    "text": "Fix the fields named in the error and send the setting again.",
+    "cli": "sitechorus settings get",
+    "docs": "https://www.sitechorus.com/docs/api/errors/#sitechorus_invalid_setting"
+  },
+  "request_id": "01JREQ00000000000000000072",
+  "status": 400
+}

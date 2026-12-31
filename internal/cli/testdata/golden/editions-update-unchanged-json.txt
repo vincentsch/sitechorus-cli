@@ -1,0 +1,85 @@
+$ sitechorus editions update fr --name French (France) --json
+--- stdout
+{
+  "action": "update",
+  "before": {
+    "address": {
+      "mode": "prefix",
+      "prefix": "fr"
+    },
+    "auto_translate_new": {
+      "by": null,
+      "on": false,
+      "sentence": "New pages and posts in English are not translated into French (France) automatically.",
+      "since": null,
+      "source": null
+    },
+    "content_policy": "hide",
+    "content_policy_text": "French (France) lists show only French (France) pages. Where a page has no French (France) version, the switcher links the French (France) home.",
+    "direction": "ltr",
+    "fallback_edition": null,
+    "fallback_locale": null,
+    "flag": null,
+    "id": "fr",
+    "language": "fr",
+    "locale": "fr_FR",
+    "main": false,
+    "market": null,
+    "name": "French (France)",
+    "native_name": "Français",
+    "order": 4,
+    "previous_addresses": [],
+    "state": "hidden",
+    "translator_lines": [
+      "The readers live in many countries, so do not assume they live where the original was written.",
+      "Keep the original's measurements, and where the readers usually use other units, add the converted value in brackets, for example \"5 km (3.1 miles)\".",
+      "Never convert doses of medicine, lab values or nutrient amounts unless the site's instructions ask for it.",
+      "When the original states something that holds only in one country, such as a law, health insurance, a public office, a phone number or a price, say which country it applies to, and where it helps, add one short hint for readers elsewhere.",
+      "Write numbers, dates and times the way readers of the target language write them."
+    ],
+    "update_rule": "publish",
+    "update_rule_text": "When a translation source updates a page, the new text replaces the old one right away. Drafts stay drafts. The rule is for translation sources only: parts you send yourself, such as with sitechorus segments apply, and edits by hand are saved at once."
+  },
+  "changed": false,
+  "dry_run": false,
+  "edition": {
+    "address": {
+      "mode": "prefix",
+      "prefix": "fr"
+    },
+    "auto_translate_new": {
+      "by": null,
+      "on": false,
+      "sentence": "New pages and posts in English are not translated into French (France) automatically.",
+      "since": null,
+      "source": null
+    },
+    "content_policy": "hide",
+    "content_policy_text": "French (France) lists show only French (France) pages. Where a page has no French (France) version, the switcher links the French (France) home.",
+    "direction": "ltr",
+    "fallback_edition": null,
+    "fallback_locale": null,
+    "flag": null,
+    "id": "fr",
+    "language": "fr",
+    "locale": "fr_FR",
+    "main": false,
+    "market": null,
+    "name": "French (France)",
+    "native_name": "Français",
+    "order": 4,
+    "previous_addresses": [],
+    "state": "hidden",
+    "translator_lines": [
+      "The readers live in many countries, so do not assume they live where the original was written.",
+      "Keep the original's measurements, and where the readers usually use other units, add the converted value in brackets, for example \"5 km (3.1 miles)\".",
+      "Never convert doses of medicine, lab values or nutrient amounts unless the site's instructions ask for it.",
+      "When the original states something that holds only in one country, such as a law, health insurance, a public office, a phone number or a price, say which country it applies to, and where it helps, add one short hint for readers elsewhere.",
+      "Write numbers, dates and times the way readers of the target language write them."
+    ],
+    "update_rule": "publish",
+    "update_rule_text": "When a translation source updates a page, the new text replaces the old one right away. Drafts stay drafts. The rule is for translation sources only: parts you send yourself, such as with sitechorus segments apply, and edits by hand are saved at once."
+  },
+  "fields": []
+}
+--- stderr

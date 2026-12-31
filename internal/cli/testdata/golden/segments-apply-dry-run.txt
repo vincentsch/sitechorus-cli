@@ -1,0 +1,8 @@
+$ sitechorus segments apply 40 --edition de --file /work/done.json --dry-run
+--- stdout
+Dry run. The site would:
+Apply 2 parts.
+Remove 1 part the original no longer has.
+--- stderr
+Left out 1 part marked locked: it needs a decision. See the decisions with: sitechorus conflicts list 40 --edition de
+Nothing was changed.

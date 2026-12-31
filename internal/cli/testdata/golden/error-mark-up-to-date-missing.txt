@@ -1,0 +1,6 @@
+$ sitechorus mark-up-to-date 21 --edition es
+--- stdout
+--- stderr
+Error: Post 21 has no translation in es yet.
+Next: Copy the page into this language first.
+Run: sitechorus translations add 21 --edition es

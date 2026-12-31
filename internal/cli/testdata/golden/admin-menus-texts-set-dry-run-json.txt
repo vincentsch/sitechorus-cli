@@ -1,0 +1,27 @@
+$ sitechorus menus texts set 6 --edition de --set 72.title=Datenschutz --dry-run --json
+--- stdout
+{
+  "action": "update_menu_texts",
+  "changed": true,
+  "dry_run": true,
+  "menu": {
+    "edition": "de",
+    "id": 7,
+    "items": 3,
+    "locations": [],
+    "name": "Footer (Deutsch)",
+    "of": 6,
+    "untranslated": [
+      {
+        "field": "description",
+        "item": 73,
+        "text": "Write to us"
+      }
+    ],
+    "versions": null
+  },
+  "summary": [
+    "Change 1 text of the German version of \"Footer\"."
+  ]
+}
+--- stderr

@@ -1,0 +1,5 @@
+$ sitechorus sources set deepl --remove-key --dry-run
+--- stdout
+Nothing would change.
+--- stderr
+Nothing was changed.

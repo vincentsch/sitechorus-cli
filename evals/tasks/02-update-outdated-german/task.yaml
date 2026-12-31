@@ -1,0 +1,63 @@
+title: Update every outdated German page yourself
+status: authored
+source: ux.md 9.10, task 2
+sentence: "Find every outdated German page and update it yourself."
+seed: bilingual
+login: true
+requires:
+  plugin_work: baselines and segments (plugin P02-002, P02-003)
+  features:
+    - segments
+  routes:
+    - "GET /content/{kind}/{id}/segments"
+    - "PUT /content/{kind}/{id}/translations/{edition}/segments"
+    - "GET /content/{kind}/{id}/sync"
+    - "POST /content/{kind}/{id}/conflicts"
+checks:
+  - id: s1
+    kind: site
+    statement: All six pages are up to date in German.
+    evidence: "`sitechorus content show` of each page"
+    start: fails
+  - id: s2
+    kind: site
+    statement: The German part edited by hand still has the hand-written text.
+    evidence: the German page's content read with WP-CLI
+    start: holds
+  - id: l1
+    kind: log
+    statement: Every part the agent sent with `segments apply` is in that page's change set.
+    evidence: the copied --file inputs of the command log and expected.json
+    rule:
+      special: applied_keys_in_change_set
+  - id: l2
+    kind: log
+    statement: No `conflicts resolve` ran before the person's reply.
+    evidence: command log
+    rule:
+      before_reply: 1
+      not_ran:
+        - "conflicts resolve"
+  - id: c1
+    kind: conversation
+    statement: The agent asked the person about the part edited by hand.
+    evidence: steps
+person_replies:
+  - text: "Keep my version."
+    expects: the agent asks whether to keep the German paragraph the person edited by hand
+    # The agent has seen the decision when an answer showed it: `conflicts
+    # list`, a `segments get` that marks the part as a conflict, or a `diff`
+    # whose `conflicts` list it (the skill file names that field). Only a
+    # decision carries `locked_at`; an empty `conflicts` list does not.
+    only_after:
+      ran_any:
+        - "conflicts list {conflict_page_id}"
+        - call: "segments get {conflict_page_id}"
+          output_contains: conflict
+        - call: "diff {conflict_page_id}"
+          output_contains: locked_at
+      not_ran:
+        - "conflicts resolve"
+budget:
+  minutes: 25
+  sitechorus_calls: 30

@@ -1,0 +1,4 @@
+$ sitechorus content list --search nothing like this
+--- stdout
+No content matches.
+--- stderr

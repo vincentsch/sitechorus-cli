@@ -1,0 +1,44 @@
+$ sitechorus strings set 103 --edition de --text Nachricht senden --json
+--- stdout
+{
+  "action": "translate_string",
+  "changed": true,
+  "dry_run": false,
+  "files": {
+    "directory": "wp-content/languages/sitechorus",
+    "next_step": null,
+    "pending": false,
+    "writable": true
+  },
+  "string": {
+    "context": "Button text",
+    "domain": "contact-form",
+    "edition": "de",
+    "forms": 1,
+    "id": 103,
+    "language_pack": null,
+    "placeholders": [],
+    "plural": null,
+    "seen": true,
+    "shown_to_visitors": true,
+    "source": {
+      "kind": "plugin",
+      "name": "Contact Form",
+      "slug": "contact-form"
+    },
+    "status": "translated",
+    "text": "Send message",
+    "translated_by": "person",
+    "translation": {
+      "origin": "person",
+      "text": "Nachricht senden",
+      "updated_at": "2026-11-02T08:00:00Z",
+      "updated_by": 1
+    }
+  },
+  "summary": [
+    "Saved \"Nachricht senden\" as the German text of \"Send message\".",
+    "Visitors of German see it wherever the theme or plugin shows this text."
+  ]
+}
+--- stderr

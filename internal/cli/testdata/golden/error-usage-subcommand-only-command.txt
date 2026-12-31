@@ -1,0 +1,5 @@
+$ sitechorus menus texts get --help
+--- stdout
+--- stderr
+Error: menus texts has no command "get". Its only command is set.
+Next: sitechorus menus texts --help

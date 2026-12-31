@@ -1,0 +1,6 @@
+$ sitechorus sync 44 --edition de --apply-pending --dry-run
+--- stdout
+Dry run. The site would:
+Apply the pending update to the German version of "Planting garlic".
+--- stderr
+Nothing was changed.

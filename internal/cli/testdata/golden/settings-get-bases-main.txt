@@ -1,0 +1,4 @@
+$ sitechorus settings get bases_main
+--- stdout
+front blog; author author; search search; page page; category category; post_tag tag
+--- stderr

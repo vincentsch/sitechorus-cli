@@ -1,0 +1,28 @@
+$ sitechorus sites list --json
+--- stdout
+{
+  "items": [
+    {
+      "name": "fake-site-test",
+      "url": "http://fake-site.test",
+      "current": true,
+      "logged_in": true,
+      "user": {
+        "id": 1,
+        "display_name": "Fixture Admin"
+      }
+    },
+    {
+      "name": "other",
+      "url": "http://fake-site.test",
+      "current": false,
+      "logged_in": true,
+      "user": {
+        "id": 1,
+        "display_name": "Fixture Admin"
+      }
+    }
+  ],
+  "next_cursor": null
+}
+--- stderr

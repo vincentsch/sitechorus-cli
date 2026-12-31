@@ -1,0 +1,4 @@
+$ sitechorus media set-version 71 --edition de --image 72
+--- stdout
+Set "Compost heap" as the German version of the image "Garden tools". German pages now show it wherever "Garden tools" appears, with the texts of "Garden tools".
+--- stderr

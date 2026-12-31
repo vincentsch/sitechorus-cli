@@ -1,0 +1,7 @@
+$ sitechorus activity --limit 2
+--- stdout
+TIME                  WHO                         WHAT                                                               OBJECT
+2026-11-07 09:00 UTC  SiteChorus                  Told search engines about 2 new or changed pages (IndexNow).       -
+2026-11-07 09:00 UTC  user 1 with sitechorus-cli  Changed whether search engines are told about changes (IndexNow).  -
+--- stderr
+More results: run again with --cursor YWN0aXZpdHk6MDFKQUNUMDAwMDAwMDAwMDAwMDAwMDAwMzE, or use --all.

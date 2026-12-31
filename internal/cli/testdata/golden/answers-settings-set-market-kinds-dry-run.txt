@@ -1,0 +1,5 @@
+$ sitechorus settings set market_page_post_types page, post --dry-run
+--- stdout
+Nothing to change: the kinds of pages that market languages show as market pages are already page and post.
+--- stderr
+Nothing was changed.

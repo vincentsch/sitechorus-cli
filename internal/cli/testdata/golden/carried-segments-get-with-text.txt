@@ -1,0 +1,10 @@
+$ sitechorus segments get 42 --edition de --only changed
+--- stdout
+1 part of "Pruning roses" for German, plus 1 part removed and 1 change outside the texts.
+KEY         KIND       STATUS   TEXT
+blocks/0/p  paragraph  changed  Prune in late winter.
+Outside the texts:
+  Image changed: roses.jpg
+An update carries this over without translating anything. What someone changed in the translation stays.
+--- stderr
+Get the parts as JSON with: sitechorus segments get 42 --edition de --only changed --json > parts.json

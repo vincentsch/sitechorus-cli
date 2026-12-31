@@ -1,0 +1,138 @@
+$ sitechorus jobs show 01JJ0B00000000000000000007 --json
+--- stdout
+{
+  "by": {
+    "automatic": null,
+    "channel": "api",
+    "client": "sitechorus-cli",
+    "connection": null,
+    "user": 1
+  },
+  "cancel_requested": false,
+  "confirm": null,
+  "cost": null,
+  "cost_sentence": null,
+  "counts": {
+    "failed": 1
+  },
+  "created_at": "2026-11-07T09:00:00Z",
+  "creation_status": "publish",
+  "editions": [
+    "es"
+  ],
+  "error_code": null,
+  "estimate": {
+    "adapted_left_out": 0,
+    "allowance": null,
+    "characters": null,
+    "cost": null,
+    "edited_by_hand": 0,
+    "existing": 0,
+    "expires_at": "2026-11-07T10:00:00Z",
+    "id": "01JJ0B00000000000000000007",
+    "include_edited": false,
+    "indirect_left_out": null,
+    "items": {
+      "create": 1,
+      "failed": 0,
+      "kept_for_decision": 0,
+      "left_outdated": 0,
+      "skipped": 0,
+      "total": 1,
+      "update": 0
+    },
+    "kept": 0,
+    "left_out": [],
+    "left_out_more": 0,
+    "media": 0,
+    "media_items": 0,
+    "note": null,
+    "operation": "run",
+    "outside_coverage": null,
+    "paid": true,
+    "post_types": {
+      "page": 1
+    },
+    "posts": 1,
+    "reused": null,
+    "segments": 4,
+    "sentence": "1 page, about 13 words. Runs with your key; WordPress AI does not report a price.",
+    "skipped_unsupported": 0,
+    "strings": 0,
+    "taxonomies": {},
+    "terms": 0,
+    "title": "\"Contact\" into Spanish with WordPress AI",
+    "unit": "words",
+    "unpublished_left_out": 0,
+    "words": 13,
+    "work_editions": 1,
+    "work_objects": 1
+  },
+  "expires_at": null,
+  "finished_at": "2026-11-07T09:00:00Z",
+  "id": "01JJ0B00000000000000000007",
+  "include_edited": false,
+  "items": [
+    {
+      "action": "create",
+      "edition": "es",
+      "error": {
+        "code": "sitechorus_html_removed",
+        "details": {
+          "filtered": true,
+          "tags": [
+            "script"
+          ]
+        },
+        "message": "WordPress removed \u003cscript\u003e from 1 part when it saved the Spanish page, because Lena Hartmann may not publish that HTML, so it stays a draft. Someone who may publish any HTML can retry it.",
+        "next_step": {
+          "cli": "sitechorus jobs retry 01JJ0B00000000000000000007",
+          "docs": "https://www.sitechorus.com/docs/api/errors/#sitechorus_html_removed",
+          "text": "Retry the failed items."
+        }
+      },
+      "id": "01JJ1T00000000000000000015",
+      "kept": 0,
+      "note": null,
+      "object": {
+        "id": 14,
+        "kind": "post"
+      },
+      "parts_kept": 0,
+      "parts_updated": 0,
+      "post": 14,
+      "reserved": 13,
+      "segments": 4,
+      "spent": 0,
+      "status": "failed",
+      "title": "Contact",
+      "translation": null,
+      "words": 13
+    }
+  ],
+  "key": null,
+  "kind": "translate",
+  "operation": "run",
+  "paid": true,
+  "paused": null,
+  "progress": {
+    "done": 1,
+    "failed": 1,
+    "total": 1
+  },
+  "released": 0,
+  "reserved": 0,
+  "selection": {
+    "ids": [
+      14
+    ]
+  },
+  "source": "wordpress-ai",
+  "spent": 0,
+  "started_at": "2026-11-07T09:00:00Z",
+  "status": "failed",
+  "summary": "0 of 1 done, 1 failed.",
+  "title": "\"Contact\" into Spanish with WordPress AI",
+  "unit": "words"
+}
+--- stderr

@@ -1,0 +1,32 @@
+$ sitechorus whoami --json
+--- stdout
+{
+  "authentication": {
+    "client": {
+      "id": "sitechorus-cli",
+      "name": "SiteChorus CLI"
+    },
+    "connection": "01JC0NNECT10N0000000000003",
+    "expires_at": "2026-11-07T11:00:10Z",
+    "method": "token",
+    "scopes": [
+      "read",
+      "write",
+      "translate"
+    ]
+  },
+  "capabilities": [
+    "sitechorus_manage",
+    "sitechorus_translate"
+  ],
+  "credential_source": "stored",
+  "display_name": "Fixture Admin",
+  "email": "admin@example.test",
+  "profile": "fake-site-test",
+  "site": {
+    "url": "http://fake-site.test",
+    "name": "Fixture Site"
+  },
+  "user_id": 1
+}
+--- stderr

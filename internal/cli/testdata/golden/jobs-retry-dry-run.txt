@@ -1,0 +1,7 @@
+$ sitechorus jobs retry 01JJ0B00000000000000000008 --source unspar --draft --dry-run
+--- stdout
+"Rye bread" into Spanish with UnSpar: 1 post, about 15 words. UnSpar counts 15 words: 1 credit of your 30.
+Estimate 01JJ0B00000000000000000009 is valid for one hour.
+Nothing was changed. To start exactly this run:
+  sitechorus jobs retry 01JJ0B00000000000000000008 --source unspar --draft --confirm-estimate 01JJ0B00000000000000000009 --yes
+--- stderr

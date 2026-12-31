@@ -1,0 +1,5 @@
+$ sitechorus set-role 14 copy
+--- stdout
+--- stderr
+Error: "copy" is not a role. Use translation, adaptation, market_only or none.
+Next: sitechorus set-role --help

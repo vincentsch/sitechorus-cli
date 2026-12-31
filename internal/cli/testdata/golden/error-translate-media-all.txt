@@ -1,0 +1,5 @@
+$ sitechorus translate --kind media --all --edition de --source wordpress-ai
+--- stdout
+--- stderr
+Error: --all does not go with --kind media: it selects pages, posts, categories and tags. Select the images in one of two ways: image IDs (`sitechorus translate 70 71 --kind media --edition de …`), or the images with empty texts (`--status missing`, with one --edition).
+Next: sitechorus translate --help

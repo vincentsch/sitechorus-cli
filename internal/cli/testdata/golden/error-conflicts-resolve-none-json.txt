@@ -1,0 +1,19 @@
+$ sitechorus conflicts resolve 40 --edition de --part blocks/3/p --keep --json
+--- stdout
+--- stderr
+{
+  "code": "sitechorus_conflict_not_found",
+  "details": {
+    "edition": "de",
+    "key": "blocks/3/p"
+  },
+  "error": "Part blocks/3/p of the de version needs no decision.",
+  "exit_code": 5,
+  "next_step": {
+    "text": "List the decisions and use one of their keys.",
+    "cli": "sitechorus conflicts list 40 --edition de",
+    "docs": "https://www.sitechorus.com/docs/api/errors/#sitechorus_conflict_not_found"
+  },
+  "request_id": "01JREQ00000000000000000097",
+  "status": 404
+}

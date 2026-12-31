@@ -1,0 +1,4 @@
+$ sitechorus settings set bases --edition de --front artikel
+--- stdout
+The front of German's addresses is now "artikel" (was the main language's "blog"). Addresses that use it moved, and the old ones answer one 301.
+--- stderr

@@ -1,0 +1,7 @@
+$ sitechorus mark-up-to-date 12 --edition de --dry-run
+--- stdout
+Dry run. The site would:
+Mark post 13 (de) as up to date: accept the original as it is now for every part the translation has.
+This does not stop the tracking: when the original changes later, the translation shows as outdated again, with the parts that changed.
+--- stderr
+Nothing was changed.

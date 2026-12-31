@@ -1,0 +1,11 @@
+$ sitechorus menus list
+--- stdout
+ID  NAME              LANGUAGE  VERSION OF  VERSIONS  UNTRANSLATED
+5   Main menu         en        -           -         -
+6   Footer            en        -           de 7      -
+7   Footer (Deutsch)  de        6           -         2
+
+Texts of menu 7 still the same as in its main menu:
+  item 72  title        Privacy
+  item 73  description  Write to us
+--- stderr

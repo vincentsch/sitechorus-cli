@@ -1,0 +1,5 @@
+$ sitechorus translate --edition de --status missing --source wordpress-ai --dry-run
+--- stdout
+Nothing to translate: no published page, post, category or tag is missing in German.
+Nothing was changed.
+--- stderr

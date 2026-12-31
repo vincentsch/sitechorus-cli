@@ -1,0 +1,20 @@
+$ sitechorus strings scan --json
+--- stdout
+{
+  "action": "scan_strings",
+  "changed": false,
+  "dry_run": false,
+  "scan": {
+    "finished_at": null,
+    "found": 0,
+    "from_packs": 0,
+    "progress": {
+      "done": 0,
+      "total": 3
+    },
+    "sentence": "Reading texts from Fixture theme and 1 plugin…",
+    "started_at": "2026-11-16T10:00:00Z",
+    "status": "queued"
+  }
+}
+--- stderr

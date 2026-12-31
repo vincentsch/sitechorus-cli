@@ -1,0 +1,18 @@
+$ sitechorus sync 44 --edition de --discard-pending --json
+--- stdout
+--- stderr
+{
+  "code": "sitechorus_no_pending_update",
+  "details": {
+    "edition": "de"
+  },
+  "error": "The de version of post 44 has no pending update.",
+  "exit_code": 1,
+  "next_step": {
+    "text": "See what changed instead.",
+    "cli": "sitechorus diff 44 --edition de",
+    "docs": "https://www.sitechorus.com/docs/api/errors/#sitechorus_no_pending_update"
+  },
+  "request_id": "01JREQ00000000000000000121",
+  "status": 409
+}

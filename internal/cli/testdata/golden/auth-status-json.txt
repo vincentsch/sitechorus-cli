@@ -1,0 +1,15 @@
+$ sitechorus auth status --json
+--- stdout
+{
+  "profile": "fake-site-test",
+  "site_url": "http://fake-site.test",
+  "credential_source": "stored",
+  "scopes": [
+    "read",
+    "write",
+    "translate"
+  ],
+  "access_expires_at": "2026-11-07T11:00:10Z",
+  "refresh_expires_at_estimate": "2026-12-07T10:00:10Z"
+}
+--- stderr

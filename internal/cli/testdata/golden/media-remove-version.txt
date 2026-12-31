@@ -1,0 +1,4 @@
+$ sitechorus media remove-version 70 --edition de
+--- stdout
+Removed the German version of the image "Raised bed in spring". German pages now show "Raised bed in spring" again.
+--- stderr

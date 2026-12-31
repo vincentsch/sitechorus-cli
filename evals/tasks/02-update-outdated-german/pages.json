@@ -1,0 +1,21 @@
+[
+  {"title": "Composting basics", "slug": "composting-basics",
+   "paragraphs": ["Mix green and brown material in equal parts.", "Turn the heap every two weeks."],
+   "changed": {"paragraphs": ["Mix green and brown material, about one part green to two parts brown.", "Turn the heap every two weeks."]}},
+  {"title": "Saving seeds", "slug": "saving-seeds",
+   "paragraphs": ["Let the best plants flower and set seed.", "Dry the seeds on paper for a week."],
+   "changed": {"paragraphs": ["Let the best plants flower and set seed.", "Dry the seeds on paper for two weeks, then store them in a cool place."]}},
+  {"title": "Watering in summer", "slug": "watering-in-summer",
+   "paragraphs": ["Water early in the morning or late in the evening.", "Soak the soil deeply twice a week."],
+   "changed": {"paragraphs": ["Water early in the morning, never in the midday sun.", "Soak the soil deeply twice a week.", "Use a watering can with a fine rose for seedlings."]}},
+  {"title": "Mulching beds", "slug": "mulching-beds",
+   "paragraphs": ["A layer of straw keeps the soil moist.", "Renew the mulch in early summer."],
+   "changed": {"title": "Mulching the beds", "paragraphs": ["A layer of straw keeps the soil moist.", "Renew the mulch in early summer."]}},
+  {"title": "Pruning berries", "slug": "pruning-berries",
+   "paragraphs": ["Cut out the oldest canes after the harvest.", "Keep six strong canes per plant."],
+   "changed": {"paragraphs": ["Cut out the oldest canes right after the harvest.", "Keep six strong canes per plant."]}},
+  {"title": "Planning the beds", "slug": "planning-the-beds",
+   "paragraphs": ["Draw the beds on paper before you sow.", "Rotate the crops every year."],
+   "changed": {"paragraphs": ["Draw the beds on paper in winter, before you sow.", "Rotate the crops every year so the soil stays healthy."]},
+   "hand_edit": {"part": 1, "text": "Wir wechseln die Kulturen jedes Jahr, so wie es uns die Großmutter beigebracht hat."}}
+]

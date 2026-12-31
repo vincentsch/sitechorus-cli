@@ -1,0 +1,6 @@
+$ sitechorus market-pages leave-out 12 --edition de-at --dry-run
+--- stdout
+Dry run. The site would:
+/at/hallo-welt/ would lead to /de/hallo-welt/.
+--- stderr
+Nothing was changed.

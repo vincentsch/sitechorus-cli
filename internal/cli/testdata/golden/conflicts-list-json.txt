@@ -1,0 +1,70 @@
+$ sitechorus conflicts list 40 --edition de --json
+--- stdout
+{
+  "batch_id": "01JB7C72ABA6EEA9086C08D6DD",
+  "content_format": "blocks",
+  "format": "sitechorus.segments.v1",
+  "glossary": [],
+  "next_cursor": null,
+  "notes": {
+    "form_of_address": "default",
+    "form_of_address_text": "No form of address is set for German. Use the one the German pages already use, and keep it the same throughout.",
+    "instructions": "",
+    "lines": [
+      "The readers live in many countries, so do not assume they live where the original was written.",
+      "Keep the original's measurements, and where the readers usually use other units, add the converted value in brackets, for example \"5 km (3.1 miles)\".",
+      "Never convert doses of medicine, lab values or nutrient amounts unless the site's instructions ask for it.",
+      "When the original states something that holds only in one country, such as a law, health insurance, a public office, a phone number or a price, say which country it applies to, and where it helps, add one short hint for readers elsewhere.",
+      "Write numbers, dates and times the way readers of the target language write them."
+    ]
+  },
+  "object": {
+    "id": 40,
+    "kind": "post",
+    "title": "Watering tomatoes",
+    "type": "post",
+    "url": "http://fake-site.test/?p=40"
+  },
+  "segments": [
+    {
+      "change": {
+        "after": "Give each plant two litres a day.",
+        "before": "Give each plant one litre a day."
+      },
+      "context": {
+        "after": "Mulch keeps the soil moist.",
+        "before": "Use a can with a fine rose.",
+        "field": "content",
+        "max_length": null
+      },
+      "existing_translation": "Gib jeder Pflanze täglich einen guten Liter.",
+      "hash": "sha256:c8b8192c628c1b98bc3f3294bfd43472eb16b0b3d90275e0c2b3c6d08a292283",
+      "key": "blocks/3/p",
+      "kind": "paragraph",
+      "locked": true,
+      "reason": "changed",
+      "status": "conflict",
+      "target_hash": "sha256:f3b397540549ec3553189b8a72400764a6c94a097ba0a3cb65cb423313f9a657",
+      "text": "Give each plant two litres a day."
+    }
+  ],
+  "source_edition": "en",
+  "source_fingerprint": "sha256:b6962f82f21f6f41c7b07c9cf36187813a1894d869416e94b3e964baa121975e",
+  "source_language": "en",
+  "structure": {
+    "markup": [],
+    "moved": [],
+    "removed": [
+      "blocks/9/p"
+    ]
+  },
+  "target_edition": "de",
+  "target_language": "de",
+  "translation": {
+    "conflicts": 1,
+    "id": 41,
+    "needs_update": true,
+    "status": "outdated"
+  }
+}
+--- stderr

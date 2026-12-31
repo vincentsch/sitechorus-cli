@@ -1,0 +1,10 @@
+$ sitechorus segments apply 40 --edition de --file /work/partial.json --status publish
+--- stdout
+Applied 2 parts.
+Rejected 1 part; see rejected for why.
+Removed 1 part the original no longer has.
+Status: outdated.
+Not applied: title (sitechorus_source_changed). The original part title changed since you fetched it.
+  Next: sitechorus segments get 40 --edition de --only changed --json
+--- stderr
+Left out 1 part marked locked: it needs a decision. See the decisions with: sitechorus conflicts list 40 --edition de

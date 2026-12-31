@@ -1,0 +1,5 @@
+$ sitechorus media set-version 70 --edition es
+--- stdout
+--- stderr
+Error: Name the version with --image, the ID of another image of the media library, such as --image 58.
+Next: sitechorus media set-version --help

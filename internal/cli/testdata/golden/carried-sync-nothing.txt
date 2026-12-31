@@ -1,0 +1,4 @@
+$ sitechorus sync 42 --edition de --update
+--- stdout
+"Pruning roses" into German by hand: Already up to date.
+No run was started.

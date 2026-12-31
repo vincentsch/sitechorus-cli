@@ -1,0 +1,5 @@
+$ sitechorus settings set x_default --empty
+--- stdout
+--- stderr
+Error: x_default has no empty value: none leaves x-default out, and --default goes back to the main language.
+Next: sitechorus settings set --help

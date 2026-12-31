@@ -1,0 +1,8 @@
+$ sitechorus diff 44
+--- stdout
+LANGUAGE  STATUS    CHANGED  ADDED  REMOVED  MOVED  NEEDS A DECISION
+de        outdated        1      -        -      -                 -
+es        missing         -      -        -      -                 -
+empty     missing         -      -        -      -                 -
+A pending update for German is waiting. Apply it with: sitechorus sync 44 --edition de --apply-pending
+--- stderr

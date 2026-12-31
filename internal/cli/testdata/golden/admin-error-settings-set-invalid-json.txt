@@ -1,0 +1,34 @@
+$ sitechorus settings set glossary --file <dir>/invalid.json --json
+--- stdout
+--- stderr
+{
+  "code": "sitechorus_invalid_setting",
+  "details": {
+    "errors": [
+      {
+        "code": "sitechorus_invalid_setting",
+        "field": "glossary[1].term",
+        "message": "The glossary lists \"Compost\" twice."
+      },
+      {
+        "code": "sitechorus_invalid_setting",
+        "field": "glossary[2].translations.fr",
+        "message": "There is no language with the ID \"fr\"."
+      },
+      {
+        "code": "sitechorus_invalid_setting",
+        "field": "glossary[3].term",
+        "message": "This value cannot be empty."
+      }
+    ]
+  },
+  "error": "The site did not save the setting (3 problems):\nglossary[1].term: The glossary lists \"Compost\" twice.\nglossary[2].translations.fr: There is no language with the ID \"fr\".\nglossary[3].term: This value cannot be empty.",
+  "exit_code": 1,
+  "next_step": {
+    "text": "Fix the fields named in the error and send the setting again.",
+    "cli": "sitechorus settings get",
+    "docs": "https://www.sitechorus.com/docs/api/errors/#sitechorus_invalid_setting"
+  },
+  "request_id": "01JREQ00000000000000000052",
+  "status": 400
+}

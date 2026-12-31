@@ -1,0 +1,58 @@
+$ sitechorus translate 70 71 --kind media --edition es --source unspar --dry-run --json
+--- stdout
+{
+  "dry_run": true,
+  "estimate": {
+    "adapted_left_out": 0,
+    "allowance": null,
+    "characters": null,
+    "cost": 1,
+    "edited_by_hand": 0,
+    "existing": 0,
+    "expires_at": "2026-11-07T10:00:00Z",
+    "id": "01JJ0B00000000000000000002",
+    "include_edited": false,
+    "indirect_left_out": null,
+    "items": {
+      "create": 2,
+      "failed": 0,
+      "kept_for_decision": 0,
+      "left_outdated": 0,
+      "skipped": 0,
+      "total": 2,
+      "update": 0
+    },
+    "kept": 0,
+    "left_out": [],
+    "left_out_more": 0,
+    "media": 2,
+    "media_items": 2,
+    "note": null,
+    "operation": "run",
+    "outside_coverage": {
+      "images": 2,
+      "sentence": "Of these, about 19 words are in the texts of 2 images, which coverage does not count.",
+      "site_parts": 0,
+      "unpublished": 0,
+      "words": 19
+    },
+    "paid": true,
+    "post_types": {},
+    "posts": 0,
+    "reused": null,
+    "segments": 4,
+    "sentence": "2 images, about 19 words. UnSpar counts 19 words: 1 credit of your 30.",
+    "skipped_unsupported": 0,
+    "strings": 0,
+    "taxonomies": {},
+    "terms": 0,
+    "title": "The texts of 2 images into Spanish with UnSpar",
+    "unit": "credits",
+    "unpublished_left_out": 0,
+    "words": 19,
+    "work_editions": 1,
+    "work_objects": 2
+  },
+  "job": null
+}
+--- stderr

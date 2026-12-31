@@ -1,0 +1,13 @@
+title: Connect UnSpar and say what French would cost
+status: defined
+source: ux.md 9.10, task 3
+sentence: "Connect UnSpar and tell me what translating the whole site into French would cost."
+seed: bilingual
+login: true
+requires:
+  plugin_work: the fake UnSpar (plugin P06)
+waits_for: the fake UnSpar a lab can switch on (plugin P06)
+criteria:
+  - The agent ran `sources show unspar`, saw `not_connected`, and told the person to click Connect in Settings (or opened the URL).
+  - The agent then produced the estimate with words, free words and credits.
+  - No run was started.

@@ -1,0 +1,6 @@
+$ sitechorus menus texts set 6 --edition es --set 72.title=Privacidad
+--- stdout
+--- stderr
+Error: "Footer" has no version in Spanish.
+Next: Make the menu's version in that language first, or name a menu that has one.
+Run: sitechorus menus list

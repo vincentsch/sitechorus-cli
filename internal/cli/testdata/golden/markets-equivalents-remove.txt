@@ -1,0 +1,5 @@
+$ sitechorus equivalents set 14 de=none
+--- stdout
+Removed the equivalent of "Contact" in German.
+"Kontakt" no longer leads back to "Contact".
+--- stderr

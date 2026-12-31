@@ -1,0 +1,7 @@
+$ sitechorus settings set bases --edition de --front Feed!
+--- stdout
+--- stderr
+Error: The site did not save the setting (1 problem):
+bases.de.front: Use lowercase words of letters, digits and hyphens, joined by slashes, at most 100 characters.
+Next: Fix the fields named in the error and send the setting again.
+Run: sitechorus settings get

@@ -1,0 +1,12 @@
+$ sitechorus editions delete empty --json
+--- stdout
+--- stderr
+{
+  "code": "cli_confirmation_required",
+  "error": "Deleting an edition needs --confirm when sitechorus cannot ask. Check first with `sitechorus editions delete empty --dry-run`, then run `sitechorus editions delete empty --confirm`.",
+  "exit_code": 1,
+  "next_step": {
+    "text": "Show the person the dry run. If they agree, run it again with --confirm.",
+    "cli": "sitechorus editions delete empty --dry-run"
+  }
+}

@@ -1,0 +1,18 @@
+$ sitechorus sites rename other spare --dry-run --json
+--- stdout
+{
+  "action": "rename",
+  "dry_run": true,
+  "changed": true,
+  "site": {
+    "name": "spare",
+    "url": "http://fake-site.test",
+    "current": false,
+    "logged_in": true,
+    "user": {
+      "id": 1,
+      "display_name": "Fixture Admin"
+    }
+  }
+}
+--- stderr

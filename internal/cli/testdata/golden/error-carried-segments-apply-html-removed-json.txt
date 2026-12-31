@@ -1,0 +1,23 @@
+$ sitechorus segments apply 42 --edition de --file roses.json --json
+--- stdout
+--- stderr
+{
+  "code": "sitechorus_html_removed",
+  "details": {
+    "filtered": true,
+    "nothing_written": true,
+    "post": 43,
+    "tags": [
+      "iframe"
+    ]
+  },
+  "error": "WordPress would remove <iframe> from the German page, because you may not publish that HTML, so nothing was changed. Someone who may publish any HTML can make this update.",
+  "exit_code": 1,
+  "next_step": {
+    "text": "Have someone who may publish any HTML retry the failed items, or send the part again as that person.",
+    "cli": "sitechorus sync 42 --edition de",
+    "docs": "https://www.sitechorus.com/docs/api/errors/#sitechorus_html_removed"
+  },
+  "request_id": "01JREQ00000000000000000037",
+  "status": 409
+}

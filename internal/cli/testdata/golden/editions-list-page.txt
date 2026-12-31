@@ -1,0 +1,7 @@
+$ sitechorus editions list --limit 2
+--- stdout
+ID  LANGUAGE  NAME     STATE  MAIN  ORDER
+en  en        English  live   *     0
+de  de        German   live         1
+--- stderr
+More results: run again with --cursor ZWRpdGlvbnM6ZGU, or use --all.

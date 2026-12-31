@@ -1,0 +1,5 @@
+$ sitechorus segments apply 40 --edition de --file /work/broken.json
+--- stdout
+--- stderr
+Error: The file has 5 problems, so nothing was sent.
+Next: Fix every part listed in details.errors, then run the command again.

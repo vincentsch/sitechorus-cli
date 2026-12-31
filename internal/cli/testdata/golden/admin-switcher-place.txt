@@ -1,0 +1,4 @@
+$ sitechorus switcher place header
+--- stdout
+Placed the language switcher in the header.
+--- stderr

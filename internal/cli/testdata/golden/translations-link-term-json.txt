@@ -1,0 +1,46 @@
+$ sitechorus translations link term 7 8:de --json
+--- stdout
+{
+  "action": "link",
+  "assignments": [
+    {
+      "from": "en",
+      "id": 8,
+      "kind": "term",
+      "title": "Garten",
+      "to": "de",
+      "type": "category"
+    }
+  ],
+  "changed": true,
+  "dry_run": false,
+  "group": "01JGR0VP000000000000000102",
+  "members": [
+    {
+      "edition": "en",
+      "id": 7,
+      "kind": "term",
+      "role": "original",
+      "source_id": null,
+      "title": "Garden",
+      "type": "category"
+    },
+    {
+      "edition": "de",
+      "id": 8,
+      "kind": "term",
+      "role": "translation",
+      "source_id": 7,
+      "title": "Garten",
+      "type": "category"
+    }
+  ],
+  "new_group": true,
+  "summary": [
+    "Linked \"Garden\" (English) and \"Garten\" (German) as translations of each other.",
+    "Moved \"Garten\" from English to German first.",
+    "Their texts and publication states did not change.",
+    "The language switcher now leads between them where they are published in a live language, and the language links for search engines join the pages they may index."
+  ]
+}
+--- stderr

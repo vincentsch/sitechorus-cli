@@ -1,0 +1,6 @@
+$ sitechorus settings set translation_notes --edition de --readers Austria --measurements readers_first --dry-run
+--- stdout
+Change the translation notes for German: readers Austria (was the language's default), measurements readers_first (was original_first).
+From now on, German pages would be translated with the new instructions, and SiteChorus would offer to translate their 3 pages again.
+--- stderr
+Nothing was changed.

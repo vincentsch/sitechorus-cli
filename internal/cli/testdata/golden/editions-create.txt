@@ -1,0 +1,4 @@
+$ sitechorus editions create fr --language fr --locale fr_FR --name French --native-name Français
+--- stdout
+Created French (fr). It is hidden until you launch it.
+--- stderr

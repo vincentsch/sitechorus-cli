@@ -1,0 +1,4 @@
+$ sitechorus menus texts set 6 --edition de --set 72.title=Datenschutz --set 73.description=Schreiben Sie uns
+--- stdout
+Changed 2 texts of the German version of "Footer".
+--- stderr

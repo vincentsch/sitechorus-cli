@@ -1,0 +1,5 @@
+$ sitechorus seo check-again now
+--- stdout
+--- stderr
+Error: seo check-again takes no argument "now".
+Next: sitechorus seo check-again --help

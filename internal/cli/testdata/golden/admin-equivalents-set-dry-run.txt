@@ -1,0 +1,7 @@
+$ sitechorus equivalents set 21 de=20 --dry-run
+--- stdout
+Dry run. The site would:
+Set "Kontakt" as the equivalent of "Plum cake" in German.
+"Kontakt" gets "Plum cake" as its equivalent in English.
+--- stderr
+Nothing was changed.

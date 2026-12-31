@@ -1,0 +1,6 @@
+$ sitechorus editions hide fr
+--- stdout
+French (France) is hidden. Visitors get a 404 on French (France) pages until you make French (France) live again.
+The language switcher, the language links and the sitemap leave French (France) out. Search engines drop the French (France) pages over time.
+Your French (France) translations stay.
+--- stderr

@@ -1,0 +1,57 @@
+$ sitechorus segments apply 40 --edition de --file /work/broken.json --json
+--- stdout
+--- stderr
+{
+  "code": "cli_invalid_segments",
+  "details": {
+    "errors": [
+      {
+        "index": 1,
+        "key": "blocks/1/p",
+        "code": "sitechorus_placeholder_mismatch",
+        "message": "The text for part blocks/1/p must keep each of the markers <1> </1> exactly once and properly nested.",
+        "problems": [
+          {
+            "problem": "missing",
+            "placeholder": "<1>"
+          },
+          {
+            "problem": "missing",
+            "placeholder": "</1>"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "key": "meta/seo_title",
+        "code": "sitechorus_text_too_long",
+        "message": "The text for part meta/seo_title can have at most 60 characters; it has 75.",
+        "max_length": 60,
+        "length": 75
+      },
+      {
+        "index": 3,
+        "key": "blocks/77/p",
+        "code": "sitechorus_unknown_segment",
+        "message": "blocks/77/p is not a part of this page."
+      },
+      {
+        "index": 4,
+        "key": "blocks/1/p",
+        "code": "sitechorus_invalid_segments",
+        "message": "The part blocks/1/p appears more than once."
+      },
+      {
+        "index": 5,
+        "key": "title",
+        "code": "sitechorus_invalid_segments",
+        "message": "Part 5 has no text. Each part needs a key, a hash and a text, all as strings."
+      }
+    ]
+  },
+  "error": "The file has 5 problems, so nothing was sent.",
+  "exit_code": 1,
+  "next_step": {
+    "text": "Fix every part listed in details.errors, then run the command again."
+  }
+}

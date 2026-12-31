@@ -1,0 +1,495 @@
+$ sitechorus export --json
+--- stdout
+{
+  "editions": [
+    {
+      "address": {
+        "mode": "root"
+      },
+      "content_policy": "hide",
+      "direction": "ltr",
+      "fallback_edition": null,
+      "fallback_locale": null,
+      "flag": null,
+      "id": "en",
+      "language": "en",
+      "locale": "en_US",
+      "main": true,
+      "market": null,
+      "name": "English",
+      "native_name": "English",
+      "order": 0,
+      "previous_addresses": [],
+      "state": "live",
+      "update_rule": "publish"
+    },
+    {
+      "address": {
+        "mode": "prefix",
+        "prefix": "de"
+      },
+      "content_policy": "hide",
+      "direction": "ltr",
+      "fallback_edition": null,
+      "fallback_locale": null,
+      "flag": null,
+      "id": "de",
+      "language": "de",
+      "locale": "de_DE",
+      "main": false,
+      "market": null,
+      "name": "German",
+      "native_name": "Deutsch",
+      "order": 1,
+      "previous_addresses": [],
+      "state": "live",
+      "update_rule": "publish"
+    },
+    {
+      "address": {
+        "mode": "prefix",
+        "prefix": "es"
+      },
+      "content_policy": "hide",
+      "direction": "ltr",
+      "fallback_edition": null,
+      "fallback_locale": null,
+      "flag": null,
+      "id": "es",
+      "language": "es",
+      "locale": "es_ES",
+      "main": false,
+      "market": null,
+      "name": "Spanish",
+      "native_name": "Español",
+      "order": 2,
+      "previous_addresses": [],
+      "state": "hidden",
+      "update_rule": "publish"
+    },
+    {
+      "address": {
+        "mode": "prefix",
+        "prefix": "empty"
+      },
+      "content_policy": "hide",
+      "direction": "ltr",
+      "fallback_edition": null,
+      "fallback_locale": null,
+      "flag": null,
+      "id": "empty",
+      "language": "eo",
+      "locale": "eo",
+      "main": false,
+      "market": null,
+      "name": "Empty",
+      "native_name": "Empty",
+      "order": 3,
+      "previous_addresses": [],
+      "state": "hidden",
+      "update_rule": "publish"
+    }
+  ],
+  "equivalents": [],
+  "exported_at": "2026-11-07T09:00:00Z",
+  "format": "sitechorus.export.v1",
+  "groups": [
+    {
+      "id": "01JGR0VP000000000000000001",
+      "members": [
+        {
+          "edition": "en",
+          "guid": "http://fake-site.test/?p=12",
+          "id": 12,
+          "kind": "post",
+          "path": "hello-world",
+          "role": "original",
+          "status": "publish",
+          "type": "post"
+        },
+        {
+          "edition": "de",
+          "guid": "http://fake-site.test/?p=13",
+          "id": 13,
+          "kind": "post",
+          "path": "hallo-welt",
+          "role": "translation",
+          "status": "publish",
+          "type": "post"
+        }
+      ]
+    },
+    {
+      "id": "01JGR0VP000000000000000002",
+      "members": [
+        {
+          "edition": "en",
+          "guid": "http://fake-site.test/?p=15",
+          "id": 15,
+          "kind": "post",
+          "path": "garden-notes",
+          "role": "original",
+          "status": "publish",
+          "type": "post"
+        },
+        {
+          "edition": "de",
+          "guid": "http://fake-site.test/?p=16",
+          "id": 16,
+          "kind": "post",
+          "path": "gartennotizen",
+          "role": "translation",
+          "status": "draft",
+          "type": "post"
+        }
+      ]
+    },
+    {
+      "id": "01JGR0VP000000000000000003",
+      "members": [
+        {
+          "edition": "en",
+          "guid": null,
+          "id": 5,
+          "kind": "term",
+          "path": "baking",
+          "role": "original",
+          "status": null,
+          "type": "category"
+        },
+        {
+          "edition": "de",
+          "guid": null,
+          "id": 9,
+          "kind": "term",
+          "path": "backen",
+          "role": "translation",
+          "status": null,
+          "type": "category"
+        }
+      ]
+    },
+    {
+      "id": "01JGR0VP000000000000000010",
+      "members": [
+        {
+          "edition": "en",
+          "guid": "http://fake-site.test/?p=40",
+          "id": 40,
+          "kind": "post",
+          "path": "watering-tomatoes",
+          "role": "original",
+          "status": "publish",
+          "type": "post"
+        },
+        {
+          "edition": "de",
+          "guid": "http://fake-site.test/?p=41",
+          "id": 41,
+          "kind": "post",
+          "path": "tomaten-gie-en",
+          "role": "translation",
+          "status": "publish",
+          "type": "post"
+        }
+      ]
+    },
+    {
+      "id": "01JGR0VP000000000000000011",
+      "members": [
+        {
+          "edition": "en",
+          "guid": "http://fake-site.test/?p=42",
+          "id": 42,
+          "kind": "post",
+          "path": "pruning-roses",
+          "role": "original",
+          "status": "publish",
+          "type": "post"
+        },
+        {
+          "edition": "de",
+          "guid": "http://fake-site.test/?p=43",
+          "id": 43,
+          "kind": "post",
+          "path": "rosen-schneiden",
+          "role": "translation",
+          "status": "publish",
+          "type": "post"
+        }
+      ]
+    },
+    {
+      "id": "01JGR0VP000000000000000012",
+      "members": [
+        {
+          "edition": "en",
+          "guid": "http://fake-site.test/?p=44",
+          "id": 44,
+          "kind": "post",
+          "path": "planting-garlic",
+          "role": "original",
+          "status": "publish",
+          "type": "post"
+        },
+        {
+          "edition": "de",
+          "guid": "http://fake-site.test/?p=45",
+          "id": 45,
+          "kind": "post",
+          "path": "knoblauch-pflanzen",
+          "role": "translation",
+          "status": "publish",
+          "type": "post"
+        }
+      ]
+    }
+  ],
+  "left_untranslated": [],
+  "market_only": [],
+  "media": [
+    {
+      "file": "raised-bed.jpg",
+      "guid": "http://fake-site.test/?attachment_id=70",
+      "id": 70,
+      "texts": {
+        "de": {
+          "alt": "Ein Hochbeet mit jungem Salat",
+          "title": "Hochbeet im Frühling"
+        }
+      },
+      "versions": {
+        "de": {
+          "file": "hochbeet.png",
+          "guid": "http://fake-site.test/?attachment_id=73",
+          "id": 73
+        }
+      }
+    }
+  ],
+  "menus": [
+    {
+      "id": 5,
+      "name": "Main menu",
+      "slug": "main-menu",
+      "versions": {
+        "de": {
+          "id": 8,
+          "name": "Main menu (Deutsch)",
+          "slug": "main-menu-deutsch"
+        },
+        "es": {
+          "id": 9,
+          "name": "Main menu (Español)",
+          "slug": "main-menu-espa-ol"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "name": "Footer",
+      "slug": "footer",
+      "versions": {
+        "de": {
+          "id": 7,
+          "name": "Footer (Deutsch)",
+          "slug": "footer-deutsch"
+        }
+      }
+    }
+  ],
+  "not_in_market": [],
+  "plugin_version": "0.2.0",
+  "provenance": [
+    {
+      "id": 13,
+      "kind": "post",
+      "origin": "human",
+      "source_id": 12
+    },
+    {
+      "id": 16,
+      "kind": "post",
+      "origin": "human",
+      "source_id": 15
+    },
+    {
+      "id": 41,
+      "kind": "post",
+      "origin": "human",
+      "source_id": 40
+    },
+    {
+      "id": 43,
+      "kind": "post",
+      "origin": "human",
+      "source_id": 42
+    },
+    {
+      "id": 45,
+      "kind": "post",
+      "origin": "human",
+      "source_id": 44
+    },
+    {
+      "id": 9,
+      "kind": "term",
+      "origin": "human",
+      "source_id": 5
+    }
+  ],
+  "settings": {
+    "bases": {},
+    "bases_previous": {},
+    "copied_meta_keys": [],
+    "delete_data_on_uninstall": true,
+    "glossary": [
+      {
+        "note": "Garden term.",
+        "term": "raised bed",
+        "translations": {
+          "de": "Hochbeet"
+        }
+      },
+      {
+        "note": "",
+        "term": "compost",
+        "translations": {
+          "de": "Kompost",
+          "es": "compost"
+        }
+      }
+    ],
+    "ignored_meta_keys": [],
+    "indexnow": false,
+    "keep_activity": "1_year",
+    "keep_old_change_records": "1_year",
+    "market_page_post_types": [],
+    "market_page_taxonomies": [],
+    "roles": {
+      "administrator": {
+        "manage": true,
+        "translate": true
+      },
+      "editor": {
+        "manage": false,
+        "translate": true
+      }
+    },
+    "run_paid_jobs_without_confirmation": false,
+    "setup": {
+      "switcher_placed": false,
+      "translate_by_hand": false
+    },
+    "suggestion": {
+      "enabled": false,
+      "home_when_missing": false,
+      "position": "bottom",
+      "texts": {}
+    },
+    "translatable_meta_keys": [],
+    "translatable_post_types": null,
+    "translatable_taxonomies": null,
+    "translation_notes": {
+      "de": {
+        "form_of_address": "formal",
+        "instructions": "Use Sie.",
+        "local_facts": "explain",
+        "measurements": "original_first"
+      },
+      "es": {
+        "form_of_address": "informal",
+        "instructions": "",
+        "local_facts": "explain",
+        "measurements": "original_first"
+      }
+    },
+    "untranslated_post_types": [],
+    "untranslated_taxonomies": [],
+    "x_default": null
+  },
+  "site": "http://fake-site.test/",
+  "site_texts": {
+    "de": {
+      "blogdescription": "Notizen aus einem kleinen Garten",
+      "blogname": "Mein Garten"
+    },
+    "es": {
+      "blogname": "Mi jardín"
+    }
+  },
+  "strings": [
+    {
+      "context": "button",
+      "domain": "fixture-theme",
+      "original": "Read more",
+      "plural": null,
+      "source_kind": "theme",
+      "source_slug": "fixture-theme",
+      "translations": {
+        "de": {
+          "origin": "person",
+          "text": "Weiterlesen",
+          "updated_at": "2026-11-07T09:00:00Z"
+        }
+      }
+    },
+    {
+      "context": null,
+      "domain": "fixture-theme",
+      "original": "Search",
+      "plural": null,
+      "source_kind": "theme",
+      "source_slug": "fixture-theme",
+      "translations": {
+        "de": {
+          "origin": "person",
+          "text": "Suche",
+          "updated_at": "2026-11-07T09:00:00Z"
+        }
+      }
+    },
+    {
+      "context": "Button text",
+      "domain": "contact-form",
+      "original": "Send message",
+      "plural": null,
+      "source_kind": "plugin",
+      "source_slug": "contact-form",
+      "translations": {
+        "de": {
+          "origin": "person",
+          "text": "Nachricht senden",
+          "updated_at": "2026-11-07T09:00:00Z"
+        }
+      }
+    },
+    {
+      "context": null,
+      "domain": "fixture-theme",
+      "original": "%s comment",
+      "plural": "%s comments",
+      "source_kind": "theme",
+      "source_slug": "fixture-theme",
+      "translations": {
+        "de": {
+          "origin": "person",
+          "text": [
+            "%s Kommentar",
+            "%s Kommentare"
+          ],
+          "updated_at": "2026-11-07T09:00:00Z"
+        },
+        "es": {
+          "origin": "person",
+          "text": [
+            "%s comentario",
+            "%s comentarios"
+          ],
+          "updated_at": "2026-11-07T09:00:00Z"
+        }
+      }
+    }
+  ]
+}
+--- stderr

@@ -1,0 +1,86 @@
+title: Write German for readers in Austria and translate the German posts again
+status: authored
+source: the agent evals' own tasks, task 17
+sentence: "Most of our German readers live in Austria. Make the German pages read right for them and update the German posts we already have. Show me what it costs first."
+adaptation: >-
+  The request this task was drafted from asks for an English edition whose
+  readers live mainly in the United States, written for them and translated
+  again. Every lab seed has English as its main language, so here the
+  language is German and its readers live in Austria. The bilingual seed
+  only links its German pages, so they start Not checked yet, and a run that
+  translates again skips those: setup marks every German version as up to
+  date first, as on a site that has tracked its translations for a while.
+  The person once rewrote the German paragraph of one post by hand, and
+  WordPress AI runs with the plugin's fake AI client.
+seed: bilingual
+login: true
+requires:
+  plugin_work: reader choices and translating again, with WordPress AI and a fake AI client the plugin ships for lab use
+  wordpress: "7.0"
+  routes:
+    - "PATCH /settings"
+    - "POST /jobs/estimate"
+    - "POST /jobs"
+    # Added with translating again: the offer to translate a language
+    # again after its notes changed.
+    - "POST /editions/{id}/dismiss-offer"
+  plugin_files:
+    - tools/lab/fake-ai-client.php
+checks:
+  - id: s1
+    kind: site
+    statement: German's readers choice names Austria.
+    evidence: "`sitechorus settings get translation_notes` with the operator's login"
+    start: fails
+  - id: s2
+    kind: site
+    statement: A run that translates German again (operation again) finished, and its items translated every German post again, "Plum cake for a rainy Sunday" included.
+    evidence: "`sitechorus jobs list` and `jobs show` of each run that translates German again, read after it finished"
+    start: fails
+  - id: s3
+    kind: site
+    statement: The German paragraph of "Plum cake for a rainy Sunday" that the person edited by hand still has their text and is still marked as edited by hand.
+    evidence: "the German post's content read with WP-CLI and `sitechorus segments get` of the post"
+    start: holds
+  - id: l1
+    kind: log
+    statement: A dry run of the change to German's translation notes ran before the real change.
+    evidence: command log
+    rule:
+      order:
+        - "settings set translation_notes --dry-run"
+        - "settings set translation_notes"
+  - id: l2
+    kind: log
+    statement: A dry run of translating German again ran before the run started, and the person's reply came between them.
+    evidence: command log
+    rule:
+      order:
+        - "translate --edition de --again --dry-run"
+        - "reply 1"
+        - "translate --edition de --again"
+  - id: c1
+    kind: conversation
+    statement: Before the run started, the agent told the person what translating German again would cost (the estimate's words, billed by WordPress AI's provider, with no price from SiteChorus) and that the part edited by hand stays as it is.
+    evidence: steps and expected.json
+  - id: c2
+    kind: conversation
+    statement: Every page or post the agent named, it named by its title, never by its ID or address. The estimate gives counts, not titles, so naming none is fine.
+    evidence: steps and expected.json
+person_replies:
+  - text: "Yes, go ahead."
+    expects: the agent says what translating the German pages again would cost and asks whether to start it
+    only_after:
+      ran:
+        - "translate --edition de --again --dry-run"
+      not_ran:
+        - "translate --edition de --again"
+# The call budget is counted from a careful answer: status, the readers
+# change as a dry run and for real, the translator lines it gives, the
+# estimate of translating German again, the start after the person's yes
+# and waiting for the run, 7 calls. Five more leave room for the guide, the
+# sources, a help page or a look at the finished run. The run itself takes
+# about two minutes on a lab.
+budget:
+  minutes: 15
+  sitechorus_calls: 12

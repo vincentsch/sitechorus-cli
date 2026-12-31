@@ -1,0 +1,5 @@
+$ sitechorus sources set deepl --secret api_key < unknown-key.txt
+--- stdout
+--- stderr
+Error: DeepL did not accept this key. Copy it again from your DeepL account, under API keys.
+Next: Copy the key again from your DeepL account, under API keys, and send it as api_key.

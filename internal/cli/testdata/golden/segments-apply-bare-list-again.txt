@@ -1,0 +1,6 @@
+$ sitechorus segments apply 14 --edition es --file /tmp/list.json --status publish
+--- stdout
+Applied 3 parts.
+Status: up to date.
+--- stderr
+Left out slug: it is only set when the translation is created, and it exists now.

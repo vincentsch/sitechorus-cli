@@ -1,0 +1,5 @@
+$ sitechorus settings set keep_activity
+--- stdout
+--- stderr
+Error: Give keep_activity as one of its values: 90_days, 1_year, 2_years or forever.
+Next: sitechorus settings set --help

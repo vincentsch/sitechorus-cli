@@ -1,0 +1,4 @@
+$ sitechorus editions delete empty --confirm
+--- stdout
+Deleted the language Empty.
+--- stderr

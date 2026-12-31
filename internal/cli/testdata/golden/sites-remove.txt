@@ -1,0 +1,4 @@
+$ sitechorus sites remove fake-site-test --local --confirm
+--- stdout
+Removed the saved site fake-site-test (http://fake-site.test).
+--- stderr

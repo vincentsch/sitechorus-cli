@@ -1,0 +1,79 @@
+# A run file with every setting, as a template. Copy it, for example to
+# evals/reports/run-<date>.yaml, and fill in the profile
+# folders. The harness has no defaults: a missing or wrong value stops the
+# round before any lab site or model starts. These are the settings of the
+# first round.
+
+# The workflow that owns these model calls; the runner adds a run ID.
+owning_workflow: sitechorus-cli agent-evals
+# The round number. Reviewer findings are numbered R<round>-<n>.
+round: 1
+# Optional: added to the report folder's name, such as "smoke".
+# label: smoke
+# The report goes into <output>/<date>/ (a suffix is added when the date
+# is used twice).
+output: evals/reports
+# Optional: the folder of an earlier report to compare with.
+# compare_with: evals/reports/2026-11-20
+
+# The tasks to run, by folder name or number, or [all]. Defined tasks are
+# listed as not run. --task on the command line overrides this list.
+tasks: [all]
+agents: [claude, codex]
+
+# One worker, no concurrency: runs are sequential.
+workers: 1
+concurrency: 1
+# No wall-clock timeout. The operator stops a run that is clearly stuck
+# with Ctrl-C.
+completion_policy: operator-stop
+# One repeat of a run that failed for reasons outside the product, and one
+# repeat of a review that failed its gate, both with the same settings.
+retry_ceiling:
+  run: 1
+  review: 1
+
+claude:
+  provider: anthropic
+  model: claude-opus-5-5
+  effort: high
+  # CLAUDE_CONFIG_DIR: logged in to the subscription account, holding only
+  # authentication and session records.
+  profile_folder: /home/you/agent-evals/claude
+  # Fixed by the harness: Bash, Read, Write, Edit, Glob, Grep and Skill;
+  # no web tools, no MCP servers.
+  tool_profile: shell-and-files
+
+codex:
+  provider: openai
+  # Choose a model your ChatGPT account offers in Codex.
+  model: gpt-5.5
+  effort: high
+  # CODEX_HOME: logged in to the subscription account, holding only
+  # authentication and session records.
+  profile_folder: /home/you/agent-evals/codex
+  # The Vroni profile whose `vroni-engine accounts status --refresh`
+  # health covers this account. Refreshed before the round and before
+  # every Codex invocation, and only a reading made by that refresh counts.
+  # Only a healthy profile with at least 10% left in its five-hour and
+  # seven-day windows authorizes an invocation, so nothing runs on usage
+  # credits; anything else stops the Codex runs. Each invocation records
+  # the reading.
+  health_profile: 11111111-2222-4333-8444-555555555555
+  # Fixed by the harness: no MCP servers, apps or plugins, web search off.
+  tool_profile: shell-and-files
+  # The sandbox Codex runs the agent's shell commands in: workspace-write
+  # (the work folder, the throwaway home and the command log, with network
+  # access) or danger-full-access (no sandbox, as Claude Code's Bash runs).
+  # workspace-write needs user namespaces for bwrap; on Ubuntu with
+  # kernel.apparmor_restrict_unprivileged_userns=1 it cannot start, and the
+  # harness refuses the round before any lab.
+  sandbox: workspace-write
+
+reviewer:
+  provider: anthropic
+  model: claude-opus-5-5
+  effort: high
+  profile_folder: /home/you/agent-evals/reviewer
+  # The reviewer has no tools.
+  tool_profile: none

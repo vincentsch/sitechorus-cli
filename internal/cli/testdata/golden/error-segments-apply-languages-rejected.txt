@@ -1,0 +1,17 @@
+$ sitechorus segments apply 44 --edition de,es --file /work/garlic.json
+--- stdout
+--- stderr
+German (de):
+Applied 2 parts.
+Status: up to date.
+
+Spanish (es):
+Nothing applied to "Planting garlic" in Spanish.
+Not applied: title (sitechorus_source_changed). The original part title changed since you fetched it.
+  Next: sitechorus segments get 44 --edition es --only changed --json
+Not applied: slug (sitechorus_source_changed). The original part slug changed since you fetched it.
+  Next: sitechorus segments get 44 --edition es --only changed --json
+Not applied: blocks/0/p (sitechorus_source_changed). The original part blocks/0/p changed since you fetched it.
+  Next: sitechorus segments get 44 --edition es --only changed --json
+Error: No part could be applied in es. details.results has the result of every language.
+Next: Fetch the parts of those languages again, translate them and apply them; the other languages are already applied.

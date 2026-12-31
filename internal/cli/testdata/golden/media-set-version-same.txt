@@ -1,0 +1,4 @@
+$ sitechorus media set-version 71 --edition de --image 72
+--- stdout
+"Compost heap" is already the German version of the image "Garden tools". Nothing changed.
+--- stderr

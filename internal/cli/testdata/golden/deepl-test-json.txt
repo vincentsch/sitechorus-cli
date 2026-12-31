@@ -1,0 +1,103 @@
+$ sitechorus sources test deepl --json
+--- stdout
+{
+  "action": "test_source",
+  "changed": true,
+  "dry_run": false,
+  "message": "DeepL accepted the key. 480,000 characters left on your DeepL plan.",
+  "ok": true,
+  "source": {
+    "auto_update": {
+      "by": null,
+      "on": false,
+      "since": null
+    },
+    "capabilities": {
+      "estimates": true,
+      "languages": [
+        "ar",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "fi",
+        "fr",
+        "it",
+        "ja",
+        "ko",
+        "nb",
+        "nl",
+        "pl",
+        "pt",
+        "ru",
+        "sv",
+        "th",
+        "tr",
+        "uk",
+        "zh"
+      ],
+      "media": true,
+      "runs": true,
+      "strings": true
+    },
+    "checked_at": "2026-11-07T09:00:00Z",
+    "id": "deepl",
+    "key": {
+      "ends_with": "3f9a",
+      "plan": "free",
+      "saved": true,
+      "saved_at": "2026-11-07T09:00:00Z",
+      "state": "ok"
+    },
+    "label": "DeepL",
+    "next_step": null,
+    "notes": {
+      "de": {
+        "followed": [
+          "glossary",
+          "form_of_address",
+          "instructions"
+        ],
+        "left_out": false,
+        "not_followed": [],
+        "sentence": "For German, DeepL follows your glossary, the form of address and your other notes."
+      },
+      "empty": {
+        "followed": [],
+        "left_out": false,
+        "not_followed": [],
+        "sentence": "DeepL does not translate into Empty."
+      },
+      "es": {
+        "followed": [
+          "instructions"
+        ],
+        "left_out": false,
+        "not_followed": [],
+        "sentence": "For Spanish, DeepL follows your notes."
+      }
+    },
+    "paid": true,
+    "plan_usage": {
+      "checked_at": "2026-11-07T09:00:00Z",
+      "left": 480000,
+      "limit": 500000,
+      "unit": "characters",
+      "used": 20000
+    },
+    "ready": true,
+    "reason": null,
+    "runnable": true,
+    "unit": "characters",
+    "usage": {
+      "cap": null,
+      "month": "2026-11",
+      "remaining": null,
+      "reserved": 0,
+      "spent": 0
+    }
+  }
+}
+--- stderr

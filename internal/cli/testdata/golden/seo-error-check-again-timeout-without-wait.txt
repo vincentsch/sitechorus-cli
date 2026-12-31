@@ -1,0 +1,5 @@
+$ sitechorus seo check-again --timeout 1m
+--- stdout
+--- stderr
+Error: --timeout works only with --wait.
+Next: sitechorus seo check-again --help

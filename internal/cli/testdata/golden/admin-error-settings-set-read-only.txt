@@ -1,0 +1,5 @@
+$ sitechorus settings set translated_now --file <dir>/newer.json
+--- stdout
+--- stderr
+Error: translated_now cannot be set: it shows what is translated now. Change translatable_post_types or translatable_taxonomies instead.
+Next: sitechorus settings set --help

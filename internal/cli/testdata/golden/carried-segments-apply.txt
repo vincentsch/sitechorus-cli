@@ -1,0 +1,4 @@
+$ sitechorus segments apply 42 --edition de --file roses.json
+--- stdout
+Carried over 4 changes outside the texts, such as to code, images or the layout.
+Status: up to date.

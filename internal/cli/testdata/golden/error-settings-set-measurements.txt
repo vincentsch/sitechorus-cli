@@ -1,0 +1,5 @@
+$ sitechorus settings set translation_notes --edition de --measurements metric
+--- stdout
+--- stderr
+Error: --measurements is original_first, readers_first or as_written, not "metric".
+Next: sitechorus settings set --help

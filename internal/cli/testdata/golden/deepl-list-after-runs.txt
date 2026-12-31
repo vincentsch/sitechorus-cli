@@ -1,0 +1,9 @@
+$ sitechorus sources list
+--- stdout
+ID            LABEL         READY  COSTS MONEY  USED THIS MONTH   RESERVED      CAP  AUTOMATIC UPDATES  IMAGE TEXTS
+manual        By hand       yes    no                          -             -    -  off                no
+agent         Coding agent  yes    no                          -             -    -  off                no
+wordpress-ai  WordPress AI  yes    yes                   0 words       0 words    -  off                yes
+deepl         DeepL         yes    yes          7,029 characters  0 characters    -  off                yes
+unspar        UnSpar        yes    yes                 0 credits     0 credits    -  off                yes
+--- stderr

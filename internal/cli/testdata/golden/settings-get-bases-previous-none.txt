@@ -1,0 +1,4 @@
+$ sitechorus settings get bases_previous
+--- stdout
+none
+--- stderr

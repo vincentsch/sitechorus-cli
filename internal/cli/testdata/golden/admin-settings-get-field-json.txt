@@ -1,0 +1,12 @@
+$ sitechorus settings get glossary --json
+--- stdout
+[
+  {
+    "note": "Garden term.",
+    "term": "raised bed",
+    "translations": {
+      "de": "Hochbeet"
+    }
+  }
+]
+--- stderr

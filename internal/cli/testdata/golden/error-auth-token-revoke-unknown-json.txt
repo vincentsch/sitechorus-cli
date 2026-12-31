@@ -1,0 +1,15 @@
+$ sitechorus auth token revoke 01JC0NNECT10N9999999999999 --json
+--- stdout
+--- stderr
+{
+  "code": "cli_token_not_found",
+  "details": {
+    "id": "01JC0NNECT10N9999999999999"
+  },
+  "error": "You have no personal access token with the ID \"01JC0NNECT10N9999999999999\" on this site.",
+  "exit_code": 5,
+  "next_step": {
+    "text": "List your tokens and use one of their IDs.",
+    "cli": "sitechorus auth token list"
+  }
+}

@@ -1,0 +1,5 @@
+$ sitechorus set-role 14 market_only
+--- stdout
+"Contact" is only in English now.
+No other language counts it as missing or shows it, and runs leave it alone unless they name it.
+--- stderr

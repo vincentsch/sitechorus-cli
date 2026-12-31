@@ -1,0 +1,4 @@
+$ sitechorus editions dismiss-offer de
+--- stdout
+Removed the offer to translate German again from Needs attention, for everyone. Its pages can still be translated again from Translations.
+--- stderr

@@ -1,0 +1,221 @@
+$ sitechorus segments apply 42 --edition de,es --file /work/roses.json --dry-run --json
+--- stdout
+{
+  "results": [
+    {
+      "action": "apply_segments",
+      "applied": [
+        "title",
+        "blocks/0/p"
+      ],
+      "changed": true,
+      "created": false,
+      "dry_run": true,
+      "edition": "de",
+      "html_removed": null,
+      "needs_update": false,
+      "next_step": null,
+      "rejected": [],
+      "skipped": [],
+      "source_id": 42,
+      "status": "up_to_date",
+      "structure": "none",
+      "structure_changes": {
+        "markup": 0,
+        "moved": 0,
+        "removed": 0
+      },
+      "summary": [
+        "Apply 2 parts."
+      ],
+      "translation": {
+        "baseline": {
+          "by": {
+            "channel": "api",
+            "user": 1
+          },
+          "created_at": "2026-11-02T08:00:00Z",
+          "id": "01JBASE0000000000000000043",
+          "source": "manual"
+        },
+        "edition": "de",
+        "equivalents": {},
+        "group": "01JGR0VP000000000000000011",
+        "id": 43,
+        "kind": "post",
+        "links": {
+          "admin": "http://fake-site.test/wp-admin/post.php?post=43\u0026action=edit",
+          "api": "http://fake-site.test/wp-json/sitechorus/v1/content/post/43",
+          "view": "http://fake-site.test/?p=43"
+        },
+        "members": {
+          "de": {
+            "auto_update_queued": false,
+            "changed_parts": null,
+            "conflicts": 0,
+            "editable": true,
+            "id": 43,
+            "left_untranslated_by": null,
+            "market_reason": null,
+            "needs_update": false,
+            "origin": "agent",
+            "post_status": "publish",
+            "role": "translation",
+            "source": null,
+            "status": "up_to_date",
+            "taken_by": null,
+            "title": "DE: Pruning roses",
+            "translating": false,
+            "url": null,
+            "view": "http://fake-site.test/?p=43"
+          },
+          "empty": {
+            "auto_update_queued": false,
+            "changed_parts": null,
+            "conflicts": 0,
+            "editable": false,
+            "id": null,
+            "left_untranslated_by": null,
+            "market_reason": null,
+            "needs_update": false,
+            "origin": null,
+            "post_status": null,
+            "role": null,
+            "source": null,
+            "status": "missing",
+            "taken_by": null,
+            "title": null,
+            "translating": false,
+            "url": null,
+            "view": null
+          },
+          "en": {
+            "auto_update_queued": false,
+            "changed_parts": null,
+            "conflicts": 0,
+            "editable": true,
+            "id": 42,
+            "left_untranslated_by": null,
+            "market_reason": null,
+            "needs_update": false,
+            "origin": null,
+            "post_status": "publish",
+            "role": "original",
+            "source": null,
+            "status": null,
+            "taken_by": null,
+            "title": "Pruning roses",
+            "translating": false,
+            "url": null,
+            "view": "http://fake-site.test/?p=42"
+          },
+          "es": {
+            "auto_update_queued": false,
+            "changed_parts": null,
+            "conflicts": 0,
+            "editable": false,
+            "id": null,
+            "left_untranslated_by": null,
+            "market_reason": null,
+            "needs_update": false,
+            "origin": null,
+            "post_status": null,
+            "role": null,
+            "source": null,
+            "status": "missing",
+            "taken_by": null,
+            "title": null,
+            "translating": false,
+            "url": null,
+            "view": null
+          }
+        },
+        "modified_at": "2026-10-13T09:00:00Z",
+        "origin": "agent",
+        "post_status": "publish",
+        "role": "translation",
+        "source_id": 42,
+        "status": "up_to_date",
+        "title": "DE: Pruning roses",
+        "translations": {
+          "empty": {
+            "changed_parts": null,
+            "conflicts": 0,
+            "id": null,
+            "left_untranslated_by": null,
+            "market_reason": null,
+            "needs_update": false,
+            "role": null,
+            "status": "missing",
+            "taken_by": null,
+            "url": null
+          },
+          "en": {
+            "changed_parts": null,
+            "conflicts": 0,
+            "id": 42,
+            "left_untranslated_by": null,
+            "market_reason": null,
+            "needs_update": false,
+            "role": "original",
+            "status": null,
+            "taken_by": null,
+            "url": null
+          },
+          "es": {
+            "changed_parts": null,
+            "conflicts": 0,
+            "id": null,
+            "left_untranslated_by": null,
+            "market_reason": null,
+            "needs_update": false,
+            "role": null,
+            "status": "missing",
+            "taken_by": null,
+            "url": null
+          }
+        },
+        "type": "post",
+        "words": 143
+      }
+    },
+    {
+      "action": "apply_segments",
+      "applied": [
+        "title",
+        "slug",
+        "blocks/0/p",
+        "blocks/1/p"
+      ],
+      "changed": true,
+      "created": true,
+      "dry_run": true,
+      "edition": "es",
+      "html_removed": null,
+      "needs_update": false,
+      "next_step": {
+        "api": {
+          "method": "PUT",
+          "path": "/content/post/42/translations/es/segments"
+        },
+        "text": "Visitors do not see drafts. To publish the new Spanish translation, send the parts with the status \"publish\" (on the command line: --status publish)."
+      },
+      "rejected": [],
+      "skipped": [],
+      "source_id": 42,
+      "status": "draft",
+      "structure": "none",
+      "structure_changes": {
+        "markup": 0,
+        "moved": 0,
+        "removed": 0
+      },
+      "summary": [
+        "Create a Spanish draft of \"Pruning roses\" and link it as its translation.",
+        "Apply 4 parts."
+      ],
+      "translation": null
+    }
+  ]
+}
+--- stderr

@@ -1,0 +1,6 @@
+$ sitechorus menus translate 5 --edition de
+--- stdout
+--- stderr
+Error: "Main menu" already has a version in German: "Main menu (Deutsch)".
+Next: This menu already has a version in that language. See it in the list of menus.
+Run: sitechorus menus list

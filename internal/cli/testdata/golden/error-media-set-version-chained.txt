@@ -1,0 +1,5 @@
+$ sitechorus media set-version 73 --edition es --image 74
+--- stdout
+--- stderr
+Error: This image is itself a version of "Raised bed in spring", so it cannot have versions of its own. Give "Raised bed in spring" the version instead.
+Next: Correct the request and send it again.

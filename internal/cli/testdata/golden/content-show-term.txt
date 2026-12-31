@@ -1,0 +1,16 @@
+$ sitechorus content show term 7
+--- stdout
+Term 7: Garden
+Type: category
+Edition: en
+Role: not linked
+Group: none
+Origin: -
+Status: -
+
+EDITION  ID  ROLE  STATUS
+en       7   -     -
+fr       -   -     missing
+de       -   -     missing
+es       -   -     missing
+--- stderr

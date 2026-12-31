@@ -1,0 +1,18 @@
+$ sitechorus equivalents set 21 de=none --json
+--- stdout
+{
+  "action": "set_equivalents",
+  "changed": true,
+  "dry_run": false,
+  "equivalents": {},
+  "linked_back": [],
+  "object": {
+    "id": 21,
+    "kind": "post"
+  },
+  "summary": [
+    "Removed the equivalent of \"Plum cake\" in German.",
+    "\"Kontakt\" no longer leads back to \"Plum cake\"."
+  ]
+}
+--- stderr

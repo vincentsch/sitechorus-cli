@@ -1,0 +1,5 @@
+$ sitechorus media set-version 70 --edition en --image 74
+--- stdout
+--- stderr
+Error: English is the main language, so its pages always show the image itself. Give the version to another language.
+Next: Correct the request and send it again.

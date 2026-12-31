@@ -1,0 +1,20 @@
+$ sitechorus media set-version 70 --edition es --image 999 --json
+--- stdout
+--- stderr
+{
+  "code": "sitechorus_invalid_media_version",
+  "details": {
+    "edition": "es",
+    "id": 70,
+    "reason": "not_image",
+    "version": 999
+  },
+  "error": "The media library has no image with the ID 999. Choose an image as the version.",
+  "exit_code": 1,
+  "next_step": {
+    "text": "Correct the request and send it again.",
+    "docs": "https://www.sitechorus.com/docs/api/errors/#sitechorus_invalid_media_version"
+  },
+  "request_id": "01JREQ00000000000000000082",
+  "status": 400
+}

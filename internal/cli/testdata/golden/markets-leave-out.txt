@@ -1,0 +1,4 @@
+$ sitechorus market-pages leave-out 12 --edition de-at
+--- stdout
+/at/hallo-welt/ now leads to /de/hallo-welt/.
+--- stderr

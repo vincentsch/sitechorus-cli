@@ -1,0 +1,5 @@
+$ sitechorus editions market set de-at --data Hotline
+--- stdout
+--- stderr
+Error: "Hotline" needs the form <key>=<text> or <key>:=<JSON value>, with a key of lowercase letters, digits and underscores, such as hotline="+43 1 234 5678" or vat_rate:=20.
+Next: sitechorus editions market set --help

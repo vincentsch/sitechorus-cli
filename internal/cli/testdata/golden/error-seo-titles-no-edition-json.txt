@@ -1,0 +1,12 @@
+$ sitechorus seo titles --json
+--- stdout
+--- stderr
+{
+  "code": "cli_usage",
+  "error": "Name the language with --edition, such as --edition de.",
+  "exit_code": 1,
+  "next_step": {
+    "text": "See the command's flags and examples.",
+    "cli": "sitechorus seo titles --help"
+  }
+}

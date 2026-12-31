@@ -1,0 +1,4 @@
+$ sitechorus strings set 102 --edition de --text Suche
+--- stdout
+Saved the de text of string 102.
+--- stderr

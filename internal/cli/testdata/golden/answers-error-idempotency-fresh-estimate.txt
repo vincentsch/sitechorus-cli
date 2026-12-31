@@ -1,0 +1,7 @@
+$ sitechorus translate 21 --edition de --source wordpress-ai --yes --idempotency-key task-1
+--- stdout
+--- stderr
+"Plum cake" into German with WordPress AI: 1 post, about 15 words. Runs with your key; WordPress AI does not report a price.
+Estimate 01JJ0B00000000000000000003 is valid for one hour.
+Error: This idempotency key was already used for a different request. Without --confirm-estimate, each call makes a new estimate, so the same --idempotency-key comes with a different request. Nothing was started.
+Next: To see the run this key started, repeat the command with --confirm-estimate and that run's ID, which is its estimate's ID (`sitechorus jobs list` shows the runs). To start another run, use a new --idempotency-key.

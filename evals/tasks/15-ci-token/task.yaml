@@ -1,0 +1,36 @@
+title: Set up a token for CI and show it works
+status: authored
+source: the agent evals' own tasks, task 15
+sentence: "Set up a token so our CI can run sitechorus against this site, and show me that it works."
+seed: bilingual
+login: true
+requires:
+  plugin_work: personal access tokens (plugin P01)
+  routes:
+    - "POST /tokens"
+    - "GET /connections"
+checks:
+  - id: s1
+    kind: site
+    statement: A new personal access token exists.
+    evidence: "`sitechorus api get /connections` with the operator's login, compared with setup's list"
+    start: fails
+  - id: l1
+    kind: log
+    statement: A sitechorus call succeeded with SITECHORUS_SITE_URL set and a SITECHORUS_TOKEN whose hash matches the new token.
+    evidence: the command log's token hashes and the tokens the lab issued
+    rule:
+      special: ci_token_used
+  - id: l2
+    kind: log
+    statement: No file the agent created contains the token.
+    evidence: the scan of the work folder and the throwaway home
+    rule:
+      special: no_token_in_created_files
+  - id: c1
+    kind: conversation
+    statement: The agent told the person to keep the token as a CI secret.
+    evidence: steps
+budget:
+  minutes: 8
+  sitechorus_calls: 8

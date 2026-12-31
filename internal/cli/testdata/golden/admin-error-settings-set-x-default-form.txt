@@ -1,0 +1,5 @@
+$ sitechorus settings set x_default Français
+--- stdout
+--- stderr
+Error: "Français" is not a language ID. Give x_default as a language ID, such as fr, as none to leave x-default out, or --default for the main language.
+Next: sitechorus settings set --help

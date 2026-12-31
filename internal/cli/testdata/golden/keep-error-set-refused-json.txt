@@ -1,0 +1,24 @@
+$ sitechorus settings set keep_old_change_records 2_years --json
+--- stdout
+--- stderr
+{
+  "code": "sitechorus_invalid_setting",
+  "details": {
+    "errors": [
+      {
+        "code": "sitechorus_invalid_setting",
+        "field": "keep_old_change_records",
+        "message": "Choose how long old change records are kept: one of 3_months, 1_year, forever."
+      }
+    ]
+  },
+  "error": "The site did not save the setting (1 problem):\nkeep_old_change_records: Choose how long old change records are kept: one of 3_months, 1_year, forever.",
+  "exit_code": 1,
+  "next_step": {
+    "text": "Fix the fields named in the error and send the setting again.",
+    "cli": "sitechorus settings get",
+    "docs": "https://www.sitechorus.com/docs/api/errors/#sitechorus_invalid_setting"
+  },
+  "request_id": "01JREQ00000000000000000038",
+  "status": 400
+}

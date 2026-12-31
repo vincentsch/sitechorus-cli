@@ -1,0 +1,6 @@
+$ sitechorus content list --kind term --type category --search gar
+--- stdout
+ID  KIND  TYPE      TITLE   EDITION  POST STATUS
+7   term  category  Garden  en       -
+8   term  category  Garten  en       -
+--- stderr

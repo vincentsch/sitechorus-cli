@@ -1,0 +1,6 @@
+$ sitechorus content list --edition de --status missing --search Rye
+--- stdout
+ID  KIND  TYPE  TITLE      EDITION  POST STATUS  STATUS
+23  post  post  Rye bread  en       pending      missing
+This original is not published. Runs with --status leave it out; its post ID or translate --all include it.
+--- stderr

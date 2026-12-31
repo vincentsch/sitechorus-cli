@@ -1,0 +1,12 @@
+$ sitechorus editions launch es --dry-run
+--- stdout
+Dry run. The site would:
+Spanish becomes visible at fake-site.test/es/.
+Visitors will see 0 of 11 pages and posts in Spanish. 11 are missing. They are left out of Spanish pages.
+Visitors would find nothing in Spanish: no page or post is published there yet. Publish at least one translation first, or go live anyway.
+Search engines are told about the Spanish pages through language links and the sitemap.
+SiteChorus also tells them through IndexNow a few minutes after the launch.
+Spanish is the default version for search engines (x-default), so after the launch, pages with a version in Spanish name it as the default.
+The language switcher is not on your site yet. Visitors can only reach Spanish through links.
+--- stderr
+Nothing was changed.

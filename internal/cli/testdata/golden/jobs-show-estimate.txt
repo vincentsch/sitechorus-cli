@@ -1,0 +1,7 @@
+$ sitechorus jobs show 01JJ0B00000000000000000002
+--- stdout
+01JJ0B00000000000000000002 is an estimate that was not started.
+2 posts into Spanish with UnSpar: 2 posts, about 30 words. UnSpar counts 30 words: 1 credit of your 30.
+Estimate 01JJ0B00000000000000000002 is valid until 2026-11-07 10:00 UTC.
+Start it with the command that made the estimate, adding --confirm-estimate 01JJ0B00000000000000000002 --yes.
+--- stderr

@@ -1,0 +1,6 @@
+$ sitechorus auth token create --name deploy
+--- stdout
+--- stderr
+Error: You do not have permission to manage languages on this site.
+Next: Log in again and allow the manage permission.
+Run: sitechorus login http://fake-site.test --scope read,write,translate,manage

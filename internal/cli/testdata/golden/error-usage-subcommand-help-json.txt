@@ -1,0 +1,12 @@
+$ sitechorus site-texts list --help --json
+--- stdout
+--- stderr
+{
+  "code": "cli_usage",
+  "error": "site-texts has no command \"list\". Its commands are get and set.",
+  "exit_code": 1,
+  "next_step": {
+    "text": "See the commands it has.",
+    "cli": "sitechorus site-texts --help"
+  }
+}

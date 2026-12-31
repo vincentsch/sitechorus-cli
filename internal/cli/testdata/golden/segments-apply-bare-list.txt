@@ -1,0 +1,7 @@
+$ sitechorus segments apply 14 --edition es --file /tmp/list.json
+--- stdout
+Created a Spanish draft of "Contact" and linked it as its translation.
+Applied 4 parts.
+Status: draft.
+Next: Visitors do not see drafts. To publish it, send the same parts again with the status "publish" (on the command line: the same command with --status publish).
+--- stderr

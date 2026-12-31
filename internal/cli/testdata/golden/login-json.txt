@@ -1,0 +1,25 @@
+$ sitechorus login http://fake-site.test --name other --no-browser --json
+--- stdout
+{
+  "profile": "other",
+  "site": {
+    "url": "http://fake-site.test",
+    "name": "Fixture Site"
+  },
+  "user": {
+    "id": 1,
+    "display_name": "Fixture Admin"
+  },
+  "scopes": [
+    "read",
+    "write",
+    "translate"
+  ],
+  "expires_at": "2026-11-07T11:00:20Z",
+  "env_token_active": false
+}
+--- stderr
+Approve this login in your browser:
+  http://fake-site.test/wp-admin/admin.php?page=sitechorus-connect&user_code=MGKD-HFNR
+  Code: MGKD-HFNR
+The code works until 11:10, about 10 minutes.

@@ -1,0 +1,4 @@
+$ sitechorus auth token revoke 01JC0NNECT10N0000000000006 --idempotency-key revoke-ci
+--- stdout
+Disconnected "CI". Its tokens stopped working.
+--- stderr

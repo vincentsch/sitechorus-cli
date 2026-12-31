@@ -1,0 +1,5 @@
+$ sitechorus help site-texts list
+--- stdout
+--- stderr
+Error: site-texts has no command "list". Its commands are get and set.
+Next: sitechorus site-texts --help

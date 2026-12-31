@@ -1,0 +1,5 @@
+$ sitechorus auth token create --name deploy
+--- stdout
+sc_pat__kBUv0TtsBEFxNSwdn0IEJD8ciZCMWZEziqwKcbTPpM
+--- stderr
+Store this token now; the site does not show it again. Use it with SITECHORUS_SITE_URL=http://fake-site.test and SITECHORUS_TOKEN set to the token.

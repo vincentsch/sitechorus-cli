@@ -1,0 +1,5 @@
+$ sitechorus translate 12 --edition de-at --again --source wordpress-ai --dry-run
+--- stdout
+"Hello world" into German (Austria) again with WordPress AI: This is an adapted version, which no run writes. Update it yourself.
+Nothing was changed.
+--- stderr

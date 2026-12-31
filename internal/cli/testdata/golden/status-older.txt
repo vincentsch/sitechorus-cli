@@ -1,0 +1,12 @@
+$ sitechorus status
+--- stdout
+Fixture Site (http://fake-site.test/older) · SiteChorus 0.1.0 · logged in as Fixture Admin (read, write, translate, manage)
+LANGUAGE   STATE   ADDRESS
+en (main)  live    /
+de         live    /de/
+es         hidden  /es/
+empty      hidden  /empty/
+Coverage needs a newer SiteChorus.
+Needs attention: this site's SiteChorus cannot show it yet.
+sitechorus dev · the site is not saved; it is named by its address
+--- stderr

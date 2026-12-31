@@ -1,0 +1,4 @@
+$ sitechorus settings set x_default --default
+--- stdout
+Default version for search engines (x-default) is now the main language (was es).
+--- stderr

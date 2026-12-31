@@ -1,0 +1,21 @@
+$ sitechorus sites show --json
+--- stdout
+{
+  "name": "fake-site-test",
+  "url": "http://fake-site.test",
+  "current": true,
+  "logged_in": true,
+  "user": {
+    "id": 1,
+    "display_name": "Fixture Admin"
+  },
+  "rest_root": "http://fake-site.test/wp-json/sitechorus/v1",
+  "auth_header": "authorization",
+  "scopes": [
+    "read",
+    "write",
+    "translate"
+  ],
+  "access_expires_at": "2026-11-07T11:00:10Z"
+}
+--- stderr

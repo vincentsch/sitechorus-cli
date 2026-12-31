@@ -1,0 +1,4 @@
+$ sitechorus sites use fake-site-test
+--- stdout
+fake-site-test (http://fake-site.test) is now the current site.
+--- stderr

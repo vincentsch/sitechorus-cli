@@ -1,0 +1,11 @@
+$ sitechorus jobs show 01JJ0B00000000000000000003
+--- stdout
+Run 01JJ0B00000000000000000003: The texts of 3 images into Spanish with WordPress AI.
+State: done. 3 of 3 done. Created 2026-11-07 09:00 UTC.
+Used: 13 words.
+
+ITEM                  LANGUAGE  RESULT   NOTE
+image "Garden tools"  Spanish   done     Translated the alt text and caption.
+image "Compost heap"  Spanish   skipped  This image has no texts in the main language to translate.
+image "Watering can"  Spanish   done     Translated the alt text.
+--- stderr

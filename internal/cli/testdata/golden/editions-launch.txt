@@ -1,0 +1,8 @@
+$ sitechorus editions launch fr
+--- stdout
+French (France) is live at fake-site.test/fr/.
+Visitors can see 0 of 11 pages and posts in French (France). 11 are missing. They are left out of French (France) pages.
+Visitors find nothing in French (France) yet: no page or post is published there. Publish a translation to change that.
+Search engines are told about the French (France) pages through language links and the sitemap.
+The language switcher is not on your site yet. Visitors can only reach French (France) through links.
+--- stderr

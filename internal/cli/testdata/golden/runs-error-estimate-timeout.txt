@@ -1,0 +1,5 @@
+$ sitechorus translate --edition de --status missing --source wordpress-ai --dry-run
+--- stdout
+--- stderr
+Error: Stopped waiting for the estimate after <limit>. Nothing was started, and the site may still be working on it.
+Next: Ask for a smaller selection, such as one --type or --modified-after, which answers sooner.

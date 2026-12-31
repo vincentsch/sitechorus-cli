@@ -1,0 +1,4 @@
+$ sitechorus seo titles --edition en
+--- stdout
+No two published English pages share a title.
+--- stderr

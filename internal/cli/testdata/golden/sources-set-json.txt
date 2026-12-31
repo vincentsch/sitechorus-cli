@@ -1,0 +1,45 @@
+$ sitechorus sources set unspar --set quality=standard --cap none --json
+--- stdout
+{
+  "action": "update_source",
+  "changed": true,
+  "dry_run": false,
+  "fields": [
+    "quality"
+  ],
+  "source": {
+    "auto_update": {
+      "by": null,
+      "on": false,
+      "since": null
+    },
+    "capabilities": {
+      "estimates": true,
+      "media": true,
+      "runs": true,
+      "strings": false
+    },
+    "checked_at": null,
+    "credits": 30,
+    "id": "unspar",
+    "label": "UnSpar",
+    "next_step": null,
+    "paid": true,
+    "quality": "standard",
+    "ready": true,
+    "reason": null,
+    "runnable": true,
+    "unit": "credits",
+    "usage": {
+      "cap": null,
+      "month": "2026-11",
+      "remaining": null,
+      "reserved": 0,
+      "spent": 0
+    }
+  },
+  "summary": [
+    "Set the quality of UnSpar to Standard."
+  ]
+}
+--- stderr

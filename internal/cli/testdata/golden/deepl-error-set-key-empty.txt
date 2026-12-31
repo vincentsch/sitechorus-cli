@@ -1,0 +1,5 @@
+$ sitechorus sources set deepl --secret api_key
+--- stdout
+--- stderr
+Error: The value for api_key is empty. Pass it on standard input, such as --secret api_key < key.txt.
+Next: sitechorus sources set --help

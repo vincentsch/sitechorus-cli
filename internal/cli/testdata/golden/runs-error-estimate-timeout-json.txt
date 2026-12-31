@@ -1,0 +1,14 @@
+$ sitechorus translate --edition de --status missing --source wordpress-ai --dry-run --json
+--- stdout
+--- stderr
+{
+  "code": "cli_estimate_timeout",
+  "details": {
+    "waited_seconds": 1
+  },
+  "error": "Stopped waiting for the estimate after <limit>. Nothing was started, and the site may still be working on it.",
+  "exit_code": 2,
+  "next_step": {
+    "text": "Ask for a smaller selection, such as one --type or --modified-after, which answers sooner."
+  }
+}

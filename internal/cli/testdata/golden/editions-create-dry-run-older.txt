@@ -1,0 +1,5 @@
+$ sitechorus editions create fr --language fr --locale fr_FR --name French --dry-run
+--- stdout
+Would create French (fr) at /fr/. It would be hidden until you launch it.
+--- stderr
+Nothing was changed.

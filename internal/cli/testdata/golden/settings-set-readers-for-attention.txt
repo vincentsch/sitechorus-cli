@@ -1,0 +1,13 @@
+$ sitechorus settings set translation_notes --edition de --readers Austria
+--- stdout
+Changed the translation notes for German: readers Austria (was the language's default).
+From now on, German pages are translated with the new instructions. SiteChorus offers to translate their 3 pages again under Needs attention.
+Translator lines for German now:
+  Address the reader in the informal form.
+  The readers live in this country or region: Austria.
+  Keep the original's measurements, and where the readers usually use other units, add the converted value in brackets, for example "5 km (3.1 miles)".
+  Never convert doses of medicine, lab values or nutrient amounts unless the site's instructions ask for it.
+  When the original states something that holds only in one country, such as a law, health insurance, a public office, a phone number or a price, say which country it applies to, and where it helps, add one short hint for readers elsewhere.
+  Write numbers, dates and times the way readers of the target language write them.
+  Instructions from the site: Keep product names in English.
+--- stderr

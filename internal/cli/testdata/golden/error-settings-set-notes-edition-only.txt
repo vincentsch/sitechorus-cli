@@ -1,0 +1,5 @@
+$ sitechorus settings set translation_notes --edition de
+--- stdout
+--- stderr
+Error: Name what to change for de: --readers, --measurements or --local-facts, such as `sitechorus settings set translation_notes --edition de --readers Austria`. To replace all the notes, use --file without --edition.
+Next: sitechorus settings set --help

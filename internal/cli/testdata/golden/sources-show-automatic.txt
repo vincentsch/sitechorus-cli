@@ -1,0 +1,10 @@
+$ sitechorus sources show wordpress-ai
+--- stdout
+WordPress AI (wordpress-ai)
+Ready:             yes
+Costs money:       yes, it uses the site's own AI key (counted in words)
+Used this month:   0 words, 0 words reserved by running jobs
+Monthly cap:       none
+Automatic updates: on since 2026-11-07 (Lena Hartmann)
+Image texts:       yes, it fills the empty texts of images
+--- stderr

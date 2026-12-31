@@ -1,0 +1,77 @@
+$ sitechorus translate --edition de --source unspar --again --include-edited --dry-run --json
+--- stdout
+{
+  "dry_run": true,
+  "estimate": {
+    "adapted_left_out": 0,
+    "allowance": null,
+    "characters": null,
+    "cost": 1,
+    "edited_by_hand": 2,
+    "existing": 5,
+    "expires_at": "2026-11-07T10:00:00Z",
+    "id": "01JJ0B00000000000000000005",
+    "include_edited": true,
+    "indirect_left_out": null,
+    "items": {
+      "create": 0,
+      "failed": 0,
+      "kept_for_decision": 0,
+      "left_outdated": 0,
+      "skipped": 2,
+      "total": 5,
+      "update": 3
+    },
+    "kept": 0,
+    "left_out": [
+      {
+        "edition": "de",
+        "error": null,
+        "note": "This translation is not checked yet, so it is not translated again. Check it and mark it up to date first.",
+        "object": {
+          "id": 12,
+          "kind": "post"
+        },
+        "status": "skipped",
+        "title": "Hello world"
+      },
+      {
+        "edition": "de",
+        "error": null,
+        "note": "This translation is not checked yet, so it is not translated again. Check it and mark it up to date first.",
+        "object": {
+          "id": 15,
+          "kind": "post"
+        },
+        "status": "skipped",
+        "title": "Garden notes"
+      }
+    ],
+    "left_out_more": 0,
+    "media": 0,
+    "media_items": 0,
+    "note": null,
+    "operation": "again",
+    "outside_coverage": null,
+    "paid": true,
+    "post_types": {
+      "post": 5
+    },
+    "posts": 5,
+    "reused": null,
+    "segments": 12,
+    "sentence": "5 posts, about 56 words. UnSpar counts 56 words: 1 credit of your 30. 2 parts you edited by hand are translated again too.",
+    "skipped_unsupported": 0,
+    "strings": 0,
+    "taxonomies": {},
+    "terms": 0,
+    "title": "5 posts into German again with UnSpar",
+    "unit": "credits",
+    "unpublished_left_out": 0,
+    "words": 56,
+    "work_editions": 1,
+    "work_objects": 3
+  },
+  "job": null
+}
+--- stderr

@@ -1,0 +1,16 @@
+$ sitechorus login http://fake-site.test --dry-run --json
+--- stdout
+{
+  "action": "login",
+  "dry_run": true,
+  "changed": true,
+  "profile": "fake-site-test",
+  "site_url": "http://fake-site.test",
+  "scopes": [
+    "read",
+    "write",
+    "translate"
+  ],
+  "replaces_login": false
+}
+--- stderr

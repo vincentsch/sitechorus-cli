@@ -1,0 +1,7 @@
+$ sitechorus sync 42 --edition de --update --source wordpress-ai --dry-run
+--- stdout
+Update of "Pruning roses" in German with WordPress AI: 1 post. None of the texts changed, so nothing has to be translated and it costs nothing.
+Update 1 translation; it keeps its publication state.
+Estimate 01JJ0B00000000000000000001 is valid for one hour.
+Nothing was changed. To start exactly this run:
+  sitechorus sync 42 --edition de --update --source wordpress-ai --confirm-estimate 01JJ0B00000000000000000001 --yes

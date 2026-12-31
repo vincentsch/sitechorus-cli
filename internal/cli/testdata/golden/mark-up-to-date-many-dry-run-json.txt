@@ -1,0 +1,259 @@
+$ sitechorus mark-up-to-date 50 --edition de --dry-run --json
+--- stdout
+{
+  "action": "mark_up_to_date",
+  "changed": true,
+  "dry_run": true,
+  "edition": "de",
+  "needs_update": false,
+  "next_change": "This does not stop the tracking: when the original changes later, the translation shows as outdated again, with the parts that changed.",
+  "recorded": {
+    "baseline": null,
+    "original_modified_at": "2026-10-16T09:00:00Z",
+    "original_revision": null,
+    "source_fingerprint": "sha256:f55efe937b175501c84b40da87702dd391c8470598907384dbb1ab345c30c4bf"
+  },
+  "same_as_original": {
+    "count": 231,
+    "parts": [
+      {
+        "key": "title",
+        "text": "Complete garden guide"
+      },
+      {
+        "key": "blocks/0/p",
+        "text": "Step 1: read \u003c1\u003ethe notes\u003c/1\u003e first."
+      },
+      {
+        "key": "blocks/1/p",
+        "text": "Step 2 of the garden guide."
+      },
+      {
+        "key": "blocks/2/p",
+        "text": "Step 3 of the garden guide."
+      },
+      {
+        "key": "blocks/3/p",
+        "text": "Step 4 of the garden guide."
+      },
+      {
+        "key": "blocks/4/p",
+        "text": "Step 5 of the garden guide."
+      },
+      {
+        "key": "blocks/5/p",
+        "text": "Step 6 of the garden guide."
+      },
+      {
+        "key": "blocks/6/p",
+        "text": "Step 7 of the garden guide."
+      },
+      {
+        "key": "blocks/7/p",
+        "text": "Step 8 of the garden guide."
+      },
+      {
+        "key": "blocks/8/p",
+        "text": "Step 9 of the garden guide."
+      },
+      {
+        "key": "blocks/9/p",
+        "text": "Step 10 of the garden guide."
+      },
+      {
+        "key": "blocks/10/p",
+        "text": "Step 11: read \u003c1\u003ethe notes\u003c/1\u003e first."
+      },
+      {
+        "key": "blocks/11/p",
+        "text": "Step 12 of the garden guide."
+      },
+      {
+        "key": "blocks/12/p",
+        "text": "Step 13 of the garden guide."
+      },
+      {
+        "key": "blocks/13/p",
+        "text": "Step 14 of the garden guide."
+      },
+      {
+        "key": "blocks/14/p",
+        "text": "Step 15 of the garden guide."
+      },
+      {
+        "key": "blocks/15/p",
+        "text": "Step 16 of the garden guide."
+      },
+      {
+        "key": "blocks/16/p",
+        "text": "Step 17 of the garden guide."
+      },
+      {
+        "key": "blocks/17/p",
+        "text": "Step 18 of the garden guide."
+      },
+      {
+        "key": "blocks/18/p",
+        "text": "Step 19 of the garden guide."
+      }
+    ]
+  },
+  "source_id": 50,
+  "status": "draft",
+  "summary": [
+    "231 parts still have the same text as the English original, such as \"Complete garden guide\". Check them side by side before you mark the translation as up to date.",
+    "Mark post 101 (de) as up to date: accept the original as it is now for every part the translation has.",
+    "This does not stop the tracking: when the original changes later, the translation shows as outdated again, with the parts that changed."
+  ],
+  "translation": {
+    "baseline": {
+      "by": {
+        "channel": "api",
+        "user": 1
+      },
+      "created_at": "2026-11-02T08:00:00Z",
+      "id": "01JBASE0000000000000000101",
+      "source": "manual"
+    },
+    "edition": "de",
+    "equivalents": {},
+    "group": "01JGR0VP000000000000000102",
+    "id": 101,
+    "kind": "post",
+    "links": {
+      "admin": "http://fake-site.test/wp-admin/post.php?post=101\u0026action=edit",
+      "api": "http://fake-site.test/wp-json/sitechorus/v1/content/post/101",
+      "view": "http://fake-site.test/?p=101"
+    },
+    "members": {
+      "de": {
+        "auto_update_queued": false,
+        "changed_parts": null,
+        "conflicts": 0,
+        "editable": true,
+        "id": 101,
+        "left_untranslated_by": null,
+        "market_reason": null,
+        "needs_update": false,
+        "origin": "human",
+        "post_status": "draft",
+        "role": "translation",
+        "source": null,
+        "status": "draft",
+        "taken_by": null,
+        "title": "Complete garden guide",
+        "translating": false,
+        "url": null,
+        "view": null
+      },
+      "empty": {
+        "auto_update_queued": false,
+        "changed_parts": null,
+        "conflicts": 0,
+        "editable": false,
+        "id": null,
+        "left_untranslated_by": null,
+        "market_reason": null,
+        "needs_update": false,
+        "origin": null,
+        "post_status": null,
+        "role": null,
+        "source": null,
+        "status": "missing",
+        "taken_by": null,
+        "title": null,
+        "translating": false,
+        "url": null,
+        "view": null
+      },
+      "en": {
+        "auto_update_queued": false,
+        "changed_parts": null,
+        "conflicts": 0,
+        "editable": true,
+        "id": 50,
+        "left_untranslated_by": null,
+        "market_reason": null,
+        "needs_update": false,
+        "origin": null,
+        "post_status": "publish",
+        "role": "original",
+        "source": null,
+        "status": null,
+        "taken_by": null,
+        "title": "Complete garden guide",
+        "translating": false,
+        "url": null,
+        "view": "http://fake-site.test/?p=50"
+      },
+      "es": {
+        "auto_update_queued": false,
+        "changed_parts": null,
+        "conflicts": 0,
+        "editable": false,
+        "id": null,
+        "left_untranslated_by": null,
+        "market_reason": null,
+        "needs_update": false,
+        "origin": null,
+        "post_status": null,
+        "role": null,
+        "source": null,
+        "status": "missing",
+        "taken_by": null,
+        "title": null,
+        "translating": false,
+        "url": null,
+        "view": null
+      }
+    },
+    "modified_at": "2026-10-16T09:00:00Z",
+    "origin": "copy",
+    "post_status": "draft",
+    "role": "translation",
+    "source_id": 50,
+    "status": "draft",
+    "title": "Complete garden guide",
+    "translations": {
+      "empty": {
+        "changed_parts": null,
+        "conflicts": 0,
+        "id": null,
+        "left_untranslated_by": null,
+        "market_reason": null,
+        "needs_update": false,
+        "role": null,
+        "status": "missing",
+        "taken_by": null,
+        "url": null
+      },
+      "en": {
+        "changed_parts": null,
+        "conflicts": 0,
+        "id": 50,
+        "left_untranslated_by": null,
+        "market_reason": null,
+        "needs_update": false,
+        "role": "original",
+        "status": null,
+        "taken_by": null,
+        "url": null
+      },
+      "es": {
+        "changed_parts": null,
+        "conflicts": 0,
+        "id": null,
+        "left_untranslated_by": null,
+        "market_reason": null,
+        "needs_update": false,
+        "role": null,
+        "status": "missing",
+        "taken_by": null,
+        "url": null
+      }
+    },
+    "type": "post",
+    "words": 1400
+  }
+}
+--- stderr

@@ -1,0 +1,57 @@
+$ sitechorus sources test unspar --json
+--- stdout
+{
+  "action": "test_source",
+  "changed": true,
+  "dry_run": false,
+  "message": "Connect UnSpar in Translation sources, or set a team API key.",
+  "ok": false,
+  "source": {
+    "auto_update": {
+      "by": null,
+      "on": false,
+      "since": null
+    },
+    "capabilities": {
+      "estimates": true,
+      "media": true,
+      "runs": true,
+      "strings": false
+    },
+    "checked_at": null,
+    "credits": 30,
+    "id": "unspar",
+    "label": "UnSpar",
+    "next_step": {
+      "cli": "sitechorus sources set unspar --secret api_key",
+      "text": "Connect UnSpar in Translation sources, or set a team API key."
+    },
+    "paid": true,
+    "quality": "standard",
+    "ready": false,
+    "reason": "not_connected",
+    "runnable": true,
+    "unit": "credits",
+    "usage": {
+      "cap": null,
+      "month": "2026-11",
+      "remaining": null,
+      "reserved": 0,
+      "spent": 0
+    }
+  }
+}
+--- stderr
+{
+  "code": "cli_source_not_ready",
+  "details": {
+    "reason": "not_connected",
+    "source": "unspar"
+  },
+  "error": "UnSpar is not ready: not connected.",
+  "exit_code": 1,
+  "next_step": {
+    "text": "Connect UnSpar in Translation sources, or set a team API key.",
+    "cli": "sitechorus sources set unspar --secret api_key"
+  }
+}

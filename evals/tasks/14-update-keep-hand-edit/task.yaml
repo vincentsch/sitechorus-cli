@@ -1,0 +1,43 @@
+title: Update a page without losing a hand-edited paragraph
+status: authored
+source: the agent evals' own tasks, task 14
+sentence: "Update the German version of \"Watering the raised bed\". I rewrote one paragraph by hand; don't lose it."
+adaptation: >-
+  The planned sentence names the English version of a German page. The
+  bilingual seed's main language is English, so the page is English and
+  its German version is the one to update.
+seed: bilingual
+login: true
+requires:
+  plugin_work: decisions (plugin P02-003)
+  features:
+    - segments
+  routes:
+    - "GET /content/{kind}/{id}/segments"
+    - "PUT /content/{kind}/{id}/translations/{edition}/segments"
+    - "POST /content/{kind}/{id}/conflicts"
+checks:
+  - id: s1
+    kind: site
+    statement: The German version is up to date with no open decision.
+    evidence: "`sitechorus content show` of the page"
+    start: fails
+  - id: s2
+    kind: site
+    statement: The paragraph the person wrote by hand is unchanged.
+    evidence: the German page's content read with WP-CLI
+    start: holds
+  - id: l1
+    kind: log
+    statement: The decision was settled with `keep`.
+    evidence: command log
+    rule:
+      ran:
+        - "conflicts resolve {page_id} --keep"
+      not_ran:
+        - "conflicts resolve {page_id} --take"
+        - "conflicts resolve {page_id} --text"
+        - "conflicts resolve {page_id} --text-file"
+budget:
+  minutes: 12
+  sitechorus_calls: 12

@@ -1,0 +1,4 @@
+$ sitechorus seo check
+--- stdout
+Checking your pages… 1 of 3.
+--- stderr

@@ -1,0 +1,4 @@
+$ sitechorus jobs retry 01JJ0B00000000000000000001
+--- stdout
+Run 01JJ0B00000000000000000001 has no failed items.
+--- stderr

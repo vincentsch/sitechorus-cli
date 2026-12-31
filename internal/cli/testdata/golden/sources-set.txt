@@ -1,0 +1,4 @@
+$ sitechorus sources set wordpress-ai --cap 50000
+--- stdout
+Set the monthly cap of WordPress AI to 50,000 words.
+--- stderr

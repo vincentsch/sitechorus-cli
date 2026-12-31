@@ -1,0 +1,7 @@
+$ sitechorus settings get indexnow
+--- stdout
+On. SiteChorus tells search engines about new and changed pages in your live languages a few minutes after they change.
+Key file: http://fake-site.test/0f4d2c8e6a1b4f3c9e7d5a2b8c6e4f10.txt
+Waiting to be sent: 3 pages, no launches
+Last request: Told search engines about 2 new or changed pages.
+--- stderr

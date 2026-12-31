@@ -1,0 +1,4 @@
+$ sitechorus settings set translatable_meta_keys subtitle, teaser
+--- stdout
+Translated custom fields are now subtitle and teaser (was none).
+--- stderr

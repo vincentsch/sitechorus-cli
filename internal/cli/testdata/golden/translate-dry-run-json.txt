@@ -1,0 +1,54 @@
+$ sitechorus translate 21 23 --edition es --source unspar --dry-run --json
+--- stdout
+{
+  "dry_run": true,
+  "estimate": {
+    "adapted_left_out": 0,
+    "allowance": null,
+    "characters": null,
+    "cost": 1,
+    "edited_by_hand": 0,
+    "existing": 0,
+    "expires_at": "2026-11-07T10:00:00Z",
+    "id": "01JJ0B00000000000000000002",
+    "include_edited": false,
+    "indirect_left_out": null,
+    "items": {
+      "create": 2,
+      "failed": 0,
+      "kept_for_decision": 0,
+      "left_outdated": 0,
+      "skipped": 0,
+      "total": 2,
+      "update": 0
+    },
+    "kept": 0,
+    "left_out": [],
+    "left_out_more": 0,
+    "media": 0,
+    "media_items": 0,
+    "note": null,
+    "operation": "run",
+    "outside_coverage": null,
+    "paid": true,
+    "post_types": {
+      "post": 2
+    },
+    "posts": 2,
+    "reused": null,
+    "segments": 8,
+    "sentence": "2 posts, about 30 words. UnSpar counts 30 words: 1 credit of your 30.",
+    "skipped_unsupported": 0,
+    "strings": 0,
+    "taxonomies": {},
+    "terms": 0,
+    "title": "2 posts into Spanish with UnSpar",
+    "unit": "credits",
+    "unpublished_left_out": 0,
+    "words": 30,
+    "work_editions": 1,
+    "work_objects": 2
+  },
+  "job": null
+}
+--- stderr

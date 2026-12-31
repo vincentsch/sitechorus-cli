@@ -1,0 +1,12 @@
+$ sitechorus sites remove spare --json
+--- stdout
+--- stderr
+{
+  "code": "cli_confirmation_required",
+  "error": "Removing a saved site needs --confirm when sitechorus cannot ask. Run `sitechorus sites remove spare --confirm`.",
+  "exit_code": 1,
+  "next_step": {
+    "text": "Ask the person first. If they agree, run it with --confirm.",
+    "cli": "sitechorus sites remove spare --confirm"
+  }
+}

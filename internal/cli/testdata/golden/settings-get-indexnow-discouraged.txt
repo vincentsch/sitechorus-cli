@@ -1,0 +1,6 @@
+$ sitechorus settings get indexnow
+--- stdout
+On. Your site asks search engines not to index it (Settings, Reading), so SiteChorus sends nothing.
+Key file: http://fake-site.test/0f4d2c8e6a1b4f3c9e7d5a2b8c6e4f10.txt
+Waiting to be sent: no pages, no launches
+--- stderr

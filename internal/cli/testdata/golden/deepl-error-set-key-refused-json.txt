@@ -1,0 +1,27 @@
+$ sitechorus sources set deepl --secret api_key --json < unknown-key.txt
+--- stdout
+--- stderr
+{
+  "code": "sitechorus_deepl_key_invalid",
+  "details": {
+    "errors": [
+      {
+        "code": "sitechorus_deepl_key_invalid",
+        "field": "api_key",
+        "message": "DeepL did not accept this key. Copy it again from your DeepL account, under API keys."
+      }
+    ]
+  },
+  "error": "DeepL did not accept this key. Copy it again from your DeepL account, under API keys.",
+  "exit_code": 1,
+  "next_step": {
+    "text": "Copy the key again from your DeepL account, under API keys, and send it as api_key.",
+    "api": {
+      "method": "PATCH",
+      "path": "/sources/deepl"
+    },
+    "docs": "https://www.sitechorus.com/docs/api/errors/#sitechorus_deepl_key_invalid"
+  },
+  "request_id": "01JREQ00000000000000000027",
+  "status": 400
+}

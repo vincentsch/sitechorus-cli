@@ -1,0 +1,13 @@
+$ sitechorus coverage --by type --edition de
+--- stdout
+LANGUAGE  TYPE      UP TO DATE  OUTDATED  MISSING  DRAFT  NOT CHECKED YET  NEEDS A DECISION  WORDS TO TRANSLATE
+de        page               -         -        1      -                -                 -                 114
+de        post               1         2        4      1                1                 1               1,785
+de        category           1         -        2      -                -                 -                   -
+de        post_tag           -         -        -      -                -                 -                   -
+Counts published posts and pages, and categories and tags, in rows of their own. Site parts such as templates and menus, and unpublished originals, are not counted. The content list shows them.
+
+Images with texts in the main language (alt text, caption, title or description):
+LANGUAGE  IMAGES  NEED TEXTS
+de             3           2
+--- stderr

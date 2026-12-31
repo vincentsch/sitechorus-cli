@@ -1,0 +1,53 @@
+$ sitechorus import polylang --confirm --wait --json
+--- stdout
+{
+  "counts": {
+    "editions_created": 0,
+    "groups_linked": 30,
+    "objects_assigned": 60
+  },
+  "error": {
+    "code": "sitechorus_import_failed",
+    "message": "Polylang's language of post 31 is missing.",
+    "step": "content"
+  },
+  "finished_at": "2026-11-07T09:00:00Z",
+  "id": "01JIMP00000000000000000005",
+  "next_step": {
+    "text": "Fix what the error names, then start the import again. Every step is safe to repeat."
+  },
+  "progress": {
+    "done": 60,
+    "total": 120
+  },
+  "report": null,
+  "skipped": [],
+  "source": "polylang",
+  "started_at": "2026-11-07T09:00:00Z",
+  "started_by": {
+    "channel": "api",
+    "user_id": 1
+  },
+  "status": "failed",
+  "step": "content",
+  "verification": {
+    "passed": null,
+    "problem_count": 0,
+    "problems": []
+  }
+}
+--- stderr
+{
+  "code": "sitechorus_import_failed",
+  "details": {
+    "import": "01JIMP00000000000000000005",
+    "reason": "failed",
+    "status": "failed",
+    "step": "content"
+  },
+  "error": "Polylang's language of post 31 is missing.",
+  "exit_code": 1,
+  "next_step": {
+    "text": "Fix what the error names, then start the import again. Every step is safe to repeat."
+  }
+}

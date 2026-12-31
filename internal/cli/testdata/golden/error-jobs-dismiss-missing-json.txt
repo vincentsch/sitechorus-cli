@@ -1,0 +1,18 @@
+$ sitechorus jobs dismiss 01JJ0B99999999999999999999 --json
+--- stdout
+--- stderr
+{
+  "code": "sitechorus_job_not_found",
+  "details": {
+    "job": "01JJ0B99999999999999999999"
+  },
+  "error": "There is no run with the ID \"01JJ0B99999999999999999999\".",
+  "exit_code": 5,
+  "next_step": {
+    "text": "List the runs and use one of their IDs.",
+    "cli": "sitechorus jobs list",
+    "docs": "https://www.sitechorus.com/docs/api/errors/#sitechorus_job_not_found"
+  },
+  "request_id": "01JREQ00000000000000000034",
+  "status": 404
+}

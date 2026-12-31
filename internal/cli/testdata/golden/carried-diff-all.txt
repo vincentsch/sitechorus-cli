@@ -1,0 +1,6 @@
+$ sitechorus diff 42
+--- stdout
+LANGUAGE  STATUS    CHANGED  ADDED  REMOVED  MOVED  OUTSIDE THE TEXTS  NEEDS A DECISION
+de        outdated        -      -        -      -                  4                 -
+es        missing         -      -        -      -                  -                 -
+empty     missing         -      -        -      -                  -                 -

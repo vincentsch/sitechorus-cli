@@ -1,0 +1,6 @@
+$ sitechorus editions delete de --dry-run
+--- stdout
+--- stderr
+Error: German still has content. Move it with reassign_to or remove it with delete_content.
+Next: Preview what moves, then pass reassign_to or delete_content.
+Run: sitechorus editions delete de --reassign-to en --dry-run

@@ -1,0 +1,17 @@
+$ sitechorus translate 42 --edition de --source wordpress-ai --again --confirm-estimate 01JJ0B00000000000000000006 --yes --json
+--- stdout
+--- stderr
+{
+  "code": "cli_usage",
+  "details": {
+    "estimate_id": "01JJ0B00000000000000000006",
+    "operation": "run"
+  },
+  "error": "Estimate 01JJ0B00000000000000000006 is for a run that does not translate again (operation \"run\"), so --again cannot start it. Nothing was started.",
+  "exit_code": 1,
+  "next_step": {
+    "text": "Make a new estimate with a dry run of the same command with --again, show it to the person, and confirm that one.",
+    "cli": "sitechorus translate 42 --edition de --source wordpress-ai --again --dry-run"
+  },
+  "request_id": "01JREQ00000000000000000037"
+}

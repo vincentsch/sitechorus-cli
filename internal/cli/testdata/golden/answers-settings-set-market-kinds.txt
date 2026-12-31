@@ -1,0 +1,4 @@
+$ sitechorus settings set market_page_taxonomies category
+--- stdout
+Kinds of archives that market languages show as market pages are now category (was none).
+--- stderr

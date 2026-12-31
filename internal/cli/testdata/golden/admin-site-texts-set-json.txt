@@ -1,0 +1,34 @@
+$ sitechorus site-texts set es --set blogname=Mi jardín --json
+--- stdout
+{
+  "action": "update_site_texts",
+  "changed": true,
+  "dry_run": false,
+  "edition": "es",
+  "fields": [
+    "blogname"
+  ],
+  "texts": [
+    {
+      "editions": {
+        "de": "Mein Garten",
+        "empty": null,
+        "es": "Mi jardín"
+      },
+      "key": "blogname",
+      "label": "Site title",
+      "main": "Fixture Site"
+    },
+    {
+      "editions": {
+        "de": "Notizen aus einem kleinen Garten",
+        "empty": null,
+        "es": null
+      },
+      "key": "blogdescription",
+      "label": "Tagline",
+      "main": "Notes from a small garden"
+    }
+  ]
+}
+--- stderr

@@ -1,0 +1,50 @@
+$ sitechorus editions show de-at --json
+--- stdout
+{
+  "address": {
+    "mode": "prefix",
+    "prefix": "at"
+  },
+  "auto_translate_new": {
+    "by": null,
+    "on": false,
+    "sentence": "New pages and posts in English are not translated into German (Austria) automatically.",
+    "since": null,
+    "source": null
+  },
+  "content_policy": "market_pages",
+  "content_policy_text": "German (Austria) shows the chosen kinds of German pages at its own address, with its own details, where it has no version of its own. Other pages and posts stay at their German address.",
+  "direction": "ltr",
+  "fallback_edition": "de",
+  "fallback_locale": null,
+  "flag": null,
+  "id": "de-at",
+  "language": "de-AT",
+  "locale": "de_AT",
+  "main": false,
+  "market": {
+    "country": "AT",
+    "currency": "EUR",
+    "data": {
+      "hotline": "+43 1 234 56 78",
+      "partner_tag": "at-2026"
+    },
+    "units": "metric"
+  },
+  "name": "German (Austria)",
+  "native_name": "Deutsch (Österreich)",
+  "order": 4,
+  "previous_addresses": [],
+  "state": "hidden",
+  "translator_lines": [
+    "The readers live in this country or region: Austria.",
+    "The readers use metric units.",
+    "Keep the original's measurements, and where the readers usually use other units, add the converted value in brackets, for example \"5 km (3.1 miles)\".",
+    "Never convert doses of medicine, lab values or nutrient amounts unless the site's instructions ask for it.",
+    "When the original states something that holds only in one country, such as a law, health insurance, a public office, a phone number or a price, say which country it applies to, and where it helps, add one short hint for readers elsewhere.",
+    "Write numbers, dates and times the way readers of the target language write them."
+  ],
+  "update_rule": "publish",
+  "update_rule_text": "When a translation source updates a page, the new text replaces the old one right away. Drafts stay drafts. The rule is for translation sources only: parts you send yourself, such as with sitechorus segments apply, and edits by hand are saved at once."
+}
+--- stderr

@@ -1,0 +1,22 @@
+$ sitechorus market-pages leave-out 12 --edition de-at --undo --json
+--- stdout
+{
+  "action": "market_page",
+  "changed": true,
+  "dry_run": false,
+  "edition": "de-at",
+  "left_untranslated_by": null,
+  "market_reason": null,
+  "object": {
+    "id": 12,
+    "kind": "post"
+  },
+  "shown": true,
+  "status": "market_page",
+  "summary": [
+    "/at/hallo-welt/ is a market page now."
+  ],
+  "taken_by": null,
+  "url": "http://fake-site.test/at/hallo-welt/"
+}
+--- stderr

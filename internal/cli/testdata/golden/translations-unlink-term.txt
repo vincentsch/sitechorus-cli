@@ -1,0 +1,4 @@
+$ sitechorus translations unlink term 8 --confirm
+--- stdout
+Took "Garten" out of its translations.
+--- stderr

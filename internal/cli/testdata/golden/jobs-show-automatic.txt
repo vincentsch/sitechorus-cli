@@ -1,0 +1,9 @@
+$ sitechorus jobs show 01JJ0B00000000000000000001
+--- stdout
+Run 01JJ0B00000000000000000001: Automatic translation: "Plum cake" into German with WordPress AI.
+State: done. 1 of 1 done. Created 2026-11-07 09:00 UTC.
+Used: 15 words.
+
+PAGE              LANGUAGE  RESULT  NOTE
+post "Plum cake"  German    done    Created post 100.
+--- stderr

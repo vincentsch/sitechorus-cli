@@ -1,0 +1,11 @@
+$ sitechorus conflicts list 40 --edition de
+--- stdout
+1 decision for the German version of post 40:
+
+blocks/3/p (changed in the original)
+  Original before: Give each plant one litre a day.
+  Original now:    Give each plant two litres a day.
+  Edited by hand:  Gib jeder Pflanze täglich einen guten Liter.
+
+Keep a hand edit with: sitechorus conflicts resolve 40 --edition de --part blocks/3/p --keep
+--- stderr

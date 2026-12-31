@@ -1,0 +1,4 @@
+$ sitechorus segments get 42 --edition de,es --out /work/roses-todo.json
+--- stdout
+Saved 3 parts for German and 4 parts for Spanish of "Pruning roses" to /work/roses-todo.json.
+--- stderr

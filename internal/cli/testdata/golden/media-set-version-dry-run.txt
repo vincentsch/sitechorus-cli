@@ -1,0 +1,6 @@
+$ sitechorus media set-version 71 --edition de --image 72 --dry-run
+--- stdout
+Dry run. The site would:
+Set "Compost heap" as the German version of the image "Garden tools". German pages then show it wherever "Garden tools" appears, with the texts of "Garden tools".
+--- stderr
+Nothing was changed.

@@ -1,0 +1,18 @@
+$ sitechorus content list --edition de-at --status any
+--- stdout
+ID  KIND  TYPE      TITLE                  EDITION  POST STATUS  STATUS
+12  post  post      Hello world            en       publish      market_page at http://fake-site.test/at/hallo-welt/
+14  post  page      Contact                en       publish      missing
+15  post  post      Garden notes           en       publish      missing
+20  post  page      Kontakt                de       publish      market_page at http://fake-site.test/at/kontakt/
+21  post  post      Plum cake              en       publish      missing
+22  post  post      Pflaumenkuchen         en       publish      missing
+23  post  post      Rye bread              en       publish      missing
+40  post  post      Watering tomatoes      en       publish      market_page at http://fake-site.test/at/tomaten-gie-en/
+42  post  post      Pruning roses          en       publish      market_page at http://fake-site.test/at/rosen-schneiden/
+44  post  post      Planting garlic        en       publish      market_page at http://fake-site.test/at/knoblauch-pflanzen/
+50  post  post      Complete garden guide  en       publish      missing
+5   term  category  Baking                 en       -            left_untranslated (its kind is not shown in the market)
+7   term  category  Garden                 en       -            missing
+8   term  category  Garten                 en       -            missing
+--- stderr

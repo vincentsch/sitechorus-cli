@@ -1,0 +1,4 @@
+$ sitechorus settings set keep_activity 2_years
+--- stdout
+Nothing to change: how long activity is kept is already 2 years.
+--- stderr

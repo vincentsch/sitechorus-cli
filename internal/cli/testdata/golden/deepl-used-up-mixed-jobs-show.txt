@@ -1,0 +1,11 @@
+$ sitechorus jobs show 01JJ0B00000000000000000003
+--- stdout
+Run 01JJ0B00000000000000000003: 2 posts into Spanish with DeepL.
+State: failed. 0 of 2 done, 2 failed. Created 2026-11-07 09:00 UTC.
+
+PAGE              LANGUAGE  RESULT  NOTE
+post "Plum cake"  Spanish   failed  Your DeepL plan has no characters left.
+post "Rye bread"  Spanish   failed  The translation did not keep the link markers in 1 part.
+
+Retry the failed items with: sitechorus jobs retry 01JJ0B00000000000000000003
+--- stderr

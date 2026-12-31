@@ -1,0 +1,6 @@
+$ sitechorus translate --edition de --status missing --type post --source deepl --dry-run
+--- stdout
+--- stderr
+Error: DeepL is not ready, so nothing was started.
+Next: Add your key in Translation sources.
+Run: sitechorus sources list

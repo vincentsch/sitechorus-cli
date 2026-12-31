@@ -1,0 +1,21 @@
+$ sitechorus translate 70 --kind media --edition de --source manual --json
+--- stdout
+--- stderr
+{
+  "code": "sitechorus_media_unsupported",
+  "details": {
+    "sources": [
+      "wordpress-ai",
+      "deepl",
+      "unspar"
+    ]
+  },
+  "error": "This source does not translate the texts of images.",
+  "exit_code": 1,
+  "next_step": {
+    "text": "Correct the request and send it again.",
+    "docs": "https://www.sitechorus.com/docs/api/errors/#sitechorus_media_unsupported"
+  },
+  "request_id": "01JREQ00000000000000000020",
+  "status": 409
+}

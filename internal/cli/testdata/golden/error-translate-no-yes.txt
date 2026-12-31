@@ -1,0 +1,7 @@
+$ sitechorus translate --edition de --status missing --type post --source wordpress-ai --no-prompt
+--- stdout
+--- stderr
+4 posts into German with WordPress AI: 4 posts, about 1,427 words. Runs with your key; WordPress AI does not report a price.
+Estimate 01JJ0B00000000000000000003 is valid for one hour.
+Error: Add --yes to confirm the estimate of 1,427 words. Nothing was started.
+Next: sitechorus translate --edition de --status missing --type post --source wordpress-ai --confirm-estimate 01JJ0B00000000000000000003 --yes

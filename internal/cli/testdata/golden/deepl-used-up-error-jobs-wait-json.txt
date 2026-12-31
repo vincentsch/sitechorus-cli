@@ -1,0 +1,192 @@
+$ sitechorus jobs wait 01JJ0B00000000000000000001 --quiet --json
+--- stdout
+{
+  "by": {
+    "automatic": null,
+    "channel": "api",
+    "client": "sitechorus-cli",
+    "connection": null,
+    "user": 1
+  },
+  "cancel_requested": false,
+  "confirm": null,
+  "cost": 0,
+  "cost_sentence": null,
+  "counts": {
+    "failed": 2
+  },
+  "created_at": "2026-11-07T09:00:00Z",
+  "creation_status": "publish",
+  "editions": [
+    "es"
+  ],
+  "error_code": null,
+  "estimate": {
+    "adapted_left_out": 0,
+    "allowance": {
+      "checked_at": "2026-11-07T09:00:00Z",
+      "left": 0,
+      "limit": 500000,
+      "unit": "characters",
+      "used": 500000
+    },
+    "characters": 164,
+    "cost": null,
+    "edited_by_hand": 0,
+    "existing": 0,
+    "expires_at": "2026-11-07T10:00:00Z",
+    "id": "01JJ0B00000000000000000001",
+    "include_edited": false,
+    "indirect_left_out": null,
+    "items": {
+      "create": 2,
+      "failed": 0,
+      "kept_for_decision": 0,
+      "left_outdated": 0,
+      "skipped": 0,
+      "total": 2,
+      "update": 0
+    },
+    "kept": 0,
+    "left_out": [],
+    "left_out_more": 0,
+    "media": 0,
+    "media_items": 0,
+    "note": null,
+    "operation": "run",
+    "outside_coverage": null,
+    "paid": true,
+    "post_types": {
+      "post": 2
+    },
+    "posts": 2,
+    "reused": null,
+    "segments": 8,
+    "sentence": "2 posts, 30 words, about 160 characters. DeepL counts characters against your plan. This run needs about 160 characters, but your DeepL plan has 0 left. DeepL stops translating when they run out.",
+    "skipped_unsupported": 0,
+    "strings": 0,
+    "taxonomies": {},
+    "terms": 0,
+    "title": "2 posts into Spanish with DeepL",
+    "unit": "characters",
+    "unpublished_left_out": 0,
+    "words": 30,
+    "work_editions": 1,
+    "work_objects": 2
+  },
+  "expires_at": null,
+  "finished_at": "2026-11-07T09:00:00Z",
+  "id": "01JJ0B00000000000000000001",
+  "include_edited": false,
+  "items": [
+    {
+      "action": "create",
+      "edition": "es",
+      "error": {
+        "code": "sitechorus_source_failed",
+        "details": {
+          "charged": "no",
+          "reason": "quota_exceeded",
+          "status": 456
+        },
+        "message": "Your DeepL plan has no characters left.",
+        "next_step": {
+          "docs": "https://www.sitechorus.com/docs/api/errors/#sitechorus_source_failed",
+          "text": "Retry the failed items when your plan has characters again, or change your plan in your DeepL account."
+        }
+      },
+      "id": "01JJ1T00000000000000000001",
+      "kept": 0,
+      "note": null,
+      "object": {
+        "id": 21,
+        "kind": "post"
+      },
+      "parts_kept": 0,
+      "parts_updated": 0,
+      "post": 21,
+      "reserved": 82,
+      "segments": 4,
+      "spent": 0,
+      "status": "failed",
+      "title": "Plum cake",
+      "translation": null,
+      "words": 15
+    },
+    {
+      "action": "create",
+      "edition": "es",
+      "error": {
+        "code": "sitechorus_source_failed",
+        "details": {
+          "charged": "no",
+          "reason": "quota_exceeded",
+          "status": 456
+        },
+        "message": "Your DeepL plan has no characters left.",
+        "next_step": {
+          "docs": "https://www.sitechorus.com/docs/api/errors/#sitechorus_source_failed",
+          "text": "Retry the failed items when your plan has characters again, or change your plan in your DeepL account."
+        }
+      },
+      "id": "01JJ1T00000000000000000002",
+      "kept": 0,
+      "note": null,
+      "object": {
+        "id": 23,
+        "kind": "post"
+      },
+      "parts_kept": 0,
+      "parts_updated": 0,
+      "post": 23,
+      "reserved": 82,
+      "segments": 4,
+      "spent": 0,
+      "status": "failed",
+      "title": "Rye bread",
+      "translation": null,
+      "words": 15
+    }
+  ],
+  "key": null,
+  "kind": "translate",
+  "operation": "run",
+  "paid": true,
+  "paused": null,
+  "progress": {
+    "done": 2,
+    "failed": 2,
+    "total": 2
+  },
+  "released": 0,
+  "reserved": 0,
+  "selection": {
+    "ids": [
+      21,
+      23
+    ]
+  },
+  "source": "deepl",
+  "spent": 0,
+  "started_at": "2026-11-07T09:00:00Z",
+  "status": "failed",
+  "summary": "0 of 2 done, 2 failed.",
+  "title": "2 posts into Spanish with DeepL",
+  "unit": "characters"
+}
+--- stderr
+{
+  "code": "cli_run_incomplete",
+  "details": {
+    "done": 2,
+    "job": "01JJ0B00000000000000000001",
+    "reason": "failed_items",
+    "status": "failed",
+    "total": 2
+  },
+  "error": "Run 01JJ0B00000000000000000001 ended with failed items: 0 of 2 done, 2 failed.",
+  "exit_code": 1,
+  "next_step": {
+    "text": "Retry the failed items when your plan has characters again, or change your plan in your DeepL account. Then run: sitechorus jobs retry 01JJ0B00000000000000000001"
+  }
+}

@@ -1,0 +1,6 @@
+$ sitechorus sources test deepl --dry-run
+--- stdout
+Dry run. The site would:
+Check that DeepL is ready, contacting its provider if it has one, and store the result.
+--- stderr
+Nothing was changed.

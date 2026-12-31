@@ -1,0 +1,9 @@
+$ sitechorus sync 44 --edition de --update --dry-run
+--- stdout
+Update of "Planting garlic" in German with WordPress AI: 1 post, about 5 words. Runs with your key; WordPress AI does not report a price.
+Update 1 translation; it keeps its publication state.
+Confirm the estimate with confirm_estimate to start the run.
+Estimate 01JJ0B00000000000000000011 is valid for one hour.
+Nothing was changed. To start exactly this run:
+  sitechorus sync 44 --edition de --update --confirm-estimate 01JJ0B00000000000000000011 --yes
+--- stderr

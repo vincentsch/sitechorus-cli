@@ -1,0 +1,9 @@
+$ sitechorus editions list
+--- stdout
+ID     LANGUAGE  NAME              STATE   MAIN  ORDER  MARKET
+en     en        English           live    *     0      -
+de     de        German            live          1      -
+es     es        Spanish           hidden        2      -
+empty  eo        Empty             hidden        3      -
+de-at  de-AT     German (Austria)  hidden        4      AT, EUR, metric units, 2 extra details (hotline, partner_tag)
+--- stderr

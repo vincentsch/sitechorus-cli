@@ -1,0 +1,60 @@
+$ sitechorus coverage --edition de --json
+--- stdout
+{
+  "by": "edition",
+  "counted": {
+    "post_types": [
+      "post",
+      "page"
+    ],
+    "sentence": "Counts published posts and pages, and categories and tags, in rows of their own. Site parts such as templates and menus, and unpublished originals, are not counted. The content list shows them.",
+    "taxonomies": [
+      "category",
+      "post_tag"
+    ]
+  },
+  "items": [
+    {
+      "conflicts": 1,
+      "draft": 1,
+      "edition": "de",
+      "kind": "post",
+      "left_untranslated": 0,
+      "market_pages": 0,
+      "missing": 5,
+      "needs_update": 9,
+      "outdated": 2,
+      "total": 10,
+      "type": null,
+      "unknown_baseline": 1,
+      "up_to_date": 1,
+      "words_outdated": 19,
+      "words_to_translate": 1899
+    },
+    {
+      "conflicts": 0,
+      "draft": 0,
+      "edition": "de",
+      "kind": "term",
+      "left_untranslated": 0,
+      "market_pages": 0,
+      "missing": 2,
+      "needs_update": 2,
+      "outdated": 0,
+      "total": 3,
+      "type": null,
+      "unknown_baseline": 0,
+      "up_to_date": 1,
+      "words_outdated": 0,
+      "words_to_translate": 0
+    }
+  ],
+  "media": [
+    {
+      "edition": "de",
+      "images": 3,
+      "missing": 2
+    }
+  ]
+}
+--- stderr

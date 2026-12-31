@@ -1,0 +1,7 @@
+$ sitechorus settings set translation_notes --edition de --readers VorarlbergVorarlbergVorarlbergVorarlbergVorarlbergVorarlbergVorarlberg
+--- stdout
+--- stderr
+Error: The site did not save the setting (1 problem):
+translation_notes.de.readers: Where the readers live can have at most 60 characters.
+Next: Fix the fields named in the error and send the setting again.
+Run: sitechorus settings get

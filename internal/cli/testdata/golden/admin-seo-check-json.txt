@@ -1,0 +1,17 @@
+$ sitechorus seo check --json
+--- stdout
+{
+  "checked_at": null,
+  "counts": {
+    "error": 0,
+    "notice": 0,
+    "warning": 0
+  },
+  "findings": null,
+  "next_step": null,
+  "progress": null,
+  "sentence": "SiteChorus has not checked this site yet.",
+  "started_at": null,
+  "status": "never"
+}
+--- stderr

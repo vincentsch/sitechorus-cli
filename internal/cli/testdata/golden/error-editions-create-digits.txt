@@ -1,0 +1,5 @@
+$ sitechorus editions create 123 --language fr --locale fr_FR --name French
+--- stdout
+--- stderr
+Error: The language ID must be lowercase letters and numbers with at least one letter, optionally joined by hyphens, at most 20 characters, for example "de" or "de-at". "all", "none" and "default" are reserved.
+Next: Correct the request and send it again.

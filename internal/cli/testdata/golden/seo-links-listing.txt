@@ -1,0 +1,11 @@
+$ sitechorus seo links --edition es
+--- stdout
+SiteChorus has not read the links of your pages yet, so these counts are not complete.
+LINKS                             FOUND SO FAR
+In all                                       -
+To pages in this language                    -
+To pages with a version in it                -
+To pages without a version in it             -
+To other addresses                           -
+Not checked yet                              -
+--- stderr

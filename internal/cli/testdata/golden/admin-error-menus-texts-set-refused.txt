@@ -1,0 +1,6 @@
+$ sitechorus menus texts set 5 --edition de --set 51.title=Start --set 804.title=
+--- stdout
+--- stderr
+Error: Item 51 is not an item of "Main menu (Deutsch)".
+items[1].title: Item 804 is a custom link, so it needs a label.
+Next: Correct the request and send it again.

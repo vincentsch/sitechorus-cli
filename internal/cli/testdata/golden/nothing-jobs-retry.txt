@@ -1,0 +1,5 @@
+$ sitechorus jobs retry 01JJ0B00000000000000000001
+--- stdout
+Nothing to retry: the failed items of run 01JJ0B00000000000000000001 need nothing more.
+No run was started.
+--- stderr

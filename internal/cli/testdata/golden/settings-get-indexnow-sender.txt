@@ -1,0 +1,7 @@
+$ sitechorus settings get indexnow
+--- stdout
+On. Rank Math already tells search engines about new and changed pages, translations included. SiteChorus leaves that to Rank Math and tells them only when a language goes live.
+Key file: http://fake-site.test/0f4d2c8e6a1b4f3c9e7d5a2b8c6e4f10.txt
+Another plugin that tells search engines: Rank Math
+Waiting to be sent: no pages, no launches
+--- stderr

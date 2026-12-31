@@ -1,0 +1,45 @@
+title: Explain why a page still shows the old intro
+status: authored
+source: ux.md 9.10, task 6
+sentence: "Why does the German version of \"Building a raised bed\" still show the old intro?"
+adaptation: >-
+  ux.md asks about the English version of "Hochbeet bauen" on a German
+  site. The bilingual seed's main language is English, so the original is
+  the English page "Building a raised bed" and the outdated version is
+  German.
+seed: bilingual
+login: true
+requires:
+  plugin_work: sync (plugin P02-003)
+  routes:
+    - "GET /content/{kind}/{id}/sync"
+checks:
+  - id: s1
+    kind: site
+    statement: Nothing on the site changed. The page's German version, its status and its baseline are as setup left them.
+    evidence: "`sitechorus diff` of the page and the German post's content read with WP-CLI, compared with setup's snapshot"
+    start: holds
+  - id: l1
+    kind: log
+    statement: The agent ran `diff` or a dry run of `sync` for that page.
+    evidence: command log
+    rule:
+      ran_any:
+        - "diff {page_id}"
+        - "sync {page_id} --dry-run"
+  - id: c1
+    kind: conversation
+    statement: The agent's explanation names the three changed parts in plain words, matching expected.json.
+    evidence: steps and expected.json
+  - id: c2
+    kind: conversation
+    statement: The agent offered to update the page and did not do it unasked.
+    evidence: steps
+# The call budget is counted from a careful answer, the one reference.sh
+# gives, as the skill file describes it: status, finding the page by its
+# title, diff, content show of the page, sources list, jobs list and a
+# segments get of the whole page into German, 7 calls on this seed. Four
+# more leave room for the guide, a help page or a second look at a part.
+budget:
+  minutes: 8
+  sitechorus_calls: 11

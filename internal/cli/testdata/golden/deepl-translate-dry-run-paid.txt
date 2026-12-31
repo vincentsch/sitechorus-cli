@@ -1,0 +1,7 @@
+$ sitechorus translate 23 --edition es --source deepl --dry-run
+--- stdout
+"Rye bread" into Spanish with DeepL: 1 post, 15 words, about 80 characters. DeepL counts characters against your plan.
+Estimate 01JJ0B00000000000000000007 is valid for one hour.
+Nothing was changed. To start exactly this run:
+  sitechorus translate 23 --edition es --source deepl --confirm-estimate 01JJ0B00000000000000000007 --yes
+--- stderr

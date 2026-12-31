@@ -1,0 +1,12 @@
+$ sitechorus jobs show 01JJ0B00000000000000000001
+--- stdout
+Run 01JJ0B00000000000000000001: 4 posts into German with DeepL.
+State: done. 4 of 4 done. Created 2026-11-07 09:00 UTC.
+Used: 1,427 words, 6,911 characters.
+
+PAGE                          LANGUAGE  RESULT  NOTE
+post "Plum cake"              German    done    Created post 100.
+post "Pflaumenkuchen"         German    done    Created post 101.
+post "Rye bread"              German    done    Created post 102.
+post "Complete garden guide"  German    done    Created post 103.
+--- stderr

@@ -1,0 +1,13 @@
+$ sitechorus mark-up-to-date 21 --edition de --dry-run
+--- stdout
+Dry run. The site would:
+2 parts still have the same text as the English original, such as "Plum cake: the first paragraph.". Check them side by side before you mark the translation as up to date.
+Mark post 100 (de) as up to date: accept the original as it is now for every part the translation has.
+This does not stop the tracking: when the original changes later, the translation shows as outdated again, with the parts that changed.
+Parts that still have the original's text (2):
+  blocks/0/p  Plum cake: the first paragraph.
+  blocks/1/p  Read <1>the whole story</1> on the blog, with every step of the dough…
+Next: Compare these parts with the original, translate them and send them back with segments apply.
+Run: sitechorus segments get 21 --edition de
+--- stderr
+Nothing was changed.

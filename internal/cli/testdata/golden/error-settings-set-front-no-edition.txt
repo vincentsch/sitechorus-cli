@@ -1,0 +1,5 @@
+$ sitechorus settings set bases --front artikel
+--- stdout
+--- stderr
+Error: --front needs --edition: the language whose address words change, such as `sitechorus settings set bases --edition de --front artikel`.
+Next: sitechorus settings set --help

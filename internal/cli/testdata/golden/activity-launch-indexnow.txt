@@ -1,0 +1,6 @@
+$ sitechorus activity --limit 1
+--- stdout
+TIME                  WHO         WHAT                                                                      OBJECT
+2026-11-07 09:00 UTC  SiteChorus  Told search engines about 1 page of Spanish, which went live (IndexNow).  es
+--- stderr
+More results: run again with --cursor YWN0aXZpdHk6MDFKQUNUMDAwMDAwMDAwMDAwMDAwMDAwMDY, or use --all.

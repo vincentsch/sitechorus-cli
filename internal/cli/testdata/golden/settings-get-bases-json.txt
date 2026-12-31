@@ -1,0 +1,12 @@
+$ sitechorus settings get bases --json
+--- stdout
+{
+  "de": {
+    "front": "artikel",
+    "search": "suche",
+    "taxonomies": {
+      "category": "kategorie"
+    }
+  }
+}
+--- stderr

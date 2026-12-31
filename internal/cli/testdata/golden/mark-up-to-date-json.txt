@@ -1,0 +1,177 @@
+$ sitechorus mark-up-to-date 12 --edition de --json
+--- stdout
+{
+  "action": "mark_up_to_date",
+  "changed": false,
+  "dry_run": false,
+  "edition": "de",
+  "needs_update": false,
+  "next_change": "This does not stop the tracking: when the original changes later, the translation shows as outdated again, with the parts that changed.",
+  "recorded": {
+    "baseline": "01JBASE0000000000000000013",
+    "original_modified_at": "2026-10-01T09:00:00Z",
+    "original_revision": null,
+    "source_fingerprint": "sha256:46bec812b4037afc88f97513a0e684773c05a30906cd40ea2fa5ee5a8466faa6"
+  },
+  "same_as_original": {
+    "count": 0,
+    "parts": []
+  },
+  "source_id": 12,
+  "status": "up_to_date",
+  "summary": [
+    "Marked post 13 (de) as up to date: it now counts as matching the original as it is, for every part. Its text did not change.",
+    "This does not stop the tracking: when the original changes later, the translation shows as outdated again, with the parts that changed."
+  ],
+  "translation": {
+    "baseline": {
+      "by": {
+        "channel": "api",
+        "user": 1
+      },
+      "created_at": "2026-11-02T08:00:00Z",
+      "id": "01JBASE0000000000000000013",
+      "source": "manual"
+    },
+    "edition": "de",
+    "equivalents": {},
+    "group": "01JGR0VP000000000000000001",
+    "id": 13,
+    "kind": "post",
+    "links": {
+      "admin": "http://fake-site.test/wp-admin/post.php?post=13\u0026action=edit",
+      "api": "http://fake-site.test/wp-json/sitechorus/v1/content/post/13",
+      "view": "http://fake-site.test/?p=13"
+    },
+    "members": {
+      "de": {
+        "auto_update_queued": false,
+        "changed_parts": null,
+        "conflicts": 0,
+        "editable": true,
+        "id": 13,
+        "left_untranslated_by": null,
+        "market_reason": null,
+        "needs_update": false,
+        "origin": "human",
+        "post_status": "publish",
+        "role": "translation",
+        "source": null,
+        "status": "up_to_date",
+        "taken_by": null,
+        "title": "Hallo Welt",
+        "translating": false,
+        "url": null,
+        "view": "http://fake-site.test/?p=13"
+      },
+      "empty": {
+        "auto_update_queued": false,
+        "changed_parts": null,
+        "conflicts": 0,
+        "editable": false,
+        "id": null,
+        "left_untranslated_by": null,
+        "market_reason": null,
+        "needs_update": false,
+        "origin": null,
+        "post_status": null,
+        "role": null,
+        "source": null,
+        "status": "missing",
+        "taken_by": null,
+        "title": null,
+        "translating": false,
+        "url": null,
+        "view": null
+      },
+      "en": {
+        "auto_update_queued": false,
+        "changed_parts": null,
+        "conflicts": 0,
+        "editable": true,
+        "id": 12,
+        "left_untranslated_by": null,
+        "market_reason": null,
+        "needs_update": false,
+        "origin": null,
+        "post_status": "publish",
+        "role": "original",
+        "source": null,
+        "status": null,
+        "taken_by": null,
+        "title": "Hello world",
+        "translating": false,
+        "url": null,
+        "view": "http://fake-site.test/?p=12"
+      },
+      "es": {
+        "auto_update_queued": false,
+        "changed_parts": null,
+        "conflicts": 0,
+        "editable": false,
+        "id": null,
+        "left_untranslated_by": null,
+        "market_reason": null,
+        "needs_update": false,
+        "origin": null,
+        "post_status": null,
+        "role": null,
+        "source": null,
+        "status": "missing",
+        "taken_by": null,
+        "title": null,
+        "translating": false,
+        "url": null,
+        "view": null
+      }
+    },
+    "modified_at": "2026-10-02T09:00:00Z",
+    "origin": "human",
+    "post_status": "publish",
+    "role": "translation",
+    "source_id": 12,
+    "status": "up_to_date",
+    "title": "Hallo Welt",
+    "translations": {
+      "empty": {
+        "changed_parts": null,
+        "conflicts": 0,
+        "id": null,
+        "left_untranslated_by": null,
+        "market_reason": null,
+        "needs_update": false,
+        "role": null,
+        "status": "missing",
+        "taken_by": null,
+        "url": null
+      },
+      "en": {
+        "changed_parts": null,
+        "conflicts": 0,
+        "id": 12,
+        "left_untranslated_by": null,
+        "market_reason": null,
+        "needs_update": false,
+        "role": "original",
+        "status": null,
+        "taken_by": null,
+        "url": null
+      },
+      "es": {
+        "changed_parts": null,
+        "conflicts": 0,
+        "id": null,
+        "left_untranslated_by": null,
+        "market_reason": null,
+        "needs_update": false,
+        "role": null,
+        "status": "missing",
+        "taken_by": null,
+        "url": null
+      }
+    },
+    "type": "post",
+    "words": 113
+  }
+}
+--- stderr

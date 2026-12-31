@@ -1,0 +1,9 @@
+$ sitechorus segments apply 14 --edition es --file /tmp/list.json
+--- stdout
+Applied 2 parts.
+Rejected 1 part; see rejected for why.
+Status: outdated.
+Not applied: title (sitechorus_source_changed). The original part title changed since you fetched it.
+  Next: sitechorus segments get 14 --edition es --only changed --json
+--- stderr
+Left out slug: it is only set when the translation is created, and it exists now.

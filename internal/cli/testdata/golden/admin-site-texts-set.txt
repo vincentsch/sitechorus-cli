@@ -1,0 +1,4 @@
+$ sitechorus site-texts set de --set blogname=Mein Garten --set blogdescription=Notizen aus einem kleinen Garten
+--- stdout
+Saved 2 site texts in de: blogdescription and blogname.
+--- stderr

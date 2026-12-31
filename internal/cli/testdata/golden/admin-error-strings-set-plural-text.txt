@@ -1,0 +1,6 @@
+$ sitechorus strings set 105 --edition de --text %s Kommentar
+--- stdout
+--- stderr
+Error: "%s comment" has plural forms, so its translation needs plural with 2 texts in German, one for each form, instead of text.
+Next: Give one text per plural form.
+Run: sitechorus strings set 105 --edition de --plural "<text>" --plural "<text>"

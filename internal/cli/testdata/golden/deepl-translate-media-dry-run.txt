@@ -1,0 +1,8 @@
+$ sitechorus translate --kind media --edition es --status missing --source deepl --dry-run
+--- stdout
+The texts of 3 images into Spanish with DeepL: 3 images, 23 words, about 120 characters. DeepL counts characters against your plan. Your DeepL plan has 480,000 characters left.
+Of these, about 23 words are in the texts of 3 images, which coverage does not count.
+Estimate 01JJ0B00000000000000000005 is valid for one hour.
+Nothing was changed. To start exactly this run:
+  sitechorus translate --edition es --kind media --status missing --source deepl --confirm-estimate 01JJ0B00000000000000000005 --yes
+--- stderr

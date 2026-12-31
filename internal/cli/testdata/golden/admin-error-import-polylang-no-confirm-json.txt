@@ -1,0 +1,101 @@
+$ sitechorus import polylang --json
+--- stdout
+--- stderr
+{
+  "code": "cli_confirmation_required",
+  "details": {
+    "dry_run": {
+      "dry_run": true,
+      "report": {
+        "blocking": [],
+        "changes": [
+          "Polylang will be switched off first. Its data stays."
+        ],
+        "content": {
+          "totals": {
+            "groups": 48,
+            "posts": 96,
+            "terms": 24
+          },
+          "types": []
+        },
+        "going_back": "To go back, deactivate SiteChorus and activate Polylang again.",
+        "languages": [
+          {
+            "action": "reuse",
+            "address": "/",
+            "code": "en",
+            "edition": {
+              "address": {
+                "mode": "root"
+              },
+              "address_text": "/",
+              "content_policy": "hide",
+              "id": "en",
+              "language": "en",
+              "name": "English",
+              "state": "live"
+            },
+            "locale": "en_US",
+            "main": true,
+            "name": "English",
+            "state": "live"
+          },
+          {
+            "action": "reuse",
+            "address": "/de/",
+            "code": "de",
+            "edition": {
+              "address": {
+                "mode": "prefix",
+                "prefix": "de"
+              },
+              "address_text": "/de/",
+              "content_policy": "hide",
+              "id": "de",
+              "language": "de",
+              "name": "German",
+              "state": "live"
+            },
+            "locale": "de_DE",
+            "main": false,
+            "name": "Deutsch",
+            "state": "live"
+          }
+        ],
+        "media": {
+          "extra_files": 0,
+          "files": 0,
+          "texts": 0
+        },
+        "menus": [],
+        "not_taken_over": [],
+        "nothing_to_import": false,
+        "outside_changes": [],
+        "polylang_active": true,
+        "skipped": [],
+        "source": "polylang",
+        "stays_the_same": [
+          "Every page and post keeps its address and ID."
+        ],
+        "strings": {
+          "catalogue": 0,
+          "catalogue_kept": 0,
+          "site_texts": 2,
+          "site_texts_kept": 0
+        }
+      },
+      "summary": [
+        "Polylang will be switched off first. Its data stays.",
+        "Import 2 languages, 96 posts and 24 terms, and link 48 translation groups.",
+        "Every page and post keeps its address and ID."
+      ]
+    }
+  },
+  "error": "Importing from Polylang needs --confirm when sitechorus cannot ask. Nothing was imported.",
+  "exit_code": 1,
+  "next_step": {
+    "text": "Show the dry run to the person. If they agree, run the import.",
+    "cli": "sitechorus import polylang --confirm"
+  }
+}

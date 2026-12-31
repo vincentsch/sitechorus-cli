@@ -1,0 +1,32 @@
+$ sitechorus menus texts set 8 --edition de --set 803.title=Laden --set 803.attr_title=Unser Gartenladen --json
+--- stdout
+{
+  "action": "update_menu_texts",
+  "changed": true,
+  "dry_run": false,
+  "menu": {
+    "edition": "de",
+    "id": 8,
+    "items": 5,
+    "locations": [],
+    "name": "Main menu (Deutsch)",
+    "of": 5,
+    "untranslated": [
+      {
+        "field": "title",
+        "item": 804,
+        "text": "Book a visit"
+      },
+      {
+        "field": "description",
+        "item": 804,
+        "text": "Visit the garden on Saturdays"
+      }
+    ],
+    "versions": null
+  },
+  "summary": [
+    "Changed 2 texts of the German version of \"Main menu\"."
+  ]
+}
+--- stderr

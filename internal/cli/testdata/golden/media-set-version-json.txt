@@ -1,0 +1,37 @@
+$ sitechorus media set-version 70 --edition es --image 72 --json
+--- stdout
+{
+  "action": "set_media_version",
+  "changed": true,
+  "dry_run": false,
+  "summary": [
+    "Set \"Compost heap\" as the Spanish version of the image \"Raised bed in spring\". Spanish pages now show it wherever \"Raised bed in spring\" appears, with the texts of \"Raised bed in spring\"."
+  ],
+  "versions": {
+    "id": 70,
+    "sentence": "German pages show \"Raised bed (German)\" instead of this image. Spanish pages show \"Compost heap\" instead of this image. Pages in the other languages show this image.",
+    "title": "Raised bed in spring",
+    "version_of": [],
+    "versions": [
+      {
+        "edition": "de",
+        "image": {
+          "edit_url": "https://example.test/wp-admin/post.php?post=73\u0026action=edit",
+          "id": 73,
+          "title": "Raised bed (German)",
+          "url": "https://example.test/wp-content/uploads/hochbeet.png"
+        }
+      },
+      {
+        "edition": "es",
+        "image": {
+          "edit_url": "https://example.test/wp-admin/post.php?post=72\u0026action=edit",
+          "id": 72,
+          "title": "Compost heap",
+          "url": "https://example.test/wp-content/uploads/compost.jpg"
+        }
+      }
+    ]
+  }
+}
+--- stderr

@@ -1,0 +1,20 @@
+$ sitechorus seo check-again --json
+--- stdout
+{
+  "action": "check_seo",
+  "changed": false,
+  "checked_at": null,
+  "counts": {
+    "error": 0,
+    "notice": 0,
+    "warning": 0
+  },
+  "dry_run": false,
+  "findings": null,
+  "next_step": null,
+  "progress": null,
+  "sentence": "Checking your pages…",
+  "started_at": "2026-11-07T09:00:00Z",
+  "status": "queued"
+}
+--- stderr

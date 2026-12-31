@@ -1,0 +1,62 @@
+$ sitechorus translations add 21 --edition es --source manual --dry-run --json
+--- stdout
+{
+  "action": "start_run",
+  "changed": true,
+  "cost": null,
+  "dry_run": true,
+  "estimate": {
+    "adapted_left_out": 0,
+    "allowance": null,
+    "characters": null,
+    "cost": null,
+    "edited_by_hand": 0,
+    "existing": 0,
+    "expires_at": null,
+    "id": null,
+    "include_edited": false,
+    "indirect_left_out": null,
+    "items": {
+      "create": 1,
+      "failed": 0,
+      "kept_for_decision": 0,
+      "left_outdated": 0,
+      "skipped": 0,
+      "total": 1,
+      "update": 0
+    },
+    "kept": 0,
+    "left_out": [],
+    "left_out_more": 0,
+    "media": 0,
+    "media_items": 0,
+    "note": null,
+    "operation": "run",
+    "outside_coverage": null,
+    "paid": false,
+    "post_types": {
+      "post": 1
+    },
+    "posts": 1,
+    "reused": null,
+    "segments": 4,
+    "sentence": "1 post, about 15 words. Nothing is sent anywhere.",
+    "skipped_unsupported": 0,
+    "strings": 0,
+    "taxonomies": {},
+    "terms": 0,
+    "title": "\"Plum cake\" into Spanish by hand",
+    "unit": "words",
+    "unpublished_left_out": 0,
+    "words": 15,
+    "work_editions": 1,
+    "work_objects": 1
+  },
+  "job": null,
+  "reserved": 0,
+  "summary": [
+    "1 post, about 15 words. Nothing is sent anywhere.",
+    "Create 1 draft translation."
+  ]
+}
+--- stderr

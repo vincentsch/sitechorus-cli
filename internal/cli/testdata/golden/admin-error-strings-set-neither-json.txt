@@ -1,0 +1,12 @@
+$ sitechorus strings set 105 --edition de --json
+--- stdout
+--- stderr
+{
+  "code": "cli_usage",
+  "error": "Give the translated text with --text, or with --plural once per plural form for a text with plural forms.",
+  "exit_code": 1,
+  "next_step": {
+    "text": "See the command's flags and examples.",
+    "cli": "sitechorus strings set --help"
+  }
+}

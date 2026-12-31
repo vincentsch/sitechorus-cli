@@ -1,0 +1,5 @@
+$ sitechorus segments get 42 --edition de --only changed --out roses.json
+--- stdout
+Saved 0 parts of "Pruning roses" for German to roses.json.
+The file also holds what an update carries over without a text: 4 changes outside the texts.
+Nothing has to be translated for this update, so it costs nothing. Send the file back as it is with: sitechorus segments apply 42 --edition de --file roses.json

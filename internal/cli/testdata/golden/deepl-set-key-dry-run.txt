@@ -1,0 +1,5 @@
+$ sitechorus sources set deepl --secret api_key --dry-run < deepl-key.txt
+--- stdout
+Would save the DeepL key ending in 3f9a.
+--- stderr
+Nothing was changed.

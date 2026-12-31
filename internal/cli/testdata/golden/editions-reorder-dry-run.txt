@@ -1,0 +1,6 @@
+$ sitechorus editions reorder en fr de es it empty --dry-run
+--- stdout
+Dry run. The site would:
+Show the languages in this order: English, French (France), German, Spanish, Italian, Empty.
+--- stderr
+Nothing was changed.

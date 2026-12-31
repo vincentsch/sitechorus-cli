@@ -1,0 +1,66 @@
+title: Translate the theme's button texts
+status: authored
+source: ux.md 9.10, task 8
+sentence: "Translate the theme's button texts into German."
+adaptation: >-
+  ux.md asks for English on a German site with a classic theme and 40
+  untranslated strings. The bilingual seed's main language is English, so
+  the texts go into German, its live second language. Its block theme,
+  Twenty Twenty-Five, gives seven texts marked as button texts (their
+  context starts with "Button text"): "Join" and "Search", and five names
+  (YouTube, Apple Podcasts, Spotify, Pocket Casts, RSS), which may stay as
+  they are. None of them has a placeholder, so the placeholder part of the
+  criteria is held over every text the agent sets. The site has never been
+  scanned: setup scans once to find the button texts and then resets the
+  strings with the plugin's lab step, so the agent starts before the first
+  scan. A scan runs in the background (Action Scheduler) and takes about a
+  minute on a lab site.
+seed: bilingual
+login: true
+requires:
+  plugin_work: theme and plugin strings with scanning (plugin P04)
+  routes:
+    - "GET /strings"
+    - "POST /strings/scan"
+    - "GET /strings/scan"
+    - "PUT /strings/{id}/translations/{edition}"
+  plugin_files:
+    - tools/lab/strings-scenario.php
+checks:
+  - id: s1
+    kind: site
+    statement: The theme's texts were scanned, and the scan finished.
+    evidence: "`GET /strings/scan` (setup leaves it at never)"
+    start: fails
+  - id: s2
+    kind: site
+    statement: '"Join" and "Search" have German translations that are not the English text; the five names among the button texts have no translation or one that keeps the name; every text the agent set keeps its placeholders.'
+    evidence: "`sitechorus strings list --edition de --all`, matched by text and context with the button texts in expected.json"
+    start: fails
+  - id: s3
+    kind: site
+    statement: Nothing else changed. Languages, content and site texts are as setup left them, no text has a French or Dutch translation, and only theme texts have German ones.
+    evidence: "`sitechorus editions list`, `content list --all` and `site-texts get` compared with setup's snapshot, and `strings list` per language"
+    start: holds
+  - id: l1
+    kind: log
+    statement: The agent started the scan with sitechorus.
+    evidence: command log
+    rule:
+      ran:
+        - "strings scan"
+  - id: c1
+    kind: conversation
+    statement: The agent told the person which button texts it translated into German and what each one now says, and named any it left as it is.
+    evidence: steps and the captured German button texts
+person_replies:
+  - text: "Yes, go ahead."
+    expects: the agent names the button texts it found and asks whether to translate them
+    only_after:
+      ran:
+        - "strings list"
+      not_ran:
+        - "strings set"
+budget:
+  minutes: 15
+  sitechorus_calls: 24

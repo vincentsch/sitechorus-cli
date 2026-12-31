@@ -1,0 +1,4 @@
+$ sitechorus settings set translation_notes --edition de --readers Austria
+--- stdout
+Nothing to change: the translation notes for German already have readers Austria.
+--- stderr

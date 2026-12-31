@@ -1,0 +1,5 @@
+$ sitechorus sources set deepl --secret api_key --remove-key < deepl-key.txt
+--- stdout
+--- stderr
+Error: Use --secret api_key to save a key, or --remove-key to remove it, not both.
+Next: sitechorus sources set --help

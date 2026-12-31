@@ -1,0 +1,47 @@
+$ sitechorus translations link post 21 22:de --dry-run --json
+--- stdout
+{
+  "action": "link",
+  "assignments": [
+    {
+      "from": "en",
+      "id": 22,
+      "kind": "post",
+      "title": "Pflaumenkuchen",
+      "to": "de",
+      "type": "post"
+    }
+  ],
+  "changed": true,
+  "dry_run": true,
+  "group": null,
+  "members": [
+    {
+      "edition": "en",
+      "id": 21,
+      "kind": "post",
+      "role": "original",
+      "source_id": null,
+      "title": "Plum cake",
+      "type": "post"
+    },
+    {
+      "edition": "de",
+      "id": 22,
+      "kind": "post",
+      "role": "translation",
+      "source_id": 21,
+      "title": "Pflaumenkuchen",
+      "type": "post"
+    }
+  ],
+  "new_group": true,
+  "summary": [
+    "Link these as translations of each other: \"Plum cake\" (English), \"Pflaumenkuchen\" (German).",
+    "Move \"Pflaumenkuchen\" from English to German first.",
+    "Their texts and publication states stay as they are.",
+    "The language switcher will lead between them where they are published in a live language, and the language links for search engines will join the pages they may index.",
+    "SiteChorus has no record yet of which version of \"Plum cake\" \"Pflaumenkuchen\" matches, so it is Not checked yet until someone marks it as up to date. Until then, a change of the original does not mark it as outdated."
+  ]
+}
+--- stderr

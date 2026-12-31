@@ -1,0 +1,66 @@
+$ sitechorus diff 40 --edition de --json
+--- stdout
+{
+  "baseline": {
+    "by": {
+      "channel": "api",
+      "user": 1
+    },
+    "created_at": "2026-10-20T09:00:00Z",
+    "id": "01JBASE0000000000000000041",
+    "source": "agent"
+  },
+  "change_set": {
+    "added": [
+      {
+        "after": "Mulch keeps the soil moist.",
+        "before": null,
+        "key": "blocks/4/p",
+        "kind": "paragraph",
+        "target": null
+      }
+    ],
+    "changed": [
+      {
+        "after": "Water \u003c1\u003ein the morning\u003c/1\u003e, before the sun is high.",
+        "before": "Water \u003c1\u003eearly\u003c/1\u003e, before the sun is high.",
+        "key": "blocks/1/p",
+        "kind": "paragraph",
+        "target": "blocks/1/p"
+      }
+    ],
+    "markup": [],
+    "moved": [],
+    "removed": [
+      {
+        "after": null,
+        "before": "Remove yellow leaves.",
+        "key": "blocks/9/p",
+        "kind": "paragraph",
+        "target": "blocks/9/p"
+      }
+    ]
+  },
+  "conflicts": [
+    {
+      "after": "Give each plant two litres a day.",
+      "before": "Give each plant one litre a day.",
+      "key": "blocks/3/p",
+      "kind": "paragraph",
+      "lock": "edited",
+      "locked_at": "2026-10-20T10:00:00Z",
+      "reason": "changed",
+      "target": "blocks/3/p",
+      "translation": "Gib jeder Pflanze täglich einen guten Liter."
+    }
+  ],
+  "diff": "--- accepted\n+++ current\n@@ blocks/1/p @@\n-Water \u003c1\u003eearly\u003c/1\u003e, before the sun is high.\n+Water \u003c1\u003ein the morning\u003c/1\u003e, before the sun is high.\n@@ blocks/3/p @@\n-Give each plant one litre a day.\n+Give each plant two litres a day.\n@@ blocks/4/p (added) @@\n+Mulch keeps the soil moist.\n@@ blocks/9/p (removed) @@\n-Remove yellow leaves.\n",
+  "edition": "de",
+  "needs_update": true,
+  "pending_update": null,
+  "source_id": 40,
+  "status": "outdated",
+  "translation_id": 41,
+  "words_to_translate": 21
+}
+--- stderr

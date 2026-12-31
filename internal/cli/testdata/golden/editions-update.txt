@@ -1,0 +1,4 @@
+$ sitechorus editions update fr --name French (France) --fallback-edition en
+--- stdout
+Updated French (France) (fr): name, fallback edition.
+--- stderr

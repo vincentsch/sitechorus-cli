@@ -1,0 +1,4 @@
+$ sitechorus settings get bases_active
+--- stdout
+yes
+--- stderr

@@ -1,0 +1,15 @@
+$ sitechorus activity
+--- stdout
+TIME                  WHO                         WHAT                                                   OBJECT
+2026-11-07 09:00 UTC  user 1 with sitechorus-cli  Changed other settings.                                -
+2026-11-07 09:00 UTC  user 1 with sitechorus-cli  Changed how to translate.                              -
+2026-11-07 09:00 UTC  user 1 with sitechorus-cli  Changed the glossary.                                  -
+2026-11-07 09:00 UTC  user 1 with sitechorus-cli  Changed which custom fields are translated.            -
+2026-11-07 09:00 UTC  user 1 with sitechorus-cli  Changed which custom fields are translated.            -
+2026-11-07 09:00 UTC  user 1 with sitechorus-cli  Changed whether deleting SiteChorus deletes its data.  -
+2026-11-07 09:00 UTC  user 1 with sitechorus-cli  Changed which content is translated.                   -
+2026-11-07 09:00 UTC  user 1 with sitechorus-cli  Changed which content is translated.                   -
+2026-11-02 08:00 UTC  user 1 with sitechorus-cli  Copied "Hello world" into German as a draft.           post 13 (de)
+2026-11-01 10:00 UTC  user 1 in wp-admin          Made German live.                                      de
+2026-11-01 09:00 UTC  user 1 in wp-admin          Added German, hidden at /de/.                          de
+--- stderr

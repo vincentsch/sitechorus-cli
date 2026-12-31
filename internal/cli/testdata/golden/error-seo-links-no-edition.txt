@@ -1,0 +1,5 @@
+$ sitechorus seo links
+--- stdout
+--- stderr
+Error: Name the language with --edition, such as --edition de.
+Next: sitechorus seo links --help

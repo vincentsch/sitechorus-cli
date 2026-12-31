@@ -1,0 +1,8 @@
+$ sitechorus login http://fake-site.test --no-browser --json
+--- stdout
+--- stderr
+{
+  "code": "cli_login_exists",
+  "error": "You are already logged in to http://fake-site.test (saved as fake-site-test). Run again with --force to replace the login.",
+  "exit_code": 1
+}

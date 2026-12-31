@@ -1,0 +1,7 @@
+$ sitechorus set-role 13 adaptation --dry-run
+--- stdout
+Dry run. The site would:
+Make the German version of "Hello world" an adapted version.
+Runs would no longer update it.
+--- stderr
+Nothing was changed.

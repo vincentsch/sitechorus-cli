@@ -1,0 +1,6 @@
+$ sitechorus settings set glossary --file <dir>/glossary.json --dry-run
+--- stdout
+Replace the glossary: 2 terms (was 1).
+From now on, German and Spanish pages would be translated with the new instructions, and SiteChorus would offer to translate the 3 German pages again.
+--- stderr
+Nothing was changed.

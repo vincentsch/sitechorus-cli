@@ -1,0 +1,8 @@
+$ sitechorus translate --kind media --edition de --status missing --source wordpress-ai --dry-run
+--- stdout
+The texts of 2 images into German with WordPress AI: 2 images, about 13 words. Runs with your key; WordPress AI does not report a price.
+Of these, about 13 words are in the texts of 2 images, which coverage does not count.
+Estimate 01JJ0B00000000000000000001 is valid for one hour.
+Nothing was changed. To start exactly this run:
+  sitechorus translate --edition de --kind media --status missing --source wordpress-ai --confirm-estimate 01JJ0B00000000000000000001 --yes
+--- stderr

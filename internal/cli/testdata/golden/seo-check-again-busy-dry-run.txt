@@ -1,0 +1,6 @@
+$ sitechorus seo check-again --dry-run
+--- stdout
+Dry run. The site would:
+A check is already running.
+--- stderr
+Nothing was changed.

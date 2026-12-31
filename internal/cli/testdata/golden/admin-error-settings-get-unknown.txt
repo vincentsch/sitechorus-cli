@@ -1,0 +1,6 @@
+$ sitechorus settings get colour
+--- stdout
+--- stderr
+Error: The settings have no field called "colour".
+Next: See the settings this site has.
+Run: sitechorus settings get

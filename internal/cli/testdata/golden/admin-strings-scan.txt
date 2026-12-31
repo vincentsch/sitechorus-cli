@@ -1,0 +1,6 @@
+$ sitechorus strings scan
+--- stdout
+Started a scan of the theme and plugin texts. It runs in the background.
+Reading texts from Fixture theme and 1 plugin…
+See the texts with: sitechorus strings list (it says while the scan still runs)
+--- stderr

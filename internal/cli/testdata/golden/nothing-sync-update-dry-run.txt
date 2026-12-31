@@ -1,0 +1,5 @@
+$ sitechorus sync 42 --edition de --update --source wordpress-ai --dry-run
+--- stdout
+"Pruning roses" into German with WordPress AI: Already up to date.
+Nothing was changed.
+--- stderr

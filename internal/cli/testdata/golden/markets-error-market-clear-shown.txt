@@ -1,0 +1,6 @@
+$ sitechorus editions market clear de-at
+--- stdout
+--- stderr
+Error: German (Austria) shows market pages, which need market details. Choose another option under "When a page is not translated" first.
+Next: Choose another content policy first: fallback shows the original where a page has no version, hide leaves the page out.
+Run: sitechorus editions update de-at --content-policy fallback

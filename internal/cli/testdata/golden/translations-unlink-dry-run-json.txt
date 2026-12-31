@@ -1,0 +1,29 @@
+$ sitechorus translations unlink post 22 --dry-run --json
+--- stdout
+{
+  "action": "unlink",
+  "changed": true,
+  "cleared": [
+    {
+      "id": 22,
+      "kind": "post"
+    },
+    {
+      "id": 21,
+      "kind": "post"
+    }
+  ],
+  "dissolved": true,
+  "dry_run": true,
+  "group": "01JGR0VP000000000000000101",
+  "object": {
+    "id": 22,
+    "kind": "post"
+  },
+  "original": null,
+  "summary": [
+    "Take \"Pflaumenkuchen\" out of its translations."
+  ],
+  "updates": []
+}
+--- stderr

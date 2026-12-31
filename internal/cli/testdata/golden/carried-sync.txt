@@ -1,0 +1,7 @@
+$ sitechorus sync 42 --edition de --update --wait
+--- stdout
+Update of "Pruning roses" in German: 1 of 1 done.
+--- stderr
+Update of "Pruning roses" in German: 1 post. None of the texts changed, so nothing has to be translated and it costs nothing.
+Started run 01JJ0B00000000000000000003: Update of "Pruning roses" in German.
+Update of "Pruning roses" in German… 1 of 1 done

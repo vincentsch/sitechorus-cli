@@ -1,0 +1,19 @@
+$ sitechorus menus texts set 6 --edition es --set 72.title=Privacidad --json
+--- stdout
+--- stderr
+{
+  "code": "sitechorus_menu_version_not_found",
+  "details": {
+    "edition": "es",
+    "menu": 6
+  },
+  "error": "\"Footer\" has no version in Spanish.",
+  "exit_code": 5,
+  "next_step": {
+    "text": "Make the menu's version in that language first, or name a menu that has one.",
+    "cli": "sitechorus menus list",
+    "docs": "https://www.sitechorus.com/docs/api/errors/#sitechorus_menu_version_not_found"
+  },
+  "request_id": "01JREQ00000000000000000123",
+  "status": 404
+}

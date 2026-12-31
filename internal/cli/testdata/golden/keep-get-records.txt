@@ -1,0 +1,4 @@
+$ sitechorus settings get keep_old_change_records
+--- stdout
+1 year. The current record of each translation is always kept.
+--- stderr

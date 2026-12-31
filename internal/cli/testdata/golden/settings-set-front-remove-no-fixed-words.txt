@@ -1,0 +1,4 @@
+$ sitechorus settings set bases --edition de --front 
+--- stdout
+Removed the front of German's addresses (was "thema"). No address moved: the site's permalink structure starts with no fixed words, so a front has no effect for now.
+--- stderr

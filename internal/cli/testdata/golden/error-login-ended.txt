@@ -1,0 +1,5 @@
+$ sitechorus whoami --site three
+--- stdout
+--- stderr
+Error: Your login to http://other-fake-site.test has ended. Run `sitechorus login http://other-fake-site.test`.
+Next: sitechorus login http://other-fake-site.test --no-browser

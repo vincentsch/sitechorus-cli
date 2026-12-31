@@ -1,0 +1,9 @@
+$ sitechorus conflicts resolve 40 --edition de --part blocks/3/p --take --source unspar --dry-run
+--- stdout
+A new translation of one part into German with UnSpar: 1 post, about 7 words. UnSpar counts 7 words: 1 credit of your 30.
+Update 1 translation; it keeps its publication state.
+Confirm the estimate with confirm_estimate to start the run.
+Estimate 01JJ0B00000000000000000013 is valid for one hour.
+Nothing was changed. To start exactly this run:
+  sitechorus conflicts resolve 40 --edition de --part blocks/3/p --take --source unspar --confirm-estimate 01JJ0B00000000000000000013 --yes
+--- stderr

@@ -1,0 +1,45 @@
+$ sitechorus seo images --edition es --all --json
+--- stdout
+{
+  "alt_missing": 4,
+  "edition": "es",
+  "images": 4,
+  "index": {
+    "left": 0,
+    "state": "done"
+  },
+  "items": [
+    {
+      "alt": "main_language",
+      "id": 70,
+      "title": "Raised bed in spring",
+      "version": null,
+      "version_missing": true
+    },
+    {
+      "alt": "main_language",
+      "id": 71,
+      "title": "Garden tools",
+      "version": null,
+      "version_missing": false
+    },
+    {
+      "alt": "none",
+      "id": 72,
+      "title": "Compost heap",
+      "version": null,
+      "version_missing": false
+    },
+    {
+      "alt": "main_language",
+      "id": 74,
+      "title": "Watering can",
+      "version": null,
+      "version_missing": false
+    }
+  ],
+  "next_cursor": null,
+  "sentence": "4 of 4 images on Spanish pages have no Spanish alt text. 1 image has a version in German but not in Spanish.",
+  "version_missing": 1
+}
+--- stderr

@@ -1,0 +1,13 @@
+$ sitechorus segments get 42 --edition de --only changed --out roses.json --json
+--- stdout
+{
+  "batch_id": "01JB860D9B5C7436350751172B",
+  "file": "roses.json",
+  "parts": 0,
+  "source_fingerprint": "sha256:a0a09ef41cf0107862572bac0304324df8cd718dff68501cdd4b92bb2ebaaed4",
+  "structure_changes": {
+    "removed": 0,
+    "moved": 0,
+    "markup": 4
+  }
+}

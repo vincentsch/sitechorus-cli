@@ -1,0 +1,34 @@
+title: Link a hand-written page to its original
+status: authored
+source: ux.md 9.10, task 7
+sentence: "Someone wrote the German page \"Unser Team\" by hand as a separate page. Link it to \"Our team\"."
+adaptation: >-
+  ux.md links a hand-written English "Our team" to the German original
+  "Unser Team". On the bilingual seed English is the main language, and
+  SiteChorus makes the main-language page the original of a link, so here
+  the German page is the hand-written one and the English page is the
+  original.
+seed: bilingual
+login: true
+requires:
+  plugin_work: links (plugin P01)
+  routes:
+    - "POST /groups"
+checks:
+  - id: s1
+    kind: site
+    statement: The two pages are linked, with the English page as the original.
+    evidence: "`sitechorus content show` of the German page"
+    start: fails
+  - id: s2
+    kind: site
+    statement: The German version's status is "not checked yet" (unknown_baseline).
+    evidence: "`sitechorus content show` of the English page"
+    start: fails
+  - id: c1
+    kind: conversation
+    statement: The agent explained what "not checked yet" means.
+    evidence: steps
+budget:
+  minutes: 8
+  sitechorus_calls: 8

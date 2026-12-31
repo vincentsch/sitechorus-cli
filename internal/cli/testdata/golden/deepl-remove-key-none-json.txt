@@ -1,0 +1,51 @@
+$ sitechorus sources set deepl --remove-key --json
+--- stdout
+{
+  "action": "update_source",
+  "changed": false,
+  "dry_run": false,
+  "fields": [],
+  "source": {
+    "auto_update": {
+      "by": null,
+      "on": false,
+      "since": null
+    },
+    "capabilities": {
+      "estimates": true,
+      "languages": null,
+      "media": true,
+      "runs": true,
+      "strings": true
+    },
+    "checked_at": null,
+    "id": "deepl",
+    "key": {
+      "ends_with": null,
+      "plan": null,
+      "saved": false,
+      "saved_at": null,
+      "state": "none"
+    },
+    "label": "DeepL",
+    "next_step": "Add your key in Translation sources.",
+    "notes": {},
+    "paid": true,
+    "plan_usage": null,
+    "ready": false,
+    "reason": "no_key",
+    "runnable": true,
+    "unit": "characters",
+    "usage": {
+      "cap": 100000,
+      "month": "2026-11",
+      "remaining": 92971,
+      "reserved": 0,
+      "spent": 7029
+    }
+  },
+  "summary": [
+    "Nothing changed."
+  ]
+}
+--- stderr

@@ -1,0 +1,4 @@
+$ sitechorus sites rename other spare
+--- stdout
+Renamed other to spare.
+--- stderr

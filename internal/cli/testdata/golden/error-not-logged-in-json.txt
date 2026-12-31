@@ -1,0 +1,12 @@
+$ sitechorus api get /editions --json
+--- stdout
+--- stderr
+{
+  "code": "cli_not_logged_in",
+  "error": "You are not logged in to a site. Run `sitechorus login <url>`.",
+  "exit_code": 3,
+  "next_step": {
+    "text": "Start this login and keep it running: give the person the link and the code it prints, and wait until they approve. If you cannot keep a command running for a few minutes, ask the person to run `sitechorus login <address>` in their own terminal instead. Do not read the site another way meanwhile.",
+    "cli": "sitechorus login <address> --no-browser"
+  }
+}

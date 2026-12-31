@@ -1,0 +1,75 @@
+$ sitechorus content list --edition de-at --status market_page --limit 1 --json
+--- stdout
+{
+  "items": [
+    {
+      "edition": "en",
+      "group": "01JGR0VP000000000000000001",
+      "id": 12,
+      "kind": "post",
+      "links": {
+        "admin": "http://fake-site.test/wp-admin/post.php?post=12\u0026action=edit",
+        "api": "http://fake-site.test/wp-json/sitechorus/v1/content/post/12",
+        "view": "http://fake-site.test/?p=12"
+      },
+      "modified_at": "2026-10-01T09:00:00Z",
+      "post_status": "publish",
+      "role": "original",
+      "title": "Hello world",
+      "translations": {
+        "de": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": 13,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": "translation",
+          "status": "unknown_baseline",
+          "taken_by": null,
+          "url": null
+        },
+        "de-at": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "market_page",
+          "taken_by": null,
+          "url": "http://fake-site.test/at/hallo-welt/"
+        },
+        "empty": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        },
+        "es": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        }
+      },
+      "type": "post",
+      "words": 112
+    }
+  ],
+  "next_cursor": "Y29udGVudDpwb3N0IDEy"
+}
+--- stderr

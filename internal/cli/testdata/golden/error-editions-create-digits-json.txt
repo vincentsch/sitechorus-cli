@@ -1,0 +1,23 @@
+$ sitechorus editions create 123 --language fr --locale fr_FR --name French --dry-run --json
+--- stdout
+--- stderr
+{
+  "code": "sitechorus_invalid_edition_id",
+  "details": {
+    "errors": [
+      {
+        "code": "sitechorus_invalid_edition_id",
+        "field": "id",
+        "message": "The language ID must be lowercase letters and numbers with at least one letter, optionally joined by hyphens, at most 20 characters, for example \"de\" or \"de-at\". \"all\", \"none\" and \"default\" are reserved."
+      }
+    ]
+  },
+  "error": "The language ID must be lowercase letters and numbers with at least one letter, optionally joined by hyphens, at most 20 characters, for example \"de\" or \"de-at\". \"all\", \"none\" and \"default\" are reserved.",
+  "exit_code": 1,
+  "next_step": {
+    "text": "Correct the request and send it again.",
+    "docs": "https://www.sitechorus.com/docs/api/errors/#sitechorus_invalid_edition_id"
+  },
+  "request_id": "01JREQ00000000000000000018",
+  "status": 400
+}

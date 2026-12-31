@@ -1,0 +1,24 @@
+$ sitechorus content list
+--- stdout
+ID  KIND  TYPE      TITLE                  EDITION  POST STATUS
+12  post  post      Hello world            en       publish
+13  post  post      Hallo Welt             de       publish
+14  post  page      Contact                en       publish
+15  post  post      Garden notes           en       publish
+16  post  post      Gartennotizen          de       draft
+20  post  page      Kontakt                de       publish
+21  post  post      Plum cake              en       publish
+22  post  post      Pflaumenkuchen         en       publish
+23  post  post      Rye bread              en       publish
+40  post  post      Watering tomatoes      en       publish
+41  post  post      Tomaten gießen         de       publish
+42  post  post      Pruning roses          en       publish
+43  post  post      Rosen schneiden        de       publish
+44  post  post      Planting garlic        en       publish
+45  post  post      Knoblauch pflanzen     de       publish
+50  post  post      Complete garden guide  en       publish
+5   term  category  Baking                 en       -
+7   term  category  Garden                 en       -
+8   term  category  Garten                 en       -
+9   term  category  Backen                 de       -
+--- stderr

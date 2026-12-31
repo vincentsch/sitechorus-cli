@@ -1,0 +1,16 @@
+$ sitechorus auth token revoke 01JC0NNECT10N0000000000003 --json
+--- stdout
+--- stderr
+{
+  "code": "cli_not_a_token",
+  "details": {
+    "id": "01JC0NNECT10N0000000000003",
+    "kind": "oauth"
+  },
+  "error": "01JC0NNECT10N0000000000003 is not a personal access token but the login \"CLI\", so nothing was revoked.",
+  "exit_code": 1,
+  "next_step": {
+    "text": "To end this computer's own login, run sitechorus logout. Other logins are disconnected on the WordPress profile page.",
+    "cli": "sitechorus logout"
+  }
+}

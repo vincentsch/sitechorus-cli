@@ -1,0 +1,23 @@
+$ sitechorus editions show de
+--- stdout
+ID: de
+Name: German
+Native name: Deutsch
+Language: de
+Locale: de_DE
+Direction: ltr
+Address: /de/
+State: live
+Main: no
+Fallback: none
+Order: 1
+New pages and posts: New pages and posts in English are translated into German with WordPress AI a few minutes after they are published.
+Translator lines:
+  Address the reader in the informal form.
+  The readers live in this country or region: Austria.
+  Keep the original's measurements, and where the readers usually use other units, add the converted value in brackets, for example "5 km (3.1 miles)".
+  Never convert doses of medicine, lab values or nutrient amounts unless the site's instructions ask for it.
+  When the original states something that holds only in one country, such as a law, health insurance, a public office, a phone number or a price, say which country it applies to, and where it helps, add one short hint for readers elsewhere.
+  Write numbers, dates and times the way readers of the target language write them.
+  Instructions from the site: Keep product names in English.
+--- stderr

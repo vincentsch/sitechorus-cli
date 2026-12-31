@@ -1,0 +1,5 @@
+$ sitechorus equivalents set 21 de=20
+--- stdout
+Set "Kontakt" as the equivalent of "Plum cake" in German.
+"Kontakt" now has "Plum cake" as its equivalent in English.
+--- stderr

@@ -1,0 +1,9 @@
+$ sitechorus seo titles --edition de --limit 1
+--- stdout
+2 titles are each used by more than one published German page (4 pages). For 1 of them, the pages come from English originals with different titles.
+TITLE       PAGES  ORIGINALS DIFFER
+Hallo Welt  2      yes
+  13  post  original: "Hello world"
+  45  post  original: "Planting garlic"
+--- stderr
+More results: run again with --cursor c2VvX3RpdGxlczpoYWxsbyB3ZWx0, or use --all.

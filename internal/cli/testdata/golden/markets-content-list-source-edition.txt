@@ -1,0 +1,11 @@
+$ sitechorus content list --edition de --status missing --source-edition en
+--- stdout
+ID  KIND  TYPE      TITLE                  EDITION  POST STATUS  STATUS
+14  post  page      Contact                en       publish      missing
+21  post  post      Plum cake              en       publish      missing
+22  post  post      Pflaumenkuchen         en       publish      missing
+23  post  post      Rye bread              en       publish      missing
+50  post  post      Complete garden guide  en       publish      missing
+7   term  category  Garden                 en       -            missing
+8   term  category  Garten                 en       -            missing
+--- stderr

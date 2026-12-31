@@ -1,0 +1,6 @@
+$ sitechorus auth token revoke 01JC0NNECT10N0000000000006 --dry-run
+--- stdout
+Dry run. The site would:
+Disconnect "CI". Its tokens stop working at once.
+--- stderr
+Nothing was changed.

@@ -1,0 +1,8 @@
+$ sitechorus editions hide fr --dry-run
+--- stdout
+Dry run. The site would:
+Visitors get a 404 on French (France) pages until you make French (France) live again. 0 pages and posts are public in French (France) now.
+The language switcher, the language links and the sitemap leave French (France) out. Search engines drop the French (France) pages over time.
+Your French (France) translations stay.
+--- stderr
+Nothing was changed.

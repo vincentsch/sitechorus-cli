@@ -1,0 +1,9 @@
+$ sitechorus translations add 14 --edition es --source wordpress-ai --draft --dry-run
+--- stdout
+"Contact" into Spanish with WordPress AI: 1 page, about 13 words. Runs with your key; WordPress AI does not report a price.
+Create 1 draft translation.
+Confirm the estimate with confirm_estimate to start the run.
+Estimate 01JJ0B00000000000000000005 is valid for one hour.
+Nothing was changed. To start exactly this run:
+  sitechorus translations add 14 --edition es --source wordpress-ai --draft --confirm-estimate 01JJ0B00000000000000000005 --yes
+--- stderr

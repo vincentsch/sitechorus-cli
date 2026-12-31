@@ -1,0 +1,6 @@
+$ sitechorus sources test wordpress-ai --dry-run
+--- stdout
+Dry run. The site would:
+Check that WordPress AI is ready, contacting its provider if it has one, and store the result.
+--- stderr
+Nothing was changed.

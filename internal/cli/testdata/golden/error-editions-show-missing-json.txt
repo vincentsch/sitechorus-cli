@@ -1,0 +1,18 @@
+$ sitechorus editions show missing --json
+--- stdout
+--- stderr
+{
+  "code": "sitechorus_edition_not_found",
+  "details": {
+    "edition": "missing"
+  },
+  "error": "There is no language with the ID \"missing\".",
+  "exit_code": 5,
+  "next_step": {
+    "text": "List the languages and use one of their IDs.",
+    "cli": "sitechorus editions list",
+    "docs": "https://www.sitechorus.com/docs/api/errors/#sitechorus_edition_not_found"
+  },
+  "request_id": "01JREQ00000000000000000015",
+  "status": 404
+}

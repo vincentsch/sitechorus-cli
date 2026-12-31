@@ -1,0 +1,12 @@
+$ sitechorus whoami extra --json
+--- stdout
+--- stderr
+{
+  "code": "cli_usage",
+  "error": "whoami takes no argument \"extra\".",
+  "exit_code": 1,
+  "next_step": {
+    "text": "See how to run the command.",
+    "cli": "sitechorus whoami --help"
+  }
+}

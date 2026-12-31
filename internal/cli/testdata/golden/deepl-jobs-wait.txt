@@ -1,0 +1,6 @@
+$ sitechorus jobs wait 01JJ0B00000000000000000001
+--- stdout
+4 posts into German with DeepL: 4 of 4 done. 1,427 words, 6,911 characters.
+--- stderr
+4 posts into German with DeepL… 2 of 4 done
+4 posts into German with DeepL… 4 of 4 done

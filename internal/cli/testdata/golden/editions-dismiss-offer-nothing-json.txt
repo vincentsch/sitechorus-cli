@@ -1,0 +1,12 @@
+$ sitechorus editions dismiss-offer de --json
+--- stdout
+{
+  "action": "dismiss_offer",
+  "changed": false,
+  "dry_run": false,
+  "edition": "de",
+  "summary": [
+    "Nothing to dismiss."
+  ]
+}
+--- stderr

@@ -1,0 +1,15 @@
+$ sitechorus translate --all --edition de --source unspar --yes --wait
+--- stdout
+10 posts into German with UnSpar: 6 of 10 done, 4 failed.
+  post "Hello world" into German: This translation has no record of the original it was made from, so a run cannot update it. Compare it with the original, then mark it as up to date. It then counts as up to date, and later runs update it when the original changes.
+  post "Contact" into German: Not enough credits when this item's turn came.
+  post "Garden notes" into German: This translation has no record of the original it was made from, so a run cannot update it. Compare it with the original, then mark it as up to date. It then counts as up to date, and later runs update it when the original changes.
+  post "Watering tomatoes" into German: Not enough credits when this item's turn came.
+--- stderr
+10 posts into German with UnSpar: 10 posts, about 27 words. UnSpar counts 27 words: 1 credit of your 0.
+Estimate 01JJ0B00000000000000000015 is valid for one hour.
+Started run 01JJ0B00000000000000000015: 10 posts into German with UnSpar.
+10 posts into German with UnSpar… 10 of 10 done
+Error: Run 01JJ0B00000000000000000015 ended with failed items: 6 of 10 done, 4 failed.
+Next: Start a new run for exactly the failed items.
+Run: sitechorus jobs retry 01JJ0B00000000000000000015

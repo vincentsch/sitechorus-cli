@@ -1,0 +1,10 @@
+$ sitechorus segments apply 40 --edition de --file /work/stale.json
+--- stdout
+--- stderr
+Not applied: title (sitechorus_source_changed). The original part title changed since you fetched it.
+  Next: sitechorus segments get 40 --edition de --only changed --json
+What was removed, moved or changed outside the texts was not applied, because the file has no source_fingerprint.
+  Next: sitechorus segments get 40 --edition de --only changed --json
+Error: None of the parts could be applied.
+Next: Fix the rejected parts and apply them again.
+Run: sitechorus segments get 40 --edition de --only changed --json

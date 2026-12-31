@@ -1,0 +1,6 @@
+$ sitechorus editions dismiss-offer de --dry-run
+--- stdout
+Dry run. The site would:
+Remove the offer to translate German again from Needs attention, for everyone. Its pages can still be translated again from Translations.
+--- stderr
+Nothing was changed.

@@ -1,0 +1,5 @@
+$ sitechorus settings set keep_old_change_records 3_months --dry-run
+--- stdout
+Set how long old change records are kept to 3 months (was 1 year).
+--- stderr
+Nothing was changed.

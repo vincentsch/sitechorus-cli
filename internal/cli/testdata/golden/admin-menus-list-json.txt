@@ -1,0 +1,60 @@
+$ sitechorus menus list --json
+--- stdout
+{
+  "menus": [
+    {
+      "edition": "en",
+      "id": 5,
+      "items": 6,
+      "locations": [
+        "primary"
+      ],
+      "name": "Main menu",
+      "of": null,
+      "untranslated": null,
+      "versions": {
+        "de": null,
+        "empty": null,
+        "es": null
+      }
+    },
+    {
+      "edition": "en",
+      "id": 6,
+      "items": 3,
+      "locations": [
+        "footer"
+      ],
+      "name": "Footer",
+      "of": null,
+      "untranslated": null,
+      "versions": {
+        "de": 7,
+        "empty": null,
+        "es": null
+      }
+    },
+    {
+      "edition": "de",
+      "id": 7,
+      "items": 3,
+      "locations": [],
+      "name": "Footer (Deutsch)",
+      "of": 6,
+      "untranslated": [
+        {
+          "field": "title",
+          "item": 72,
+          "text": "Privacy"
+        },
+        {
+          "field": "description",
+          "item": 73,
+          "text": "Write to us"
+        }
+      ],
+      "versions": null
+    }
+  ]
+}
+--- stderr

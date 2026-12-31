@@ -1,0 +1,66 @@
+sitechorus controls SiteChorus, the multilingual plugin for WordPress, from the terminal. It works with any number of sites, gives people readable output and gives scripts and coding agents stable JSON with --json.
+
+Usage:
+  sitechorus [command]
+
+Available Commands:
+  activity           Show what SiteChorus changed or was told to change, newest first
+  api                Call the SiteChorus API directly
+  auth               Check the login and manage tokens for scripts
+  completion         Generate the autocompletion script for the specified shell
+  conflicts          Settle decisions about parts edited by hand
+  content            See which content exists in which edition
+  coverage           Show how much of the site is translated
+  diff               Show what changed in an original since its translation
+  doctor             Check the site and the login, and explain how to fix problems
+  editions           Add, change and remove the site's languages
+  equivalents        Set which post stands for a page in another language
+  export             Write what SiteChorus knows about the site's content as JSON
+  guide              Print the site's own guide for agents
+  help               Help about any command
+  import             Bring in languages and translations from another plugin
+  jobs               Follow, stop and retry translation runs
+  login              Log in to a site through your browser
+  logout             Log out of a site
+  mark-up-to-date    Mark a translation as up to date
+  market-pages       Leave pages out of a market language, or show them there again
+  mcp                Give coding agents sitechorus as MCP tools
+  media              Give images versions in other languages
+  menus              List, translate and set the texts of navigation menus
+  segments           Fetch a page's parts and apply your translations
+  seo                Check what search engines see of each language
+  set-role           Make a version an adapted version, or keep a post only in its own language
+  settings           Show and change the site's SiteChorus settings
+  site-texts         Show and set the site title, tagline and other site texts per language
+  sites              List and manage your saved sites
+  sources            See and set up the site's translation sources
+  status             Show where the site stands
+  strings            List and set the texts of the theme and plugins
+  switcher           Place the language switcher
+  sync               Update a translation now, or apply or drop a pending update
+  translate          Translate many pages in the background with a source
+  translations       Link existing posts and terms as translations
+  update             Check whether a newer sitechorus exists
+  version            Show the version of sitechorus
+  whoami             Show who you are logged in as
+
+Flags:
+      --auth-file string   Path to the credentials file
+      --config string      Path to the config file
+      --dry-run            Show what a change would do without changing anything
+  -h, --help               help for sitechorus
+      --include-meta       Wrap machine output as {data, meta} (commands that expose request metadata)
+      --jq string          Transform stable JSON output with a jq expression (commands with machine output)
+      --json               Output stable JSON instead of the human view
+      --no-ansi            Disable all ANSI/control sequences in human output
+      --no-color           Disable color in human output
+      --no-pager           Never use a pager for long human output
+      --no-prompt          Never block on an interactive prompt
+      --plain              Print unstyled, copy-safe text (commands with human output)
+      --quiet              Suppress non-essential output
+      --site string        Saved site to use (default: the current site)
+      --site-url string    Address of the WordPress site, such as https://example.com
+      --template string    Render stable JSON output through a Go text/template (commands with machine output)
+  -v, --version            version for sitechorus
+
+Use "sitechorus [command] --help" for more information about a command.

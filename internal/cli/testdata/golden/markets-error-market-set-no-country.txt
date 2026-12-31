@@ -1,0 +1,5 @@
+$ sitechorus editions market set de --units metric
+--- stdout
+--- stderr
+Error: German has no market details yet, so name its country with --country, such as --country AT.
+Next: sitechorus editions market set --help

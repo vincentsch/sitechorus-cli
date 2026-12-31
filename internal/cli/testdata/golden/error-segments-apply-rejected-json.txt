@@ -1,0 +1,32 @@
+$ sitechorus segments apply 40 --edition de --file /work/stale.json --json
+--- stdout
+--- stderr
+{
+  "code": "sitechorus_segments_rejected",
+  "details": {
+    "applied": [],
+    "rejected": [
+      {
+        "code": "sitechorus_source_changed",
+        "current_hash": "sha256:a0dc67c370d55597f9fc57d22b386c3162aaac4e6b44483d69982d08e661c165",
+        "key": "title",
+        "message": "The original part title changed since you fetched it.",
+        "next_step": {
+          "cli": "sitechorus segments get 40 --edition de --only changed --json",
+          "text": "Fetch the changed parts again and apply them with their new hashes."
+        }
+      }
+    ],
+    "skipped": [],
+    "structure": "pending"
+  },
+  "error": "None of the parts could be applied.",
+  "exit_code": 1,
+  "next_step": {
+    "text": "Fix the rejected parts and apply them again.",
+    "cli": "sitechorus segments get 40 --edition de --only changed --json",
+    "docs": "https://www.sitechorus.com/docs/api/errors/#sitechorus_segments_rejected"
+  },
+  "request_id": "01JREQ00000000000000000076",
+  "status": 409
+}

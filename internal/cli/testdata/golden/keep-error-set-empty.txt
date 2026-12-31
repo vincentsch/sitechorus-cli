@@ -1,0 +1,5 @@
+$ sitechorus settings set keep_activity --empty
+--- stdout
+--- stderr
+Error: keep_activity takes one of its values, such as 1_year.
+Next: sitechorus settings set --help

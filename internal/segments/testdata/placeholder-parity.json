@@ -1,0 +1,263 @@
+[
+    {
+        "name": "paired",
+        "original": "Ein <1>wichtiger</1> Satz.",
+        "text": "An <1>important</1> sentence.",
+        "max_length": null,
+        "problems": [],
+        "length": 29,
+        "too_long": false
+    },
+    {
+        "name": "standalone",
+        "original": "Frag <1/> jetzt.",
+        "text": "Ask <1/> now.",
+        "max_length": null,
+        "problems": [],
+        "length": 13,
+        "too_long": false
+    },
+    {
+        "name": "reordered",
+        "original": "Erst <1>dies</1>, dann <2>das</2>.",
+        "text": "First <2>that</2>, then <1>this</1>.",
+        "max_length": null,
+        "problems": [],
+        "length": 36,
+        "too_long": false
+    },
+    {
+        "name": "nested",
+        "original": "Eine <1><2>kühne</2> und sehr</1> Idee.",
+        "text": "A <1>very <2>bold</2></1> idea.",
+        "max_length": null,
+        "problems": [],
+        "length": 31,
+        "too_long": false
+    },
+    {
+        "name": "missing pair",
+        "original": "Lies <1>die Anleitung</1>.",
+        "text": "Read the guide.",
+        "max_length": null,
+        "problems": [
+            {
+                "problem": "missing",
+                "placeholder": "<1>"
+            },
+            {
+                "problem": "missing",
+                "placeholder": "</1>"
+            }
+        ],
+        "length": 15,
+        "too_long": false
+    },
+    {
+        "name": "missing standalone",
+        "original": "Nimm <1/> oder <2/>.",
+        "text": "Take <1/>.",
+        "max_length": null,
+        "problems": [
+            {
+                "problem": "missing",
+                "placeholder": "<2/>"
+            }
+        ],
+        "length": 10,
+        "too_long": false
+    },
+    {
+        "name": "repeated marker",
+        "original": "Lies <1>das</1>.",
+        "text": "Read <1>this</1> and <1>that</1>.",
+        "max_length": null,
+        "problems": [
+            {
+                "problem": "extra",
+                "placeholder": "<1>"
+            },
+            {
+                "problem": "extra",
+                "placeholder": "</1>"
+            }
+        ],
+        "length": 33,
+        "too_long": false
+    },
+    {
+        "name": "repeated standalone",
+        "original": "Frag <1/>.",
+        "text": "Ask <1/> or <1/>.",
+        "max_length": null,
+        "problems": [
+            {
+                "problem": "extra",
+                "placeholder": "<1/>"
+            }
+        ],
+        "length": 17,
+        "too_long": false
+    },
+    {
+        "name": "crossed pairs",
+        "original": "Erst <1>dies</1> und <2>das</2>.",
+        "text": "First <1>this <2>and</1> that</2>.",
+        "max_length": null,
+        "problems": [
+            {
+                "problem": "crossed",
+                "placeholder": "</1>"
+            }
+        ],
+        "length": 34,
+        "too_long": false
+    },
+    {
+        "name": "closed before opened",
+        "original": "Lies <1>das</1>.",
+        "text": "Read </1>this<1>.",
+        "max_length": null,
+        "problems": [
+            {
+                "problem": "crossed",
+                "placeholder": "</1>"
+            }
+        ],
+        "length": 17,
+        "too_long": false
+    },
+    {
+        "name": "renumbered marker",
+        "original": "Lies <1>das</1>.",
+        "text": "Read <3>this</3>.",
+        "max_length": null,
+        "problems": [
+            {
+                "problem": "extra",
+                "placeholder": "<3>"
+            },
+            {
+                "problem": "extra",
+                "placeholder": "</3>"
+            },
+            {
+                "problem": "missing",
+                "placeholder": "<1>"
+            },
+            {
+                "problem": "missing",
+                "placeholder": "</1>"
+            }
+        ],
+        "length": 17,
+        "too_long": false
+    },
+    {
+        "name": "pair written as standalone",
+        "original": "Lies <1>das</1>.",
+        "text": "Read <1/> this.",
+        "max_length": null,
+        "problems": [
+            {
+                "problem": "extra",
+                "placeholder": "<1/>"
+            },
+            {
+                "problem": "missing",
+                "placeholder": "<1>"
+            },
+            {
+                "problem": "missing",
+                "placeholder": "</1>"
+            }
+        ],
+        "length": 15,
+        "too_long": false
+    },
+    {
+        "name": "standalone written as pair",
+        "original": "Frag <1/>.",
+        "text": "Ask <1>him</1>.",
+        "max_length": null,
+        "problems": [
+            {
+                "problem": "extra",
+                "placeholder": "<1>"
+            },
+            {
+                "problem": "extra",
+                "placeholder": "</1>"
+            },
+            {
+                "problem": "missing",
+                "placeholder": "<1/>"
+            }
+        ],
+        "length": 15,
+        "too_long": false
+    },
+    {
+        "name": "markers where the original has none",
+        "original": "Ganz schlicht.",
+        "text": "Quite <1>plain</1>.",
+        "max_length": null,
+        "problems": [
+            {
+                "problem": "extra",
+                "placeholder": "<1>"
+            },
+            {
+                "problem": "extra",
+                "placeholder": "</1>"
+            }
+        ],
+        "length": 19,
+        "too_long": false
+    },
+    {
+        "name": "text that only looks like markers",
+        "original": "a < b",
+        "text": "a < b <0> </1/> <12345>",
+        "max_length": null,
+        "problems": [],
+        "length": 23,
+        "too_long": false
+    },
+    {
+        "name": "non-ASCII at the limit",
+        "original": "Größe",
+        "text": "Ärger über",
+        "max_length": 10,
+        "problems": [],
+        "length": 10,
+        "too_long": false
+    },
+    {
+        "name": "non-ASCII over the limit",
+        "original": "Größe",
+        "text": "Ärger übers",
+        "max_length": 10,
+        "problems": [],
+        "length": 11,
+        "too_long": true
+    },
+    {
+        "name": "emoji at the limit",
+        "original": "Hallo",
+        "text": "😀😀😀",
+        "max_length": 3,
+        "problems": [],
+        "length": 3,
+        "too_long": false
+    },
+    {
+        "name": "emoji over the limit",
+        "original": "Hallo",
+        "text": "😀😀😀😀",
+        "max_length": 3,
+        "problems": [],
+        "length": 4,
+        "too_long": true
+    }
+]

@@ -1,0 +1,37 @@
+$ sitechorus settings get
+--- stdout
+Translated content types:         the default, every public content type (now post and page)
+Content types left untranslated:  none
+Translated taxonomies:            the default, every public taxonomy (now category and post_tag)
+Taxonomies left untranslated:     none
+Kinds of market pages:            none
+Archives of market pages:         none
+Translated custom fields:         none
+Copied custom fields:             none
+Custom fields left alone:         none
+Rules from wpml-config.xml:       none
+Glossary:                         2 terms
+  raised bed: de "Hochbeet". Note: Garden term.
+  compost: de "Kompost", es "compost"
+Translation notes:                2 languages
+  de: formal form of address; readers: the language's default; measurements: original_first; local facts: explain. Use Sie.
+  es: informal form of address; readers: the language's default; measurements: original_first; local facts: explain
+Translation sources:              sitechorus sources list shows their caps and settings
+Paid runs without confirmation:   off
+Address words:                    none
+  main language: front blog; author author; search search; page page; category category; post_tag tag
+Default version (x-default):      es
+IndexNow:                         On. SiteChorus tells search engines about new and changed pages in your live languages a few minutes after they change.
+  Key file: http://fake-site.test/0f4d2c8e6a1b4f3c9e7d5a2b8c6e4f10.txt
+  Waiting to be sent: 3 pages, no launches
+  Last request: Told search engines about 2 new or changed pages.
+Language suggestion:              off
+Who can translate:                administrator and editor
+  languages and settings: administrator
+Keep activity:                    1 year. Older entries are deleted once a day.
+Keep old change records:          1 year. The current record of each translation is always kept.
+Delete data on uninstall:         on
+Setup checklist:                  no answers
+suggestion_bar:                   {"enabled":true}
+type_notes:                       {"post_types":{},"taxonomies":{}}
+--- stderr

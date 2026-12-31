@@ -1,0 +1,5 @@
+$ sitechorus settings set bases
+--- stdout
+--- stderr
+Error: Give a language's front with --edition and --front, such as `sitechorus settings set bases --edition de --front artikel`, or the whole entry of each language in a JSON file with --file bases.json (- reads standard input). `sitechorus settings get bases --json` shows the format.
+Next: sitechorus settings set --help

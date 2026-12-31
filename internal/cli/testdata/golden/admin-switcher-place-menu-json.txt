@@ -1,0 +1,12 @@
+$ sitechorus switcher place menu --menu 5 --json
+--- stdout
+{
+  "action": "place_switcher",
+  "changed": true,
+  "dry_run": false,
+  "placement": {
+    "menu_id": 5,
+    "placement": "menu"
+  }
+}
+--- stderr

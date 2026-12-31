@@ -1,0 +1,60 @@
+$ sitechorus jobs retry 01JJ0B00000000000000000001 --wait --json
+--- stdout
+{
+  "action": "start_run",
+  "changed": false,
+  "cost": null,
+  "dry_run": false,
+  "estimate": {
+    "adapted_left_out": 0,
+    "allowance": null,
+    "characters": null,
+    "cost": null,
+    "edited_by_hand": 0,
+    "existing": 0,
+    "expires_at": null,
+    "id": null,
+    "include_edited": false,
+    "indirect_left_out": null,
+    "items": {
+      "create": 0,
+      "failed": 0,
+      "kept_for_decision": 0,
+      "left_outdated": 0,
+      "skipped": 0,
+      "total": 0,
+      "update": 0
+    },
+    "kept": 0,
+    "left_out": [],
+    "left_out_more": 0,
+    "media": 0,
+    "media_items": 0,
+    "note": "Nothing matches the selection, so no run was started.",
+    "operation": "run",
+    "outside_coverage": null,
+    "paid": true,
+    "post_types": {},
+    "posts": 0,
+    "reused": null,
+    "segments": 0,
+    "sentence": "0 posts, about 0 words. Runs with your key; WordPress AI does not report a price.",
+    "skipped_unsupported": 0,
+    "strings": 0,
+    "taxonomies": {},
+    "terms": 0,
+    "title": "0 posts into  with WordPress AI",
+    "unit": "words",
+    "unpublished_left_out": 0,
+    "words": 0,
+    "work_editions": 0,
+    "work_objects": 0
+  },
+  "job": null,
+  "note": "Nothing matches the selection, so no run was started.",
+  "reserved": 0,
+  "summary": [
+    "Nothing matches the selection, so no run was started."
+  ]
+}
+--- stderr

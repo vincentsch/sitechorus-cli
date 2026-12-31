@@ -1,0 +1,4 @@
+$ sitechorus translations unlink post 12 --confirm
+--- stdout
+Took "Hello world" out of its translations.
+--- stderr

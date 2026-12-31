@@ -1,0 +1,11 @@
+$ sitechorus seo links --edition de
+--- stdout
+LINKS                             COUNT
+In all                                5
+To pages in this language             1
+To pages with a version in it         2
+To pages without a version in it      1
+To other addresses                    -
+Not checked yet                       1
+German pages and posts hold 5 links to pages of this site. 1 leads to a page in German. 2 point to pages in English that have a version in German, and visitors get the versions in German. 1 leads to a page in English without a version in German. 1 is not checked yet, or led to no page when it was last checked.
+--- stderr

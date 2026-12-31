@@ -1,0 +1,118 @@
+$ sitechorus content list --edition de --status missing --limit 2 --json
+--- stdout
+{
+  "items": [
+    {
+      "edition": "en",
+      "group": null,
+      "id": 14,
+      "kind": "post",
+      "links": {
+        "admin": "http://fake-site.test/wp-admin/post.php?post=14\u0026action=edit",
+        "api": "http://fake-site.test/wp-json/sitechorus/v1/content/post/14",
+        "view": "http://fake-site.test/?p=14"
+      },
+      "modified_at": "2026-10-05T09:00:00Z",
+      "post_status": "publish",
+      "role": null,
+      "title": "Contact",
+      "translations": {
+        "de": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        },
+        "empty": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        },
+        "es": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        }
+      },
+      "type": "page",
+      "words": 114
+    },
+    {
+      "edition": "en",
+      "group": null,
+      "id": 21,
+      "kind": "post",
+      "links": {
+        "admin": "http://fake-site.test/wp-admin/post.php?post=21\u0026action=edit",
+        "api": "http://fake-site.test/wp-json/sitechorus/v1/content/post/21",
+        "view": "http://fake-site.test/?p=21"
+      },
+      "modified_at": "2026-10-07T09:00:00Z",
+      "post_status": "draft",
+      "role": null,
+      "title": "Plum cake",
+      "translations": {
+        "de": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        },
+        "empty": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        },
+        "es": {
+          "changed_parts": null,
+          "conflicts": 0,
+          "id": null,
+          "left_untranslated_by": null,
+          "market_reason": null,
+          "needs_update": false,
+          "role": null,
+          "status": "missing",
+          "taken_by": null,
+          "url": null
+        }
+      },
+      "type": "post",
+      "words": 121
+    }
+  ],
+  "next_cursor": "Y29udGVudDpwb3N0IDIx"
+}
+--- stderr

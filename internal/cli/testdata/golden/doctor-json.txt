@@ -1,0 +1,63 @@
+$ sitechorus doctor --json
+--- stdout
+{
+  "site": "http://fake-site.test",
+  "ok": true,
+  "checks": [
+    {
+      "id": "site",
+      "status": "pass",
+      "message": "http://fake-site.test answered.",
+      "fix": null
+    },
+    {
+      "id": "sitechorus",
+      "status": "pass",
+      "message": "SiteChorus 0.2.0 is active, with API version 1.",
+      "fix": null
+    },
+    {
+      "id": "permalinks",
+      "status": "pass",
+      "message": "The site uses pretty permalinks.",
+      "fix": null
+    },
+    {
+      "id": "authorization_header",
+      "status": "pass",
+      "message": "The Authorization header reaches WordPress.",
+      "fix": null
+    },
+    {
+      "id": "https",
+      "status": "pass",
+      "message": "The site uses plain HTTP, which SiteChorus allows on a development host.",
+      "fix": null
+    },
+    {
+      "id": "login",
+      "status": "pass",
+      "message": "There is a saved login (fake-site-test).",
+      "fix": null
+    },
+    {
+      "id": "login_expiry",
+      "status": "pass",
+      "message": "The access token expires at 2026-11-07T11:00:30Z.",
+      "fix": null
+    },
+    {
+      "id": "login_renewal",
+      "status": "pass",
+      "message": "The login can be renewed until about 2026-12-07T10:00:30Z, and longer when it is used.",
+      "fix": null
+    },
+    {
+      "id": "scopes",
+      "status": "pass",
+      "message": "The site accepts the login. Scopes: read, write, translate, manage.",
+      "fix": null
+    }
+  ]
+}
+--- stderr

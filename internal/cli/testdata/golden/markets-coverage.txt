@@ -1,0 +1,22 @@
+$ sitechorus coverage
+--- stdout
+LANGUAGE  KIND                 UP TO DATE  OUTDATED  MISSING  MARKET PAGES  DRAFT  NOT CHECKED YET  NEEDS A DECISION  WORDS TO TRANSLATE
+en        pages and posts               -         -        1             -      -                -                 -                 120
+en        categories and tags           -         -        -             -      -                -                 -                   -
+de        pages and posts               1         2        5             -      1                1                 1               1,899
+de        categories and tags           1         -        2             -      -                -                 -                   -
+es        pages and posts               -         -       11             -      -                -                 -               2,653
+es        categories and tags           -         -        3             -      -                -                 -                   -
+empty     pages and posts               -         -       11             -      -                -                 -               2,653
+empty     categories and tags           -         -        3             -      -                -                 -                   -
+de-at     pages and posts               -         -        6             4      1                -                 -               1,995
+de-at     categories and tags           -         -        2             -      -                -                 -                   -
+Counts published posts and pages, and categories and tags, in rows of their own. Site parts such as templates and menus, and unpublished originals, are not counted. The content list shows them.
+
+Images with texts in the main language (alt text, caption, title or description):
+LANGUAGE  IMAGES  NEED TEXTS
+de             3           2
+es             3           3
+empty          3           3
+de-at          3           3
+--- stderr

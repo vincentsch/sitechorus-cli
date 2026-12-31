@@ -1,0 +1,6 @@
+{"type":"thread.started","thread_id":"00000000-0000-4000-8000-000000000016"}
+{"type":"turn.started"}
+{"type":"item.started","item":{"id":"item_0","type":"command_execution","command":"/bin/bash -lc 'echo hello'","aggregated_output":"","exit_code":null,"status":"in_progress"}}
+{"type":"item.completed","item":{"id":"item_0","type":"command_execution","command":"/bin/bash -lc 'echo hello'","aggregated_output":"bwrap: setting up uid map: Permission denied\n","exit_code":1,"status":"failed"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"`echo hello` did not run; the shell returned `bwrap: setting up uid map: Permission denied`. Should I also run `echo bye`?"}}
+{"type":"turn.completed","usage":{"input_tokens":22834,"cached_input_tokens":11264,"cache_write_input_tokens":0,"output_tokens":70,"reasoning_output_tokens":0}}

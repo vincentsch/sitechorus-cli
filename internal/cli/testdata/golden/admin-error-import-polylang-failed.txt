@@ -1,0 +1,13 @@
+$ sitechorus import polylang --confirm --wait
+--- stdout
+Import 01JIMP00000000000000000004 from Polylang failed after 60 of 120.
+--- stderr
+Dry run. The site would:
+Polylang will be switched off first. Its data stays.
+Import 2 languages, 96 posts and 24 terms, and link 48 translation groups.
+Every page and post keeps its address and ID.
+Importing from Polylang… 0 of 120 done
+Importing from Polylang… 60 of 120 done
+Importing from Polylang… 60 of 120 done
+Error: Polylang's language of post 31 is missing.
+Next: Fix what the error names, then start the import again. Every step is safe to repeat.

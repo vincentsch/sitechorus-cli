@@ -1,0 +1,4 @@
+$ sitechorus settings set translatable_post_types --default
+--- stdout
+Nothing to change: the translated content types are already the default, every public content type.
+--- stderr

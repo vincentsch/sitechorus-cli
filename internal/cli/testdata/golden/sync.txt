@@ -1,0 +1,4 @@
+$ sitechorus sync 44 --edition de --apply-pending
+--- stdout
+Applied the pending update to the German version of post 44. Status: up to date.
+--- stderr

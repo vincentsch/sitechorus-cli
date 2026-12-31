@@ -1,0 +1,9 @@
+$ sitechorus translate 71 72 74 --kind media --edition es --source wordpress-ai --yes --wait
+--- stdout
+The texts of 3 images into Spanish with WordPress AI: 3 of 3 done. 13 words.
+--- stderr
+The texts of 3 images into Spanish with WordPress AI: 3 images, about 13 words. Runs with your key; WordPress AI does not report a price.
+Of these, about 13 words are in the texts of 3 images, which coverage does not count.
+Estimate 01JJ0B00000000000000000003 is valid for one hour.
+Started run 01JJ0B00000000000000000003: The texts of 3 images into Spanish with WordPress AI.
+The texts of 3 images into Spanish with WordPress AI… 3 of 3 done

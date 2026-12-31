@@ -1,0 +1,18 @@
+$ sitechorus media versions 74 --json
+--- stdout
+--- stderr
+{
+  "code": "sitechorus_forbidden_objects",
+  "details": {
+    "objects": [
+      {
+        "id": 72,
+        "kind": "media"
+      }
+    ]
+  },
+  "error": "You may not read the image version of this image.",
+  "exit_code": 4,
+  "request_id": "01JREQ00000000000000000100",
+  "status": 403
+}

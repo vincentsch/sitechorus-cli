@@ -1,0 +1,31 @@
+$ sitechorus seo check-again --wait
+--- stdout
+The last check stopped before it was done. These findings are from the check before, today at 09:00.
+
+Worth a look, for German:
+  2 titles are each used by more than one published German page (4 pages). For 1 of them, the pages come from English originals with different titles.
+  - "Hallo Welt" (post 13)
+  - "Hallo Welt" (post 45)
+  - "Kontakt" (page 20)
+  - "Kontakt" (post 41)
+  Next: Give each page its own title.
+  Run: sitechorus seo titles --edition de
+
+Good to know, for Spanish:
+  Spanish is hidden, so search engines see none of its pages yet.
+  Next: Go live when Spanish is ready.
+  Run: sitechorus editions launch es
+  In wp-admin: http://fake-site.test/wp-admin/admin.php?page=sitechorus-languages&view=launch&edition=es
+
+Good to know, for Empty:
+  Empty is hidden, so search engines see none of its pages yet.
+  Next: Go live when Empty is ready.
+  Run: sitechorus editions launch empty
+  In wp-admin: http://fake-site.test/wp-admin/admin.php?page=sitechorus-languages&view=launch&edition=empty
+--- stderr
+Checking your pages… 1 of 3.
+Checking your pages… 2 of 3.
+Error: The SEO check did not finish.
+Next: Check again. If it stops again, look in the site's error log.
+On the server: wp sitechorus seo check --again
+In wp-admin: http://fake-site.test/wp-admin/admin.php?page=sitechorus&view=seo-check

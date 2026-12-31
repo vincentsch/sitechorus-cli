@@ -1,0 +1,12 @@
+$ sitechorus import polylang --confirm --wait
+--- stdout
+Import 01JIMP00000000000000000002 from Polylang is done.
+Open your site and check a few pages in each language.
+--- stderr
+Dry run. The site would:
+Polylang will be switched off first. Its data stays.
+Import 2 languages, 96 posts and 24 terms, and link 48 translation groups.
+Every page and post keeps its address and ID.
+Importing from Polylang… 0 of 120 done
+Importing from Polylang… 60 of 120 done
+Importing from Polylang… 120 of 120 done

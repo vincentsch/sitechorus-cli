@@ -1,0 +1,16 @@
+$ sitechorus seo check-again --dry-run --json
+--- stdout
+--- stderr
+{
+  "code": "sitechorus_seo_check_unavailable",
+  "details": {},
+  "error": "SiteChorus cannot check this site in the background right now, because WordPress's background tasks are not ready here. Nothing was started.",
+  "exit_code": 1,
+  "next_step": {
+    "text": "Check from the server's command line, which needs no background tasks.",
+    "wp_cli": "wp sitechorus seo check --again",
+    "docs": "https://www.sitechorus.com/docs/api/errors/#sitechorus_seo_check_unavailable"
+  },
+  "request_id": "01JREQ00000000000000000057",
+  "status": 409
+}

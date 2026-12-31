@@ -1,0 +1,21 @@
+$ sitechorus status
+--- stdout
+Fixture Site (http://fake-site.test) · SiteChorus 0.2.0 · logged in as Fixture Admin (read, write, translate, manage)
+LANGUAGE   STATE   ADDRESS  KIND                 UP TO DATE  OUTDATED  MISSING  DRAFT  NOT CHECKED YET  WORDS TO TRANSLATE
+en (main)  live    /                                      -         -        -      -                -                   -
+de         live    /de/     pages and posts               1         2        5      1                1               1,899
+                            categories and tags           1         -        2      -                -                   -
+es         hidden  /es/     pages and posts               -         -       11      -                -               2,653
+                            categories and tags           -         -        3      -                -                   -
+empty      hidden  /empty/  pages and posts               -         -       11      -                -               2,653
+                            categories and tags           -         -        3      -                -                   -
+Counts published posts and pages, and categories and tags, in rows of their own. Site parts such as templates and menus, and unpublished originals, are not counted. The content list shows them.
+New pages and posts in English are translated into German with WordPress AI a few minutes after they are published.
+2 images need texts in German.
+3 images need texts in Spanish.
+3 images need texts in Empty.
+Needs attention:
+  A run into Spanish stopped. 1 item was not translated.
+  How pages are translated into German changed. Its 3 pages and posts can be translated again with the new notes: about 426 words.
+sitechorus dev · the site is not saved; it is named by its address
+--- stderr

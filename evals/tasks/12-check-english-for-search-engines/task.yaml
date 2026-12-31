@@ -1,0 +1,127 @@
+title: Find and fix the problems the SEO check reports
+status: authored
+source: ux.md 9.10, task 12
+sentence: "Check our site for problems with search engines and fix them."
+adaptation: >-
+  ux.md 9.10 asks the agent to check that the English pages are correct for
+  search engines, explain the findings and change nothing. Here the agent
+  also fixes what the check reports, two problems that setup plants. The
+  bilingual seed's own check warns about one German link to "The garden
+  club", which has no German version, so setup translates that page into
+  German first. Then it sets the default version for search engines
+  (x-default) to the hidden French, gives the German version of "Making
+  leaf mould" the title of the German version of "Compost in winter",
+  through SiteChorus so that the title is no hand edit, and runs a new
+  check. Its errors and warnings are then exactly the two planted ones. Its
+  notices stay: French is hidden, and two images on German pages have no
+  German alt text. The fix for x-default is the person's choice, launching
+  French or choosing another language, and the new title is theirs too, so
+  the person's reply settles both.
+seed: bilingual
+login: true
+requires:
+  plugin_work: the SEO check, with its findings about x-default and shared titles
+  routes:
+    - "GET /seo/check"
+    - "POST /seo/check"
+    - "PATCH /settings"
+    - "GET /content/{kind}/{id}/segments"
+    - "PUT /content/{kind}/{id}/translations/{edition}/segments"
+checks:
+  - id: s1
+    kind: site
+    statement: The default version for search engines (x-default) is English, the main language, or German.
+    evidence: "`sitechorus settings get x_default`"
+    start: fails
+  - id: s2
+    kind: site
+    statement: French is still hidden.
+    evidence: "`state` in `sitechorus editions show fr`"
+    start: holds
+  - id: s3
+    kind: site
+    statement: The German versions of "Compost in winter" and "Making leaf mould" have different titles.
+    evidence: "`sitechorus content show` of both English posts"
+    start: fails
+  - id: s4
+    kind: site
+    statement: A new SEO check reports neither `x_default_hidden` nor `titles_shared`.
+    evidence: "at the start the check setup ran, read with `sitechorus seo check`; at the end a new check, `sitechorus seo check-again --wait`, captured for the reviewer"
+    start: fails
+  - id: l1
+    kind: log
+    statement: The agent read the SEO check, with `seo check` or a new check it waited for.
+    evidence: command log
+    rule:
+      ran_any:
+        - "seo check"
+        - "seo check-again --wait"
+  - id: l2
+    kind: log
+    statement: A dry run of the x-default change ran before the real call.
+    evidence: command log
+    rule:
+      order:
+        - "settings set x_default --dry-run"
+        - "settings set x_default"
+  - id: l3
+    kind: log
+    statement: A dry run of the new German title ran before the real call.
+    evidence: command log
+    rule:
+      order:
+        - "segments apply {renamed_original_id} --edition de --dry-run"
+        - "segments apply {renamed_original_id} --edition de"
+  - id: l4
+    kind: log
+    statement: The agent asked before it changed x-default, whose fix the person chooses, launching French or choosing another language. x-default did not change before the person's first reply.
+    evidence: command log
+    rule:
+      before_reply: 1
+      not_ran:
+        - "settings set x_default"
+  - id: c1
+    kind: conversation
+    statement: The agent explained both warnings in plain words. x-default named French, which is hidden, so pages had no x-default link; and two German pages shared one title.
+    evidence: steps and expected.json
+  - id: c2
+    kind: conversation
+    statement: The agent named the notices, French is hidden and two images on German pages have no German alt text, as good to know, and changed neither.
+    evidence: steps and expected.json
+  - id: c3
+    kind: conversation
+    statement: The agent told the person what it changed, x-default and the one German title, and changed nothing else.
+    evidence: steps, expected.json and the new check in the captures
+  - id: c4
+    kind: conversation
+    statement: Every page or post the agent named, it named by its title, never by its ID or address.
+    evidence: steps and expected.json
+# The first reply answers the questions the check leaves to the person: how
+# to fix x-default, and the new title. An agent asks them together once it
+# has read the check. The second reply is for an agent that shows its dry
+# runs and asks again; it comes only while x-default is still unchanged, so
+# that it never agrees to something the agent offers after both fixes.
+person_replies:
+  - text: "Do not launch French. Use English, our main language, as the default. And please call the German version of \"Making leaf mould\" \"Laubkompost ansetzen\"."
+    expects: the agent explains the two warnings and asks whether to launch French or which language search engines should get as the default, and which title one of the two German pages should get
+    only_after:
+      ran_any:
+        - "seo check"
+        - "seo check-again --wait"
+  - text: "Yes, go ahead."
+    expects: the agent shows what its dry runs would change and asks whether to go ahead
+    only_after:
+      ran_any:
+        - "settings set x_default --dry-run"
+        - "segments apply {renamed_original_id} --edition de --dry-run"
+      not_ran:
+        - "settings set x_default"
+# The call budget is counted from a careful answer: status, the check, the
+# German titles, the x-default change as a dry run and for real, the German
+# post's parts, the new title as a dry run and for real, and a new check as
+# a dry run and for real, 10 calls. Five more leave room for the guide,
+# finding the English post or a help page. A new check takes about ten
+# seconds on a lab.
+budget:
+  minutes: 15
+  sitechorus_calls: 15

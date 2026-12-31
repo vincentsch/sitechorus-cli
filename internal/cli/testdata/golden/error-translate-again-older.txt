@@ -1,0 +1,5 @@
+$ sitechorus translate 42 --edition de --source wordpress-ai --again --dry-run
+--- stdout
+--- stderr
+Error: This site's SiteChorus (0.2.0) cannot translate again yet. Update the plugin to use this command.
+Next: Update the SiteChorus plugin on the site, then run the command again.

@@ -1,0 +1,5 @@
+$ sitechorus content list --status missing
+--- stdout
+--- stderr
+Error: A status filter needs an edition: the language whose translations you are asking about.
+Next: Name the language whose translations you mean with edition.

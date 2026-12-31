@@ -1,0 +1,18 @@
+$ sitechorus media versions 73 --json
+--- stdout
+{
+  "id": 73,
+  "sentence": "German pages show this image instead of \"Raised bed in spring\".",
+  "title": "Raised bed (German)",
+  "version_of": [
+    {
+      "edition": "de",
+      "image": {
+        "id": 70,
+        "title": "Raised bed in spring"
+      }
+    }
+  ],
+  "versions": []
+}
+--- stderr

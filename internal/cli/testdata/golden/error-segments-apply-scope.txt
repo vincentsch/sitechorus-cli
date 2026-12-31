@@ -1,0 +1,6 @@
+$ sitechorus segments apply 40 --edition de --file /work/stale.json
+--- stdout
+--- stderr
+Error: You do not have permission to change content on this site.
+Next: Log in again and allow the write permission.
+Run: sitechorus login http://fake-site.test/read-only --scope read,write,translate,manage

@@ -1,0 +1,17 @@
+$ sitechorus editions delete en --confirm --json
+--- stdout
+--- stderr
+{
+  "code": "sitechorus_main_edition_delete_refused",
+  "details": {
+    "edition": "en"
+  },
+  "error": "The main language cannot be deleted.",
+  "exit_code": 1,
+  "next_step": {
+    "text": "Correct the request and send it again.",
+    "docs": "https://www.sitechorus.com/docs/api/errors/#sitechorus_main_edition_delete_refused"
+  },
+  "request_id": "01JREQ00000000000000000063",
+  "status": 409
+}

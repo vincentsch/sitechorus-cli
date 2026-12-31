@@ -1,0 +1,31 @@
+$ sitechorus settings get
+--- stdout
+Translated content types:         the default, every public content type (now post and page)
+Content types left untranslated:  none
+Translated taxonomies:            the default, every public taxonomy (now category and post_tag)
+Taxonomies left untranslated:     none
+Kinds of market pages:            none
+Archives of market pages:         none
+Translated custom fields:         none
+Copied custom fields:             none
+Custom fields left alone:         none
+Rules from wpml-config.xml:       none
+Glossary:                         1 term
+  raised bed: de "Hochbeet". Note: Garden term.
+Translation notes:                1 language
+  de: informal form of address; readers: the language's default; measurements: original_first; local facts: explain. Keep product names in English.
+Translation sources:              sitechorus sources list shows their caps and settings
+Paid runs without confirmation:   off
+Address words:                    none
+  main language: front blog; author author; search search; page page; category category; post_tag tag
+Default version (x-default):      the main language
+IndexNow:                         Off. SiteChorus does not tell search engines about changes. They find new and changed pages on their next visit.
+Language suggestion:              off
+Who can translate:                administrator and editor
+  languages and settings: administrator
+Keep activity:                    1 year. Older entries are deleted once a day.
+Keep old change records:          1 year. The current record of each translation is always kept.
+Delete data on uninstall:         off
+Setup checklist:                  no answers
+type_notes:                       {"post_types":{},"taxonomies":{}}
+--- stderr

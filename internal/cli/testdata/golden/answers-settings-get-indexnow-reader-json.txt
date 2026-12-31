@@ -1,0 +1,14 @@
+$ sitechorus settings get indexnow --json
+--- stdout
+{
+  "enabled": true,
+  "key_url": null,
+  "last": null,
+  "other_sender": null,
+  "pending": {
+    "launches": [],
+    "pages": 0
+  },
+  "sentence": "SiteChorus tells search engines about new and changed pages in your live languages a few minutes after they change."
+}
+--- stderr

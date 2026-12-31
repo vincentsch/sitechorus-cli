@@ -1,0 +1,10 @@
+$ sitechorus editions launch fr --dry-run
+--- stdout
+Dry run. The site would:
+French (France) becomes visible at fake-site.test/fr/.
+Visitors will see 0 of 11 pages and posts in French (France). 11 are missing. They are left out of French (France) pages.
+Visitors would find nothing in French (France): no page or post is published there yet. Publish at least one translation first, or go live anyway.
+Search engines are told about the French (France) pages through language links and the sitemap.
+The language switcher is not on your site yet. Visitors can only reach French (France) through links.
+--- stderr
+Nothing was changed.

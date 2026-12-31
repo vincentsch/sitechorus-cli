@@ -1,0 +1,5 @@
+$ sitechorus jobs wait 01JJ0B00000000000000000001
+--- stdout
+4 posts into German with WordPress AI: 4 of 4 done. 1,427 words.
+--- stderr
+4 posts into German with WordPress AI… 4 of 4 done

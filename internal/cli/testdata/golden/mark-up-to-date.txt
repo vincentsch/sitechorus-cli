@@ -1,0 +1,5 @@
+$ sitechorus mark-up-to-date 12 --edition de
+--- stdout
+Marked post 13 (de) as up to date: it now counts as matching the original as it is, for every part. Its text did not change.
+This does not stop the tracking: when the original changes later, the translation shows as outdated again, with the parts that changed.
+--- stderr

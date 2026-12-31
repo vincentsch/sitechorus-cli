@@ -1,0 +1,4 @@
+$ sitechorus version
+--- stdout
+sitechorus dev (commit abc1234, go1.27.2, linux/amd64)
+--- stderr

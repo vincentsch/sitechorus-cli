@@ -1,0 +1,9 @@
+$ sitechorus import polylang --wait
+--- stdout
+--- stderr
+Dry run. The site would:
+Polylang will be switched off first. Its data stays.
+Import 2 languages, 96 posts and 24 terms, and link 48 translation groups.
+Every page and post keeps its address and ID.
+Error: Importing from Polylang needs --confirm when sitechorus cannot ask. Nothing was imported.
+Next: sitechorus import polylang --wait --confirm

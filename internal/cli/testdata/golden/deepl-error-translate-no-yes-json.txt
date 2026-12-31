@@ -1,0 +1,37 @@
+$ sitechorus translate --edition de --status missing --type post --source deepl --json
+--- stdout
+--- stderr
+{
+  "code": "cli_confirmation_required",
+  "details": {
+    "estimate": {
+      "allowance": {
+        "checked_at": "2026-11-07T09:00:00Z",
+        "left": 480000,
+        "limit": 500000,
+        "unit": "characters",
+        "used": 20000
+      },
+      "characters": 6911,
+      "cost": null,
+      "expires_at": "2026-11-07T10:00:00Z",
+      "id": "01JJ0B00000000000000000004",
+      "items": 4,
+      "locked_segments": 0,
+      "pages": 4,
+      "paid": true,
+      "segments": 244,
+      "skipped": 0,
+      "source": "deepl",
+      "unit": "characters",
+      "words": 1427
+    },
+    "estimate_id": "01JJ0B00000000000000000004"
+  },
+  "error": "Add --yes to confirm the estimate of 6,911 characters. Nothing was started.",
+  "exit_code": 1,
+  "next_step": {
+    "text": "Show the estimate to the person. If they agree, start exactly this run.",
+    "cli": "sitechorus translate --edition de --status missing --type post --source deepl --confirm-estimate 01JJ0B00000000000000000004 --yes"
+  }
+}

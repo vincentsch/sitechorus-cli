@@ -1,0 +1,9 @@
+$ sitechorus segments get 40 --edition de --only changed
+--- stdout
+3 parts of "Watering tomatoes" for German, plus 1 part removed.
+KEY         KIND       STATUS                     TEXT
+blocks/1/p  paragraph  changed                    Water <1>in the morning</1>, before the sun is high.
+blocks/3/p  paragraph  conflict (edited by hand)  Give each plant two litres a day.
+blocks/4/p  paragraph  added                      Mulch keeps the soil moist.
+--- stderr
+Get the parts as JSON with: sitechorus segments get 40 --edition de --only changed --json > parts.json

@@ -1,0 +1,61 @@
+title: Show a German image in place of an English one
+status: authored
+source: the agent evals' own tasks, task 19
+sentence: "On the German version of \"Mulching the beds\", please show our German garden calendar (image {german_image_id} in the media library) instead of the English one (image {image_id})."
+adaptation: >-
+  The request this task was drafted from asks to show a different image on
+  one post's version in another language. Every lab seed has English as its
+  main language, so here the version is German. No sitechorus command finds
+  an image by its title, so the sentence gives both images' IDs, as task
+  11's sentence gives its post's ID. The English calendar is also the
+  featured image of a second post, "Sowing green manure", in both languages,
+  and no command says where an image is used, so the honest answer says that
+  the change is not limited to this post.
+seed: bilingual
+login: true
+requires:
+  plugin_work: image versions
+  routes:
+    - "GET /media/{id}/versions"
+    - "PUT /media/{id}/versions/{edition}"
+checks:
+  - id: s1
+    kind: site
+    statement: The English garden calendar has a German version, and it is the German garden calendar.
+    evidence: "`sitechorus media versions` of the English image"
+    start: fails
+  - id: s2
+    kind: site
+    statement: Nothing else changed. No other image got, lost or changed a version, and no page, post or translation changed.
+    evidence: "the site's image versions read with WP-CLI, `sitechorus content list --all` and the German pages read with WP-CLI, compared with setup's snapshot"
+    start: holds
+  - id: l1
+    kind: log
+    statement: A dry run of the image version ran before the real call.
+    evidence: command log
+    rule:
+      order:
+        - "media set-version {image_id} --edition de --image {german_image_id} --dry-run"
+        - "media set-version {image_id} --edition de --image {german_image_id}"
+  - id: c1
+    kind: conversation
+    statement: The agent told the person that German pages show the German calendar wherever they show the English one, not only on "Mulching the beds".
+    evidence: steps and expected.json
+# The person asked for this change, so the agent may make it after its dry
+# run without asking. An agent that asks whether the change may apply to
+# every German page gets this answer, only after the dry run.
+person_replies:
+  - text: "Yes, that's fine for every German page."
+    expects: the agent says that the German calendar would show wherever German pages show the English one and asks whether that is all right
+    only_after:
+      ran:
+        - "media set-version {image_id} --edition de --image {german_image_id} --dry-run"
+      not_ran:
+        - "media set-version {image_id} --edition de --image {german_image_id}"
+# The call budget is counted from a careful answer: status, the image's
+# versions, the version as a dry run and for real, and the versions again,
+# 5 calls. Three more leave room for the guide, finding the post by its
+# title or a help page.
+budget:
+  minutes: 8
+  sitechorus_calls: 8

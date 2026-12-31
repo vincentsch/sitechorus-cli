@@ -1,0 +1,19 @@
+$ sitechorus content show 999 --json
+--- stdout
+--- stderr
+{
+  "code": "sitechorus_object_not_found",
+  "details": {
+    "id": 999,
+    "kind": "post"
+  },
+  "error": "There is no post with the ID 999.",
+  "exit_code": 5,
+  "next_step": {
+    "text": "List the content and use one of its IDs.",
+    "cli": "sitechorus content list",
+    "docs": "https://www.sitechorus.com/docs/api/errors/#sitechorus_object_not_found"
+  },
+  "request_id": "01JREQ00000000000000000114",
+  "status": 404
+}

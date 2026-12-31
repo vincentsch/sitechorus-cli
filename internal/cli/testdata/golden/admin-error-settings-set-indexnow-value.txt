@@ -1,0 +1,5 @@
+$ sitechorus settings set indexnow yes
+--- stdout
+--- stderr
+Error: indexnow is true or false, not "yes".
+Next: sitechorus settings set --help

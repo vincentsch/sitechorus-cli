@@ -1,0 +1,4 @@
+$ sitechorus seo check
+--- stdout
+SiteChorus has not checked this site yet.
+--- stderr

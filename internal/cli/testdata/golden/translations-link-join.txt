@@ -1,0 +1,8 @@
+$ sitechorus translations link post 12 23:es
+--- stdout
+Linked "Hello world" (English), "Hallo Welt" (German), and "Rye bread" (Spanish) as translations of each other.
+Moved "Rye bread" from English to Spanish first.
+Their texts and publication states did not change.
+The language switcher now leads between them where they are published in a live language, and the language links for search engines join the pages they may index.
+SiteChorus has no record yet of which version of "Hello world" "Rye bread" matches, so it is Not checked yet until someone marks it as up to date. Until then, a change of the original does not mark it as outdated.
+--- stderr

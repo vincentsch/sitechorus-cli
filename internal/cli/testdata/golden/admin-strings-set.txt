@@ -1,0 +1,5 @@
+$ sitechorus strings set 102 --edition de --text Suche
+--- stdout
+Saved "Suche" as the German text of "Search".
+Visitors of German see it wherever the theme or plugin shows this text.
+--- stderr

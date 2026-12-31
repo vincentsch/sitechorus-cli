@@ -1,0 +1,6 @@
+$ sitechorus segments apply 42 --edition de --file roses.json --dry-run
+--- stdout
+Dry run. The site would:
+Carry over 4 changes outside the texts, such as to code, images or the layout.
+--- stderr
+Nothing was changed.

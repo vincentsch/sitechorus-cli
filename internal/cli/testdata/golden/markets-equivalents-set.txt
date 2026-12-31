@@ -1,0 +1,5 @@
+$ sitechorus equivalents set 14 de=20
+--- stdout
+Set "Kontakt" as the equivalent of "Contact" in German.
+"Kontakt" now has "Contact" as its equivalent in English.
+--- stderr

@@ -1,0 +1,6 @@
+$ sitechorus settings set keep_activity 2_years
+--- stdout
+--- stderr
+Error: The settings have no field called "keep_activity".
+Next: See the settings this site has.
+Run: sitechorus settings get

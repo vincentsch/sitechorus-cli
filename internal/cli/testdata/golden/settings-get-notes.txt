@@ -1,0 +1,6 @@
+$ sitechorus settings get translation_notes
+--- stdout
+2 languages
+de: informal form of address; readers: the language's default; measurements: readers_first; local facts: explain. Keep product names in English.
+es: default form of address; readers: the language's default; measurements: original_first; local facts: keep
+--- stderr

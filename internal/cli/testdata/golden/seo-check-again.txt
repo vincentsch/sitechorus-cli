@@ -1,0 +1,6 @@
+$ sitechorus seo check-again
+--- stdout
+Started a new SEO check. It runs in the background.
+Checking your pages…
+See the result with: sitechorus seo check
+--- stderr

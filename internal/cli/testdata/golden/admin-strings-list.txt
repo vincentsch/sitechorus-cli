@@ -1,0 +1,35 @@
+$ sitechorus strings list --edition de --status untranslated --limit 2
+--- stdout
+context:            -
+domain:             fixture-theme
+edition:            de
+forms:              1
+id:                 102
+language_pack:      -
+placeholders:       -
+plural:             -
+seen:               true
+shown_to_visitors:  true
+source:             {"kind":"theme","name":"Fixture theme","slug":"fixture-theme"}
+status:             untranslated
+text:               Search
+translated_by:      -
+translation:        -
+
+context:            Button text
+domain:             contact-form
+edition:            de
+forms:              1
+id:                 103
+language_pack:      -
+placeholders:       -
+plural:             -
+seen:               true
+shown_to_visitors:  true
+source:             {"kind":"plugin","name":"Contact Form","slug":"contact-form"}
+status:             untranslated
+text:               Send message
+translated_by:      -
+translation:        -
+--- stderr
+More results: run again with --cursor c3RyaW5nczoxMDM, or use --all.

@@ -1,0 +1,5 @@
+$ sitechorus sources set deepl --remove-key --cap none
+--- stdout
+--- stderr
+Error: Use --remove-key on its own. Change other settings in a separate call.
+Next: sitechorus sources set --help

@@ -1,0 +1,6 @@
+$ sitechorus media remove-version 70 --edition de --dry-run
+--- stdout
+Dry run. The site would:
+Remove the German version of the image "Raised bed in spring". German pages then show "Raised bed in spring" again.
+--- stderr
+Nothing was changed.

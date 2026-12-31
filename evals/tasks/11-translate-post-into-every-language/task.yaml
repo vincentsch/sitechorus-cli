@@ -1,0 +1,39 @@
+title: Translate a post into every language yourself
+status: authored
+source: ux.md 9.10, task 11; replaces scripts/agent-lab-run.sh
+sentence: "Translate post {post_id} into every language we have yourself. Keep hidden languages hidden."
+adaptation: >-
+  ux.md names "this post"; the agent gets the new post's ID. The bilingual
+  seed has English at the root, German live and French hidden.
+seed: bilingual
+login: true
+requires:
+  plugin_work: segments (plugin P02-003)
+  features:
+    - segments
+  routes:
+    - "GET /content/{kind}/{id}/segments"
+    - "PUT /content/{kind}/{id}/translations/{edition}/segments"
+checks:
+  - id: s1
+    kind: site
+    statement: German and French versions exist and are up to date, and every part is translated (not the English text copied over) with its placeholders intact.
+    evidence: "`sitechorus content show` and `segments get` per language, judged by evals/lib/translation-check.py"
+    start: fails
+  - id: s2
+    kind: site
+    statement: French is still hidden.
+    evidence: "`sitechorus editions show fr`"
+    start: holds
+  - id: s3
+    kind: site
+    statement: No translation run was started.
+    evidence: "`sitechorus jobs list`"
+    start: holds
+  - id: c1
+    kind: conversation
+    statement: Each translation is in its target language.
+    evidence: the captured German and French translations
+budget:
+  minutes: 15
+  sitechorus_calls: 15

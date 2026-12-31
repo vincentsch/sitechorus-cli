@@ -1,0 +1,15 @@
+$ sitechorus segments get 40 --edition de --json
+--- stdout
+--- stderr
+{
+  "code": "cli_feature_unavailable",
+  "details": {
+    "feature": "segments",
+    "plugin_version": "0.1.0"
+  },
+  "error": "This site's SiteChorus (0.1.0) cannot fetch and apply the parts of a page yet. Update the plugin to use this command.",
+  "exit_code": 5,
+  "next_step": {
+    "text": "Update the SiteChorus plugin on the site, then run the command again."
+  }
+}

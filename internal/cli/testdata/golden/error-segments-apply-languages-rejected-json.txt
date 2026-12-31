@@ -1,0 +1,234 @@
+$ sitechorus segments apply 44 --edition de,es --file /work/garlic.json --json
+--- stdout
+--- stderr
+{
+  "code": "sitechorus_segments_rejected",
+  "details": {
+    "rejected_editions": [
+      "es"
+    ],
+    "results": [
+      {
+        "action": "apply_segments",
+        "applied": [
+          "title",
+          "blocks/0/p"
+        ],
+        "changed": true,
+        "created": false,
+        "dry_run": false,
+        "edition": "de",
+        "html_removed": null,
+        "needs_update": false,
+        "next_step": null,
+        "rejected": [],
+        "skipped": [],
+        "source_id": 44,
+        "status": "up_to_date",
+        "structure": "none",
+        "structure_changes": {
+          "markup": 0,
+          "moved": 0,
+          "removed": 0
+        },
+        "summary": [
+          "Applied 2 parts."
+        ],
+        "translation": {
+          "baseline": {
+            "by": {
+              "channel": "api",
+              "user": 1
+            },
+            "created_at": "2026-11-02T08:00:00Z",
+            "id": "01JBASE0000000000000000045",
+            "source": "wordpress-ai"
+          },
+          "edition": "de",
+          "equivalents": {},
+          "group": "01JGR0VP000000000000000012",
+          "id": 45,
+          "kind": "post",
+          "links": {
+            "admin": "http://fake-site.test/wp-admin/post.php?post=45&action=edit",
+            "api": "http://fake-site.test/wp-json/sitechorus/v1/content/post/45",
+            "view": "http://fake-site.test/?p=45"
+          },
+          "members": {
+            "de": {
+              "auto_update_queued": false,
+              "changed_parts": null,
+              "conflicts": 0,
+              "editable": true,
+              "id": 45,
+              "left_untranslated_by": null,
+              "market_reason": null,
+              "needs_update": false,
+              "origin": "agent",
+              "post_status": "publish",
+              "role": "translation",
+              "source": "wordpress-ai",
+              "status": "up_to_date",
+              "taken_by": null,
+              "title": "DE: Planting garlic",
+              "translating": false,
+              "url": null,
+              "view": "http://fake-site.test/?p=45"
+            },
+            "empty": {
+              "auto_update_queued": false,
+              "changed_parts": null,
+              "conflicts": 0,
+              "editable": false,
+              "id": null,
+              "left_untranslated_by": null,
+              "market_reason": null,
+              "needs_update": false,
+              "origin": null,
+              "post_status": null,
+              "role": null,
+              "source": null,
+              "status": "missing",
+              "taken_by": null,
+              "title": null,
+              "translating": false,
+              "url": null,
+              "view": null
+            },
+            "en": {
+              "auto_update_queued": false,
+              "changed_parts": null,
+              "conflicts": 0,
+              "editable": true,
+              "id": 44,
+              "left_untranslated_by": null,
+              "market_reason": null,
+              "needs_update": false,
+              "origin": null,
+              "post_status": "publish",
+              "role": "original",
+              "source": null,
+              "status": null,
+              "taken_by": null,
+              "title": "Planting garlic",
+              "translating": false,
+              "url": null,
+              "view": "http://fake-site.test/?p=44"
+            },
+            "es": {
+              "auto_update_queued": false,
+              "changed_parts": null,
+              "conflicts": 0,
+              "editable": false,
+              "id": null,
+              "left_untranslated_by": null,
+              "market_reason": null,
+              "needs_update": false,
+              "origin": null,
+              "post_status": null,
+              "role": null,
+              "source": null,
+              "status": "missing",
+              "taken_by": null,
+              "title": null,
+              "translating": false,
+              "url": null,
+              "view": null
+            }
+          },
+          "modified_at": "2026-10-15T09:00:00Z",
+          "origin": "agent",
+          "post_status": "publish",
+          "role": "translation",
+          "source_id": 44,
+          "status": "up_to_date",
+          "title": "DE: Planting garlic",
+          "translations": {
+            "empty": {
+              "changed_parts": null,
+              "conflicts": 0,
+              "id": null,
+              "left_untranslated_by": null,
+              "market_reason": null,
+              "needs_update": false,
+              "role": null,
+              "status": "missing",
+              "taken_by": null,
+              "url": null
+            },
+            "en": {
+              "changed_parts": null,
+              "conflicts": 0,
+              "id": 44,
+              "left_untranslated_by": null,
+              "market_reason": null,
+              "needs_update": false,
+              "role": "original",
+              "status": null,
+              "taken_by": null,
+              "url": null
+            },
+            "es": {
+              "changed_parts": null,
+              "conflicts": 0,
+              "id": null,
+              "left_untranslated_by": null,
+              "market_reason": null,
+              "needs_update": false,
+              "role": null,
+              "status": "missing",
+              "taken_by": null,
+              "url": null
+            }
+          },
+          "type": "post",
+          "words": 145
+        }
+      },
+      {
+        "applied": [],
+        "edition": "es",
+        "rejected": [
+          {
+            "code": "sitechorus_source_changed",
+            "current_hash": "sha256:73363271ac474809ca3b8ad6738027296b26b59bb6568a29434d4e5d39b99a0d",
+            "key": "title",
+            "message": "The original part title changed since you fetched it.",
+            "next_step": {
+              "cli": "sitechorus segments get 44 --edition es --only changed --json",
+              "text": "Fetch the changed parts again and apply them with their new hashes."
+            }
+          },
+          {
+            "code": "sitechorus_source_changed",
+            "current_hash": "sha256:741978e7d4b75a43171354d5db41cead58b94df31d20d89d29f6d1504c832f9b",
+            "key": "slug",
+            "message": "The original part slug changed since you fetched it.",
+            "next_step": {
+              "cli": "sitechorus segments get 44 --edition es --only changed --json",
+              "text": "Fetch the changed parts again and apply them with their new hashes."
+            }
+          },
+          {
+            "code": "sitechorus_source_changed",
+            "current_hash": "sha256:62da05aa1d5f307fe363267d9ecdf15df5281c94b4e463ebdd5893fc016bb39f",
+            "key": "blocks/0/p",
+            "message": "The original part blocks/0/p changed since you fetched it.",
+            "next_step": {
+              "cli": "sitechorus segments get 44 --edition es --only changed --json",
+              "text": "Fetch the changed parts again and apply them with their new hashes."
+            }
+          }
+        ],
+        "skipped": [],
+        "source_id": 44,
+        "structure": "none"
+      }
+    ]
+  },
+  "error": "No part could be applied in es. details.results has the result of every language.",
+  "exit_code": 1,
+  "next_step": {
+    "text": "Fetch the parts of those languages again, translate them and apply them; the other languages are already applied."
+  }
+}

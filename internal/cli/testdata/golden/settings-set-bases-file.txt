@@ -1,0 +1,4 @@
+$ sitechorus settings set bases --file /tmp/bases.json
+--- stdout
+Replaced the address words of the languages the file names: de: front artikel, search suche, category kategorie. Addresses that use a changed word moved, and the old ones answer one 301.
+--- stderr

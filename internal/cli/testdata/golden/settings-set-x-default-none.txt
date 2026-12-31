@@ -1,0 +1,4 @@
+$ sitechorus settings set x_default none
+--- stdout
+Default version for search engines (x-default) is now none (was the main language).
+--- stderr

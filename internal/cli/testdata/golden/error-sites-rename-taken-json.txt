@@ -1,0 +1,8 @@
+$ sitechorus sites rename spare fake-site-test --json
+--- stdout
+--- stderr
+{
+  "code": "cli_site_exists",
+  "error": "There is already a saved site called \"fake-site-test\". Nothing was changed.",
+  "exit_code": 1
+}

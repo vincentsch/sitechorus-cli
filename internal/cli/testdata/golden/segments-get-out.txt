@@ -1,0 +1,4 @@
+$ sitechorus segments get 50 --edition de --out /work/guide.json
+--- stdout
+Saved 232 parts of "Complete garden guide" for German to /work/guide.json.
+--- stderr

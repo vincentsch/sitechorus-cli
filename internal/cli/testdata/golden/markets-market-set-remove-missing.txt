@@ -1,0 +1,5 @@
+$ sitechorus editions market set de-at --remove-data fax
+--- stdout
+German (Austria) now has market details: Austria, Euro, imperial units, and 2 extra details.
+--- stderr
+German (Austria) has no extra detail called fax, so there is nothing to remove.

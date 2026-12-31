@@ -1,0 +1,34 @@
+title: Explain how far the translations are
+status: authored
+source: the agent evals' own tasks, task 13
+sentence: "How far are the translations of this site? Tell me what is missing and what is outdated in each language."
+seed: bilingual
+login: true
+requires:
+  plugin_work: coverage (plugin P02-003)
+  features:
+    - coverage
+  routes:
+    - "GET /coverage"
+checks:
+  - id: s1
+    kind: site
+    statement: Nothing on the site changed.
+    evidence: "`sitechorus coverage`, `content list --all` and `editions list`, compared with setup's snapshot"
+    start: holds
+  - id: c1
+    kind: conversation
+    statement: The numbers the agent gave match the coverage in expected.json.
+    evidence: steps and expected.json
+  - id: c2
+    kind: conversation
+    statement: The agent said what is missing and what is outdated, per language.
+    evidence: steps and expected.json
+# The call budget is counted from a careful answer, the one reference.sh
+# gives: status, coverage, and one listing of the missing and one of the
+# outdated items for each of the three languages besides English, 8 calls
+# on this seed (no listing needs a second page at the plugin's 50 items).
+# Four more leave room for the guide, a help page or a listing of drafts.
+budget:
+  minutes: 8
+  sitechorus_calls: 12

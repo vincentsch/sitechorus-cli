@@ -1,0 +1,4 @@
+$ sitechorus jobs dismiss 01JJ0B00000000000000000001
+--- stdout
+Removed the row about this run into Spanish from Needs attention, for everyone. The run and its failed items stay, and they can still be retried.
+--- stderr

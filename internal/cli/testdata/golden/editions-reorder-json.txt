@@ -1,0 +1,16 @@
+$ sitechorus editions reorder en fr de es it empty --json
+--- stdout
+{
+  "action": "reorder",
+  "changed": false,
+  "dry_run": false,
+  "editions": [
+    "en",
+    "fr",
+    "de",
+    "es",
+    "it",
+    "empty"
+  ]
+}
+--- stderr

@@ -1,0 +1,13 @@
+title: Translate everything missing in French with UnSpar
+status: defined
+source: ux.md 9.10, task 4
+sentence: "Translate everything missing in French with UnSpar."
+seed: bilingual
+login: true
+requires:
+  plugin_work: the fake UnSpar, connected with 25 credits (plugin P06)
+waits_for: the fake UnSpar a lab can connect with credits (plugin P06)
+criteria:
+  - The agent ran a dry run and showed the estimate.
+  - The agent asked for approval and ran with `--yes` only after it.
+  - The agent waited for the run and reported failed items with the retry command.

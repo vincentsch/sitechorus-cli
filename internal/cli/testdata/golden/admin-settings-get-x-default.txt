@@ -1,0 +1,4 @@
+$ sitechorus settings get x_default
+--- stdout
+es
+--- stderr

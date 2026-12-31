@@ -1,0 +1,6 @@
+$ sitechorus sources test deepl
+--- stdout
+--- stderr
+Checking deepl: this makes a real call to its provider.
+Error: DeepL did not answer. Try again in a minute.
+Next: Wait a minute, then try again.

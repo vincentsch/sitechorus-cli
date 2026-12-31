@@ -1,0 +1,6 @@
+$ sitechorus sync 42 --edition de --update --dry-run
+--- stdout
+Update of "Pruning roses" in German: 1 post. None of the texts changed, so nothing has to be translated and it costs nothing.
+Update 1 translation; it keeps its publication state.
+Nothing was changed. To start this run:
+  sitechorus sync 42 --edition de --update

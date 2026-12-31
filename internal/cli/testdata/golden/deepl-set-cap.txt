@@ -1,0 +1,4 @@
+$ sitechorus sources set deepl --cap 5000
+--- stdout
+Set the monthly cap of DeepL to 5,000 characters.
+--- stderr

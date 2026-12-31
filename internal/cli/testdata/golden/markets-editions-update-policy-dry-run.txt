@@ -1,0 +1,6 @@
+$ sitechorus editions update de-at --content-policy fallback --dry-run
+--- stdout
+Dry run. The site would:
+Change content_policy of German (Austria).
+--- stderr
+Nothing was changed.

@@ -1,0 +1,6 @@
+$ sitechorus sources set deepl --secret api_key --dry-run < deepl-key.txt
+--- stdout
+--- stderr
+Error: There is no translation source with the ID "deepl".
+Next: List the sources and use one of their IDs.
+Run: sitechorus sources list

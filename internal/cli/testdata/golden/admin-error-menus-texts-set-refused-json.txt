@@ -1,0 +1,28 @@
+$ sitechorus menus texts set 5 --edition de --set 51.title=Start --set 804.title= --json
+--- stdout
+--- stderr
+{
+  "code": "sitechorus_invalid_parameter",
+  "details": {
+    "errors": [
+      {
+        "code": "sitechorus_invalid_parameter",
+        "field": "items[0].item",
+        "message": "Item 51 is not an item of \"Main menu (Deutsch)\"."
+      },
+      {
+        "code": "sitechorus_invalid_parameter",
+        "field": "items[1].title",
+        "message": "Item 804 is a custom link, so it needs a label."
+      }
+    ]
+  },
+  "error": "Item 51 is not an item of \"Main menu (Deutsch)\".",
+  "exit_code": 1,
+  "next_step": {
+    "text": "Correct the request and send it again.",
+    "docs": "https://www.sitechorus.com/docs/api/errors/#sitechorus_invalid_parameter"
+  },
+  "request_id": "01JREQ00000000000000000119",
+  "status": 400
+}

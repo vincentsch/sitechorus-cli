@@ -1,0 +1,7 @@
+$ sitechorus menus translate 5 --edition de --dry-run
+--- stdout
+Dry run. The site would:
+Make "Main menu (Deutsch)", the German version of "Main menu", with 5 items.
+4 texts would be copied as they are from "Main menu": "Shop", "Our garden shop", "Book a visit", and "Visit the garden on Saturdays".
+--- stderr
+Nothing was changed.

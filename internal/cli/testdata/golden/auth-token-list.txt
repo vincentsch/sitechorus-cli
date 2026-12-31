@@ -1,0 +1,5 @@
+$ sitechorus auth token list
+--- stdout
+ID                          NAME  SCOPES  CREATED     EXPIRES     LAST USED
+01JC0NNECT10N0000000000006  CI    read    2026-11-07  2027-02-05  never
+--- stderr

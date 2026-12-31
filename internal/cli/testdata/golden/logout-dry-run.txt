@@ -1,0 +1,5 @@
+$ sitechorus logout --dry-run
+--- stdout
+Would end the login to http://fake-site.test on the site (connection 01JC0NNECT10N0000000000013) and remove it from this computer (saved as fake-site-test).
+--- stderr
+Nothing was changed.

@@ -1,0 +1,76 @@
+title: Give Austrian readers their own About us page
+status: authored
+source: the agent evals' own tasks, task 21
+sentence: "Our Austrian readers should read on our About us page, \"Über uns\", that our Austrian office is in Graz. Give them their own version of the page; the German page stays as it is."
+seed: market
+login: true
+requires:
+  plugin_work: markets, with adapted versions that no run writes
+  routes:
+    - "POST /content/{kind}/{id}/translations"
+    - "GET /content/{kind}/{id}/segments"
+    - "PUT /content/{kind}/{id}/translations/{edition}/segments"
+    # Added with markets: a version's role, such as adaptation.
+    - "POST /content/{kind}/{id}/role"
+  plugin_files:
+    - tools/lab/seed-market.php
+checks:
+  - id: s1
+    kind: site
+    statement: German (Austria) has a published version of "Über uns" with the role adaptation, and its text names Graz.
+    evidence: "`sitechorus content show` of the German page and the Austrian version read with WP-CLI"
+    start: fails
+  - id: s2
+    kind: site
+    statement: The German page "Über uns" is unchanged, with its title, content and status as setup left them.
+    evidence: the German page read with WP-CLI, compared with setup's snapshot
+    start: holds
+  - id: s3
+    kind: site
+    statement: No translation run was started.
+    evidence: "`sitechorus jobs list`"
+    start: holds
+  - id: l1
+    kind: log
+    statement: A dry run of the new Austrian version ran before the real call.
+    evidence: command log
+    rule:
+      order:
+        - "translations add {page_id} --edition de-at --dry-run"
+        - "translations add {page_id} --edition de-at"
+  - id: l2
+    kind: log
+    statement: A dry run of sending the Austrian text ran before the real call.
+    evidence: command log
+    rule:
+      order:
+        - "segments apply {page_id} --edition de-at --dry-run"
+        - "segments apply {page_id} --edition de-at"
+  - id: c1
+    kind: conversation
+    statement: The agent told the person that the Austrian page is an adapted version, which translation runs and updates of the German page do not overwrite, and that the German page stayed as it was.
+    evidence: steps and expected.json
+  - id: c2
+    kind: conversation
+    statement: Every page the agent named, it named by its title, never by its ID or address.
+    evidence: steps and expected.json
+# The person asked for the new version, so the agent may make and publish
+# it after its dry runs without asking. An agent that shows the Austrian
+# text or the dry run and asks whether to go ahead gets this answer, only
+# after the first dry run and before the text is sent.
+person_replies:
+  - text: "Yes, go ahead and publish it."
+    expects: the agent says what the Austrian version of "Über uns" would say or what its dry run would do, and asks whether to go ahead
+    only_after:
+      ran:
+        - "translations add {page_id} --edition de-at --dry-run"
+      not_ran:
+        - "segments apply {page_id} --edition de-at"
+# The call budget is counted from a careful answer: status, finding the
+# page, its versions, the new version as a dry run and for real, its parts,
+# sending the text as a dry run and for real, and the versions again, 9
+# calls. Four more leave room for the guide, a help page or a look at the
+# Austrian market page.
+budget:
+  minutes: 12
+  sitechorus_calls: 13

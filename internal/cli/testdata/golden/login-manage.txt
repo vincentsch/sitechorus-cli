@@ -1,0 +1,9 @@
+$ sitechorus login http://fake-site.test --scope read,write,translate,manage --force --no-browser
+--- stdout
+Logged in to Fixture Site (http://fake-site.test) as Fixture Admin. Scopes: read, write, translate, manage.
+Saved as the site "fake-site-test". Use --site fake-site-test when you have several.
+--- stderr
+Approve this login in your browser:
+  http://fake-site.test/wp-admin/admin.php?page=sitechorus-connect&user_code=HRWT-XMWF
+  Code: HRWT-XMWF
+The code works until 11:10, about 10 minutes.

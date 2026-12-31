@@ -1,0 +1,5 @@
+$ sitechorus media set-version 71 --edition es --image 74
+--- stdout
+--- stderr
+Error: The image versions of all languages together would be larger than 32 KB. Remove versions that are no longer needed first.
+Next: Correct the request and send it again.

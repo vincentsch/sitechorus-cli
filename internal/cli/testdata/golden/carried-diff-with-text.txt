@@ -1,0 +1,15 @@
+$ sitechorus diff 42 --edition de
+--- stdout
+German version of post 42: outdated, 1 part changed, 1 removed, 1 change outside the texts.
+
+--- accepted
++++ current
+@@ blocks/0/p @@
+-Prune in early spring.
++Prune in late winter.
+@@ title (removed) @@
+-Pruning roses
+
+Outside the texts:
+  Image changed: roses.jpg
+An update carries this over without translating anything. What someone changed in the translation stays.

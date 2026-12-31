@@ -1,0 +1,5 @@
+$ sitechorus sites remove spare --dry-run
+--- stdout
+Would forget the saved site spare and its login on this computer.
+--- stderr
+Nothing was changed.

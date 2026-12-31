@@ -1,0 +1,23 @@
+$ sitechorus settings get indexnow --json
+--- stdout
+{
+  "enabled": true,
+  "key_url": "http://fake-site.test/0f4d2c8e6a1b4f3c9e7d5a2b8c6e4f10.txt",
+  "last": {
+    "addresses": 2,
+    "at": "2026-11-07T09:00:00Z",
+    "edition": null,
+    "host": "fake-site.test",
+    "kind": "changes",
+    "result": "accepted",
+    "sentence": "Told search engines about 2 new or changed pages.",
+    "status": 202
+  },
+  "other_sender": null,
+  "pending": {
+    "launches": [],
+    "pages": 3
+  },
+  "sentence": "SiteChorus tells search engines about new and changed pages in your live languages a few minutes after they change."
+}
+--- stderr

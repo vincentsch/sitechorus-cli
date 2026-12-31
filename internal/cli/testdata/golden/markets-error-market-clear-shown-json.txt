@@ -1,0 +1,23 @@
+$ sitechorus editions market clear de-at --dry-run --json
+--- stdout
+--- stderr
+{
+  "code": "sitechorus_market_required",
+  "details": {
+    "edition": "de-at",
+    "field": "market"
+  },
+  "error": "German (Austria) shows market pages, which need market details. Choose another option under \"When a page is not translated\" first.",
+  "exit_code": 1,
+  "next_step": {
+    "text": "Choose another content policy first: fallback shows the original where a page has no version, hide leaves the page out.",
+    "cli": "sitechorus editions update de-at --content-policy fallback",
+    "api": {
+      "method": "PATCH",
+      "path": "/editions/de-at"
+    },
+    "docs": "https://www.sitechorus.com/docs/api/errors/#sitechorus_market_required"
+  },
+  "request_id": "01JREQ00000000000000000036",
+  "status": 409
+}

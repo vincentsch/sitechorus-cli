@@ -1,0 +1,5 @@
+$ sitechorus media set-version 70 --edition es --image 75
+--- stdout
+--- stderr
+Error: The media library has no image with the ID 75. Choose an image as the version.
+Next: Correct the request and send it again.

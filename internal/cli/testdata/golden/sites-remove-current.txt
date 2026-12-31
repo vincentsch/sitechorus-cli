@@ -1,0 +1,4 @@
+$ sitechorus sites remove two --confirm
+--- stdout
+Removed the saved site two (http://other-fake-site.test).
+--- stderr

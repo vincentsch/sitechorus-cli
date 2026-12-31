@@ -1,0 +1,17 @@
+$ sitechorus status
+--- stdout
+Fixture Site (http://fake-site.test) · SiteChorus 0.2.0 · logged in as Fixture Admin (read, write, translate, manage)
+LANGUAGE   STATE   ADDRESS  KIND                 UP TO DATE  OUTDATED  MISSING  DRAFT  NOT CHECKED YET  WORDS TO TRANSLATE
+en (main)  live    /                                      -         -        -      -                -                   -
+de         live    /de/     pages and posts               1         2        5      1                1               1,899
+                            categories and tags           1         -        2      -                -                   -
+es         hidden  /es/     pages and posts               -         -       11      -                -               2,653
+                            categories and tags           -         -        3      -                -                   -
+empty      hidden  /empty/  pages and posts               -         -       11      -                -               2,653
+                            categories and tags           -         -        3      -                -                   -
+Counts published posts and pages, and categories and tags, in rows of their own. Site parts such as templates and menus, and unpublished originals, are not counted. The content list shows them.
+2 images need texts in German.
+3 images need texts in Spanish.
+3 images need texts in Empty.
+sitechorus dev · the site is not saved; it is named by its address
+--- stderr

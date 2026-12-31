@@ -1,0 +1,25 @@
+$ sitechorus editions reorder en de --json
+--- stdout
+--- stderr
+{
+  "code": "sitechorus_invalid_order",
+  "details": {
+    "editions": [
+      "en",
+      "fr",
+      "de",
+      "es",
+      "it",
+      "empty"
+    ]
+  },
+  "error": "List every language exactly once to change the order.",
+  "exit_code": 1,
+  "hint": "The site's editions are: en, fr, de, es, it, empty.",
+  "next_step": {
+    "text": "Correct the request and send it again.",
+    "docs": "https://www.sitechorus.com/docs/api/errors/#sitechorus_invalid_order"
+  },
+  "request_id": "01JREQ00000000000000000059",
+  "status": 400
+}

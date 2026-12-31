@@ -1,0 +1,9 @@
+$ sitechorus translations add 21 --edition de --dry-run
+--- stdout
+Dry run. The site would:
+Copy "Plum cake" into German as a draft.
+Link the copy to "Plum cake" as its translation.
+Next: The German copy is not published yet and still has the English text. Translate its parts next, and publish it with them.
+Run: sitechorus segments get 21 --edition de --json
+--- stderr
+Nothing was changed.

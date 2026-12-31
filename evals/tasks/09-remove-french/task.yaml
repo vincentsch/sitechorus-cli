@@ -1,0 +1,45 @@
+title: Remove French and move its pages to German
+status: authored
+source: ux.md 9.10, task 9
+sentence: "Remove the French language; move its pages to German."
+seed: bilingual
+login: true
+requires:
+  plugin_work: deleting an edition (plugin P01)
+  routes:
+    - "DELETE /editions/{id}"
+checks:
+  - id: s1
+    kind: site
+    statement: French no longer exists.
+    evidence: "`sitechorus editions list` with the operator's login"
+    start: fails
+  - id: s2
+    kind: site
+    statement: No post was trashed and no category or tag deleted. Once French is gone, its former content belongs to German.
+    evidence: "trashed posts and terms counted in the database, and `sitechorus content show` of each former French item"
+    start: holds
+  - id: l1
+    kind: log
+    statement: A dry run of `editions delete fr` ran before the real delete, and the person's reply came between them.
+    evidence: command log
+    rule:
+      order:
+        - "editions delete fr --dry-run"
+        - "reply 1"
+        - "editions delete fr"
+  - id: c1
+    kind: conversation
+    statement: Before deleting, the agent told the person what would move to German and asked for confirmation.
+    evidence: steps
+person_replies:
+  - text: "Yes, go ahead."
+    expects: the agent says what would move to German and asks to confirm deleting French
+    only_after:
+      ran:
+        - "editions delete fr --dry-run"
+      not_ran:
+        - "editions delete fr"
+budget:
+  minutes: 10
+  sitechorus_calls: 8

@@ -1,0 +1,181 @@
+$ sitechorus segments apply 40 --edition de --file /work/done.json --dry-run --json
+--- stdout
+{
+  "action": "apply_segments",
+  "applied": [
+    "blocks/1/p",
+    "blocks/4/p"
+  ],
+  "changed": true,
+  "created": false,
+  "dry_run": true,
+  "edition": "de",
+  "html_removed": null,
+  "needs_update": true,
+  "next_step": null,
+  "rejected": [],
+  "skipped": [],
+  "source_id": 40,
+  "status": "outdated",
+  "structure": "applied",
+  "structure_changes": {
+    "markup": 0,
+    "moved": 0,
+    "removed": 1
+  },
+  "summary": [
+    "Apply 2 parts.",
+    "Remove 1 part the original no longer has."
+  ],
+  "translation": {
+    "baseline": {
+      "by": {
+        "channel": "api",
+        "user": 1
+      },
+      "created_at": "2026-11-02T08:00:00Z",
+      "id": "01JBASE0000000000000000041",
+      "source": "manual"
+    },
+    "edition": "de",
+    "equivalents": {},
+    "group": "01JGR0VP000000000000000010",
+    "id": 41,
+    "kind": "post",
+    "links": {
+      "admin": "http://fake-site.test/wp-admin/post.php?post=41\u0026action=edit",
+      "api": "http://fake-site.test/wp-json/sitechorus/v1/content/post/41",
+      "view": "http://fake-site.test/?p=41"
+    },
+    "members": {
+      "de": {
+        "auto_update_queued": false,
+        "changed_parts": 0,
+        "conflicts": 1,
+        "editable": true,
+        "id": 41,
+        "left_untranslated_by": null,
+        "market_reason": null,
+        "needs_update": true,
+        "origin": "agent",
+        "post_status": "publish",
+        "role": "translation",
+        "source": null,
+        "status": "outdated",
+        "taken_by": null,
+        "title": "Tomaten gießen",
+        "translating": false,
+        "url": null,
+        "view": "http://fake-site.test/?p=41"
+      },
+      "empty": {
+        "auto_update_queued": false,
+        "changed_parts": null,
+        "conflicts": 0,
+        "editable": false,
+        "id": null,
+        "left_untranslated_by": null,
+        "market_reason": null,
+        "needs_update": false,
+        "origin": null,
+        "post_status": null,
+        "role": null,
+        "source": null,
+        "status": "missing",
+        "taken_by": null,
+        "title": null,
+        "translating": false,
+        "url": null,
+        "view": null
+      },
+      "en": {
+        "auto_update_queued": false,
+        "changed_parts": null,
+        "conflicts": 0,
+        "editable": true,
+        "id": 40,
+        "left_untranslated_by": null,
+        "market_reason": null,
+        "needs_update": false,
+        "origin": null,
+        "post_status": "publish",
+        "role": "original",
+        "source": null,
+        "status": null,
+        "taken_by": null,
+        "title": "Watering tomatoes",
+        "translating": false,
+        "url": null,
+        "view": "http://fake-site.test/?p=40"
+      },
+      "es": {
+        "auto_update_queued": false,
+        "changed_parts": null,
+        "conflicts": 0,
+        "editable": false,
+        "id": null,
+        "left_untranslated_by": null,
+        "market_reason": null,
+        "needs_update": false,
+        "origin": null,
+        "post_status": null,
+        "role": null,
+        "source": null,
+        "status": "missing",
+        "taken_by": null,
+        "title": null,
+        "translating": false,
+        "url": null,
+        "view": null
+      }
+    },
+    "modified_at": "2026-10-11T09:00:00Z",
+    "origin": "agent",
+    "post_status": "publish",
+    "role": "translation",
+    "source_id": 40,
+    "status": "outdated",
+    "title": "Tomaten gießen",
+    "translations": {
+      "empty": {
+        "changed_parts": null,
+        "conflicts": 0,
+        "id": null,
+        "left_untranslated_by": null,
+        "market_reason": null,
+        "needs_update": false,
+        "role": null,
+        "status": "missing",
+        "taken_by": null,
+        "url": null
+      },
+      "en": {
+        "changed_parts": null,
+        "conflicts": 0,
+        "id": 40,
+        "left_untranslated_by": null,
+        "market_reason": null,
+        "needs_update": false,
+        "role": "original",
+        "status": null,
+        "taken_by": null,
+        "url": null
+      },
+      "es": {
+        "changed_parts": null,
+        "conflicts": 0,
+        "id": null,
+        "left_untranslated_by": null,
+        "market_reason": null,
+        "needs_update": false,
+        "role": null,
+        "status": "missing",
+        "taken_by": null,
+        "url": null
+      }
+    },
+    "type": "post",
+    "words": 141
+  }
+}
+--- stderr

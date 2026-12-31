@@ -1,0 +1,6 @@
+$ sitechorus editions create fr --language fr --locale fr_FR --name French --dry-run
+--- stdout
+Dry run. The site would:
+Add French as a new language. It stays hidden until you launch it.
+--- stderr
+Nothing was changed.

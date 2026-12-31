@@ -1,0 +1,10 @@
+$ sitechorus segments apply 23 --edition es --file /tmp/html.json
+--- stdout
+Created a Spanish draft of "Rye bread" and linked it as its translation.
+Applied 3 parts.
+Rejected 1 part; see rejected for why.
+Status: draft.
+Not applied: title (sitechorus_html_removed). WordPress removed <script> from part "title" when it saved the Spanish page, because the person it was saved for may not publish that HTML. The part was not written. Someone who may publish any HTML can send it again.
+  Next: sitechorus sync 23 --edition es
+Next: Visitors do not see drafts. To publish it, send the same parts again with the status "publish" (on the command line: the same command with --status publish).
+--- stderr

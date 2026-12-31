@@ -1,0 +1,8 @@
+$ sitechorus import polylang --dry-run
+--- stdout
+Dry run. The site would:
+Polylang will be switched off first. Its data stays.
+Import 2 languages, 96 posts and 24 terms, and link 48 translation groups.
+Every page and post keeps its address and ID.
+--- stderr
+Nothing was changed.

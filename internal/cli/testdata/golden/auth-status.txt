@@ -1,0 +1,8 @@
+$ sitechorus auth status
+--- stdout
+Site: fake-site-test (http://fake-site.test)
+Login: saved on this computer
+Scopes: read, write, translate
+Access token: expires at 2026-11-07T11:00:10Z, renewed by itself when needed
+Login runs out: about 2026-12-07T10:00:10Z unless it is used before
+--- stderr

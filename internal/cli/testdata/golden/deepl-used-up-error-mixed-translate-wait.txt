@@ -1,0 +1,13 @@
+$ sitechorus translate 21 23 --edition es --source deepl --yes --wait
+--- stdout
+2 posts into Spanish with DeepL: 0 of 2 done, 2 failed.
+  post "Plum cake" into Spanish: Your DeepL plan has no characters left.
+  post "Rye bread" into Spanish: The translation did not keep the link markers in 1 part.
+--- stderr
+2 posts into Spanish with DeepL: 2 posts, 30 words, about 160 characters. DeepL counts characters against your plan. This run needs about 160 characters, but your DeepL plan has 0 left. DeepL stops translating when they run out.
+Estimate 01JJ0B00000000000000000003 is valid for one hour.
+Started run 01JJ0B00000000000000000003: 2 posts into Spanish with DeepL.
+2 posts into Spanish with DeepL… 2 of 2 done
+Error: Run 01JJ0B00000000000000000003 ended with failed items: 0 of 2 done, 2 failed.
+Next: Start a new run for exactly the failed items.
+Run: sitechorus jobs retry 01JJ0B00000000000000000003

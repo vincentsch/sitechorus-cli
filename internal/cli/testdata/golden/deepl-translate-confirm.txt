@@ -1,0 +1,7 @@
+$ sitechorus translate --edition de --status missing --type post --source deepl --confirm-estimate 01JJ0B00000000000000000001 --yes
+--- stdout
+Started run 01JJ0B00000000000000000001: 4 posts into German with DeepL.
+--- stderr
+4 posts into German with DeepL: 4 posts, 1,427 words, about 6,900 characters. DeepL counts characters against your plan. Your DeepL plan has 480,000 characters left.
+Estimate 01JJ0B00000000000000000001 is valid until 2026-11-07 10:00 UTC.
+Follow it with: sitechorus jobs wait 01JJ0B00000000000000000001

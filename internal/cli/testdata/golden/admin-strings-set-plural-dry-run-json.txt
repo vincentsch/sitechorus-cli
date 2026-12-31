@@ -1,0 +1,48 @@
+$ sitechorus strings set 105 --edition de --plural %s Kommentar --plural %s Kommentare --dry-run --json
+--- stdout
+{
+  "action": "translate_string",
+  "changed": true,
+  "dry_run": true,
+  "files": {
+    "directory": "wp-content/languages/sitechorus",
+    "next_step": null,
+    "pending": false,
+    "writable": true
+  },
+  "string": {
+    "context": null,
+    "domain": "fixture-theme",
+    "edition": "de",
+    "forms": 2,
+    "id": 105,
+    "language_pack": null,
+    "placeholders": [
+      "%s"
+    ],
+    "plural": "%s comments",
+    "seen": true,
+    "shown_to_visitors": true,
+    "source": {
+      "kind": "theme",
+      "name": "Fixture theme",
+      "slug": "fixture-theme"
+    },
+    "status": "translated",
+    "text": "%s comment",
+    "translated_by": "person",
+    "translation": {
+      "origin": "person",
+      "plural": [
+        "%s Kommentar",
+        "%s Kommentare"
+      ],
+      "updated_at": "2026-11-02T08:00:00Z",
+      "updated_by": 1
+    }
+  },
+  "summary": [
+    "Save the German text of \"%s comment\"."
+  ]
+}
+--- stderr

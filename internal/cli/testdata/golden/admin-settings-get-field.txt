@@ -1,0 +1,5 @@
+$ sitechorus settings get glossary
+--- stdout
+1 term
+raised bed: de "Hochbeet". Note: Garden term.
+--- stderr

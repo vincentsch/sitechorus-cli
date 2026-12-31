@@ -1,0 +1,14 @@
+$ sitechorus segments get 50 --edition de --out /work/guide.json --json
+--- stdout
+{
+  "batch_id": "01JBF0504B103749E872721BEA",
+  "file": "/work/guide.json",
+  "parts": 232,
+  "source_fingerprint": "sha256:f55efe937b175501c84b40da87702dd391c8470598907384dbb1ab345c30c4bf",
+  "structure_changes": {
+    "removed": 0,
+    "moved": 0,
+    "markup": 0
+  }
+}
+--- stderr

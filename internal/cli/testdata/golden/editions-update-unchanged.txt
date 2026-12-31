@@ -1,0 +1,4 @@
+$ sitechorus editions update fr --name French (France)
+--- stdout
+Nothing to change.
+--- stderr

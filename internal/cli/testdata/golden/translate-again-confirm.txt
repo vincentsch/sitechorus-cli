@@ -1,0 +1,8 @@
+$ sitechorus translate 42 --edition de --source wordpress-ai --again --confirm-estimate 01JJ0B00000000000000000004 --yes --wait
+--- stdout
+"Pruning roses" into German again with WordPress AI: 1 of 1 done. 6 words.
+--- stderr
+"Pruning roses" into German again with WordPress AI: 1 post, about 6 words. Runs with your key; WordPress AI does not report a price. 1 part you edited by hand stays as it is.
+Estimate 01JJ0B00000000000000000004 is valid until 2026-11-07 10:00 UTC.
+Started run 01JJ0B00000000000000000004: "Pruning roses" into German again with WordPress AI.
+"Pruning roses" into German again with WordPress AI… 1 of 1 done

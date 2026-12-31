@@ -1,0 +1,20 @@
+$ sitechorus auth status --json
+--- stdout
+{
+  "profile": "fake-site-test",
+  "site_url": "http://fake-site.test",
+  "credential_source": null,
+  "scopes": null,
+  "access_expires_at": null,
+  "refresh_expires_at_estimate": null
+}
+--- stderr
+{
+  "code": "cli_not_logged_in",
+  "error": "You are not logged in to http://fake-site.test. Run `sitechorus login http://fake-site.test`.",
+  "exit_code": 3,
+  "next_step": {
+    "text": "Start this login and keep it running: give the person the link and the code it prints, and wait until they approve. If you cannot keep a command running for a few minutes, ask the person to run `sitechorus login http://fake-site.test` in their own terminal instead. Do not read the site another way meanwhile.",
+    "cli": "sitechorus login http://fake-site.test --no-browser"
+  }
+}

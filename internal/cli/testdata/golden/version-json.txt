@@ -1,0 +1,10 @@
+$ sitechorus version --json
+--- stdout
+{
+  "version": "dev",
+  "commit": "abc1234",
+  "go": "go1.27.2",
+  "os": "linux",
+  "arch": "amd64"
+}
+--- stderr

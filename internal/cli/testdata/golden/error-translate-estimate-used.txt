@@ -1,0 +1,8 @@
+$ sitechorus translate --edition de --status missing --type post --source wordpress-ai --confirm-estimate 01JJ0B00000000000000000001 --yes
+--- stdout
+--- stderr
+4 posts into German with WordPress AI: 4 posts, about 1,427 words. Runs with your key; WordPress AI does not report a price.
+Estimate 01JJ0B00000000000000000001 is valid until 2026-11-07 10:00 UTC.
+Error: Estimate 01JJ0B00000000000000000001 already started a run. One estimate starts one run.
+Next: This estimate already started its run. Follow that run.
+Run: sitechorus jobs show 01JJ0B00000000000000000001

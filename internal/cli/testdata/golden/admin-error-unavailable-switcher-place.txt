@@ -1,0 +1,5 @@
+$ sitechorus switcher place header
+--- stdout
+--- stderr
+Error: This site's SiteChorus (0.2.0) cannot place the language switcher yet. Update the plugin to use this command.
+Next: Update the SiteChorus plugin on the site, then run the command again.

@@ -1,0 +1,5 @@
+$ sitechorus content list --edition de --status left_untranslated
+--- stdout
+ID  KIND  TYPE  TITLE    EDITION  POST STATUS  STATUS
+14  post  page  Contact  en       publish      left_untranslated (kept only in English)
+--- stderr

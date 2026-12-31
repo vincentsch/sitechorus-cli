@@ -1,0 +1,4 @@
+$ sitechorus logout
+--- stdout
+Logged out of http://fake-site.test.
+--- stderr

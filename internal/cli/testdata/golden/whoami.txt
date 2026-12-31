@@ -1,0 +1,8 @@
+$ sitechorus whoami
+--- stdout
+Site: Fixture Site (http://fake-site.test)
+User: Fixture Admin
+Scopes: read, write, translate
+Logged in with: the saved login fake-site-test
+Access token expires: 2026-11-07T11:00:10Z (in 59 minutes)
+--- stderr

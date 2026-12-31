@@ -1,0 +1,11 @@
+$ sitechorus menus translate 5 --edition de
+--- stdout
+Translated menu 5 into de.
+Texts of menu 8 still the same as in its main menu:
+  item 803  title        Shop
+  item 803  attr_title   Our garden shop
+  item 804  title        Book a visit
+  item 804  description  Visit the garden on Saturdays
+Next: 4 texts of "Main menu (Deutsch)" are still the same as in "Main menu". Change them under Appearance → Menus if they need a version in German, or with the command (one --set per text), replacing <text> with the German text.
+Run: sitechorus menus texts set 5 --edition de --set 803.title=<text>
+--- stderr
